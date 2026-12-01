@@ -269,10 +269,10 @@
   <div class="modal" id="modal"></div>
 </div>
 
-<script src="data_2026-11.js"></script>
+<script src="data_2026-12.js"></script>
 <script>
 (function () {
-  const DATA = window.DATA || { month: "2026-11", changes: [], baselines: {}, dates: [], types: [] };
+  const DATA = window.DATA || { month: "2026-12", changes: [], baselines: {}, dates: [], types: [] };
   const TYPES = DATA.types || ["游戏新增","游戏删减","游戏换位","banner 新增","banner 下架","banner 换顺序","文案","活动名","活动新增","活动下架","布局","其他"];
   const params = new URLSearchParams(location.search);
   const state = {
@@ -290,7 +290,7 @@
   };
 
   const $ = (id) => document.getElementById(id);
-  const monthTitle = (DATA.month || "2026-11").replace(/^(\d{4})-(\d{2})$/, "$1年$2月");
+  const monthTitle = (DATA.month || "2026-12").replace(/^(\d{4})-(\d{2})$/, "$1年$2月");
   $("monthTitle").textContent = monthTitle;
 
   function allChanges(includeDemo) {
