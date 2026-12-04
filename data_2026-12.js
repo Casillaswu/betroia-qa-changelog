@@ -1,11 +1,11 @@
 window.DATA = {
   "month": "2026-12",
-  "generated_at": "2026-12-03 21:20",
+  "generated_at": "2026-12-04 18:22",
   "timezone": "Asia/Yerevan",
   "timezone_label": "埃里温",
   "site": "betroia.com",
   "viewport": "375×812",
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "dates": [
     "2026-11-14",
     "2026-11-15",
@@ -22,7 +22,8 @@ window.DATA = {
     "2026-11-29",
     "2026-11-30",
     "2026-12-01",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "demo_dates": [],
   "demo": {
@@ -208,6 +209,11 @@ window.DATA = {
       "id": "promo_6b081ab0a512ee99673d2f8b",
       "title": "COFRE DEL TESORO POR REFERIDOS",
       "url": "https://betroia.com/promotion/6b081ab0a512ee99673d2f8b"
+    },
+    {
+      "id": "ks_check",
+      "title": "KS 上下架核对",
+      "url": "https://betroia.com/searcher"
     }
   ],
   "baselines": {
@@ -44382,6 +44388,937 @@ window.DATA = {
           }
         ]
       }
+    },
+    "2026-12-04": {
+      "_demo": false,
+      "es": {
+        "date": "2026-12-04",
+        "lang": "es",
+        "viewport": "375x812",
+        "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+        "notes": "名义日期 2026-12-04（周五，date +%u=5）。预检通过（未跳 ip-restricted、无 Cloudflare、已登录 felix 余额 0.84）。平日缩范围只拍西语。比对对象 12-03。活动列表 17 张，顺序与 12-03 相同。大厅计数：Slots 5017、Casual 521、Game show 53、Original 14。",
+        "pages": [
+          {
+            "id": "home",
+            "title": "首页",
+            "url": "https://betroia.com/",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶栏、Banner、分类导航",
+                "screenshot": "home__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1078352,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "顶栏余额 0.84、Depósito、铃铛 1。Banner 当前帧 MXN$300,000 15 DÍAS DE PREMIOS，右侧 CAS…20（轮播未滑）。Buscar。分类条 Lobby/Slots/Original/Casino en vivo。Continuar Jugando（Fortune Gems 2、Gates of Olympus 1000、Fortune Garuda 1000）。实时中奖条。Top 10 juegos。底栏 Menú/Inicio/En Vivo/Casuales/Deportes。"
+                ],
+                "src": "baseline/2026-12-04/es/home__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__01_top.jpg"
+              },
+              {
+                "id": "12_top10_a",
+                "name": "TOP 10 横滑 a",
+                "screenshot": "home__top10_a.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1078395,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#01 Fortune Garuda 1000（569）；#02 Fortune Gems 2（368）；#03 露一半 Lucky Caramelo（353）"
+                ],
+                "src": "baseline/2026-12-04/es/home__top10_a.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__top10_a.jpg"
+              },
+              {
+                "id": "13_top10_b",
+                "name": "TOP 10 横滑 b",
+                "screenshot": "home__top10_b.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1115676,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#04 Lucky Caramelo 露一半（510）；#05 Lucky Jaguar 500（529）；#06 Fortune Garuda 500 露一半（318）"
+                ],
+                "src": "baseline/2026-12-04/es/home__top10_b.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__top10_b.jpg"
+              },
+              {
+                "id": "14_top10_c",
+                "name": "TOP 10 横滑 c",
+                "screenshot": "home__top10_c.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1103674,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#05 Lucky Jaguar 500（529）；#06 Fortune Garuda 500（318）；#07 露一半（411）"
+                ],
+                "src": "baseline/2026-12-04/es/home__top10_c.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__top10_c.jpg"
+              },
+              {
+                "id": "15_top10_d",
+                "name": "TOP 10 横滑 d",
+                "screenshot": "home__top10_d.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1104516,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#07 Mines 2（411）；#08 Fortune Gems 3（382）"
+                ],
+                "src": "baseline/2026-12-04/es/home__top10_d.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__top10_d.jpg"
+              },
+              {
+                "id": "16_top10_e",
+                "name": "TOP 10 横滑 e",
+                "screenshot": "home__top10_e.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1115952,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#09 Fortune Coins 2（510）；#10 Joker's Jewels（502）"
+                ],
+                "src": "baseline/2026-12-04/es/home__top10_e.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/home__top10_e.jpg"
+              }
+            ]
+          },
+          {
+            "id": "menu",
+            "title": "菜单抽屉",
+            "url": "https://betroia.com/（底部 Menú）",
+            "blocks": [
+              {
+                "id": "01_drawer",
+                "name": "菜单抽屉",
+                "screenshot": "menu__01_drawer.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 388333,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Invita Y Gana（Retira tus ganancias por invitar）；三图标；Club VIP；Bono；Afiliado；Promociones；Torneo；Descarga La App（Reclama un bono exclusivo）；Centro de Ayuda；Juego responsable；Soporte en Vivo；Idioma Español"
+                ],
+                "src": "baseline/2026-12-04/es/menu__01_drawer.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/menu__01_drawer.jpg"
+              }
+            ]
+          },
+          {
+            "id": "deposit",
+            "title": "充值",
+            "url": "https://betroia.com/deposit（顶栏 Depósito）",
+            "blocks": [
+              {
+                "id": "01_popup",
+                "name": "充值页首屏",
+                "screenshot": "deposit__01_popup.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 249198,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "充值页首屏（未选未提交）"
+                ],
+                "src": "baseline/2026-12-04/es/deposit__01_popup.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/deposit__01_popup.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promotions",
+            "title": "活动列表",
+            "url": "https://betroia.com/promotion",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "活动列表整页长图",
+                "screenshot": "promotions__00_full.jpg",
+                "width": 750,
+                "height": 8784,
+                "bytes": 5644076,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "第 11 张起卡面图懒加载未出，是截图时未加载，不算变化",
+                "items": [
+                  "17 张：1 COFRE DEL TESORO POR REFERIDOS；2 TADA JACKPOT（Termina en 31/12/2026 11:59:59 p.m.）；3 Torneo Diario TADA（10/12/2026 11:59:59 p.m.）；4 BONO DE PRIMER DEPÓSITO；5 REEMBOLSO DIARIO PARA NUEVOS USUARIOS；6 REEMBOLSO DIARIO POR PÉRDIDAS；7 REGISTRO DIARIO PARA NUEVOS USUARIOS；8 CHECK-IN DE 7 DÍAS；9 CASHBACK SEMANAL VIP；10 BONO MENSUAL VIP；11 BONO POR ASCENSO DE NIVEL；12 AUMENTO DIARIO DE CUOTAS；13 AUMENTO DE CUOTAS EN APUESTAS COMBINADAS；14 REEMBOLSO SEMANAL DE APUESTAS DEPORTIVAS VIP；15 GACHAPÓN LOCO；16 RUEDA DE LA SUERTE；17 REEMBOLSO DE APUESTAS DIARIO"
+                ],
+                "src": "baseline/2026-12-04/es/promotions__00_full.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promotions__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6b081ab0a512ee99673d2f8b",
+            "title": "COFRE DEL TESORO POR REFERIDOS",
+            "url": "https://betroia.com/promotion/6b081ab0a512ee99673d2f8b",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6b081ab0a512ee99673d2f8b__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1501488,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "COFRE DEL TESORO POR REFERIDOS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6b081ab0a512ee99673d2f8b__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6b081ab0a512ee99673d2f8b__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6af6e8bc04a5a30170ba0161",
+            "title": "TADA JACKPOT",
+            "url": "https://betroia.com/promotion/6af6e8bc04a5a30170ba0161",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6af6e8bc04a5a30170ba0161__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1545003,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "TADA JACKPOT"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6af6e8bc04a5a30170ba0161__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6af6e8bc04a5a30170ba0161__01_top.jpg"
+              },
+              {
+                "id": "03_legal",
+                "name": "条款 04 与 AVISO LEGAL",
+                "screenshot": "promo_6af6e8bc04a5a30170ba0161__03_legal.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 811119,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "整页截图只出视口（内层滚动），改拍底部视口",
+                "items": [
+                  "AVISO LEGAL · +18：PRODUCCIONES MÓVILES S.A. DE C.V., PERMISIONARIA ... PERMISO DGAJS/SCEVF/P-06/2005-TER Y AL OFICIO DE AUTORIZACIÓN SG/SSCPPSAR/DGJS/0192/2026 DE LA PROMOCIÓN: RANKING DIARIO DE APUESTAS PROMOCIÓN VIGENCIA DE AUTORIZACIÓN HASTA EL 31 DE DICIEMBRE DE 2026. ... +18"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6af6e8bc04a5a30170ba0161__03_legal.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6af6e8bc04a5a30170ba0161__03_legal.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6b0673be103ce42f044fd8a8",
+            "title": "Torneo Diario TADA",
+            "url": "https://betroia.com/promotion/6b0673be103ce42f044fd8a8",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6b0673be103ce42f044fd8a8__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1521009,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Torneo Diario TADA"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6b0673be103ce42f044fd8a8__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6b0673be103ce42f044fd8a8__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6ab50175b8c63266ea9b264f",
+            "title": "BONO DE PRIMER DEPÓSITO",
+            "url": "https://betroia.com/promotion/6ab50175b8c63266ea9b264f",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6ab50175b8c63266ea9b264f__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 979471,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "BONO DE PRIMER DEPÓSITO"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6ab50175b8c63266ea9b264f__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6ab50175b8c63266ea9b264f__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6afd52062e50f4d8b9f447ae",
+            "title": "REEMBOLSO DIARIO PARA NUEVOS USUARIOS",
+            "url": "https://betroia.com/promotion/6afd52062e50f4d8b9f447ae",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6afd52062e50f4d8b9f447ae__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1513942,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "REEMBOLSO DIARIO PARA NUEVOS USUARIOS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6afd52062e50f4d8b9f447ae__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6afd52062e50f4d8b9f447ae__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a4665d94215517a7d42472f",
+            "title": "REEMBOLSO DIARIO POR PÉRDIDAS",
+            "url": "https://betroia.com/promotion/6a4665d94215517a7d42472f",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a4665d94215517a7d42472f__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1533394,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "REEMBOLSO DIARIO POR PÉRDIDAS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a4665d94215517a7d42472f__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a4665d94215517a7d42472f__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a4661e3dc6ea42935ddee33",
+            "title": "REGISTRO DIARIO PARA NUEVOS USUARIOS",
+            "url": "https://betroia.com/promotion/6a4661e3dc6ea42935ddee33",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a4661e3dc6ea42935ddee33__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 994248,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "REGISTRO DIARIO PARA NUEVOS USUARIOS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a4661e3dc6ea42935ddee33__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a4661e3dc6ea42935ddee33__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6ae1aebd05848c5abc30545a",
+            "title": "CHECK-IN DE 7 DÍAS",
+            "url": "https://betroia.com/promotion/6ae1aebd05848c5abc30545a",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6ae1aebd05848c5abc30545a__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1577343,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "CHECK-IN DE 7 DÍAS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6ae1aebd05848c5abc30545a__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6ae1aebd05848c5abc30545a__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a466598dc6ea42935ddee5b",
+            "title": "CASHBACK SEMANAL VIP",
+            "url": "https://betroia.com/promotion/6a466598dc6ea42935ddee5b",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a466598dc6ea42935ddee5b__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 994752,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "CASHBACK SEMANAL VIP"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a466598dc6ea42935ddee5b__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a466598dc6ea42935ddee5b__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a4664fbdc6ea42935ddee47",
+            "title": "BONO MENSUAL VIP",
+            "url": "https://betroia.com/promotion/6a4664fbdc6ea42935ddee47",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a4664fbdc6ea42935ddee47__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 965834,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "BONO MENSUAL VIP"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a4664fbdc6ea42935ddee47__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a4664fbdc6ea42935ddee47__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a466648dc6ea42935ddee5e",
+            "title": "BONO POR ASCENSO DE NIVEL",
+            "url": "https://betroia.com/promotion/6a466648dc6ea42935ddee5e",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a466648dc6ea42935ddee5e__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 973348,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "BONO POR ASCENSO DE NIVEL"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a466648dc6ea42935ddee5e__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a466648dc6ea42935ddee5e__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6aba4858a9f6d2fc25de57d6",
+            "title": "AUMENTO DIARIO DE CUOTAS",
+            "url": "https://betroia.com/promotion/6aba4858a9f6d2fc25de57d6",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6aba4858a9f6d2fc25de57d6__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1075497,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "AUMENTO DIARIO DE CUOTAS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6aba4858a9f6d2fc25de57d6__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6aba4858a9f6d2fc25de57d6__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6aba4abaa9f6d2fc25de57de",
+            "title": "AUMENTO DE CUOTAS EN APUESTAS COMBINADAS",
+            "url": "https://betroia.com/promotion/6aba4abaa9f6d2fc25de57de",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6aba4abaa9f6d2fc25de57de__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1132356,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "AUMENTO DE CUOTAS EN APUESTAS COMBINADAS"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6aba4abaa9f6d2fc25de57de__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6aba4abaa9f6d2fc25de57de__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a4666984215517a7d424742",
+            "title": "REEMBOLSO SEMANAL DE APUESTAS DEPORTIVAS VIP",
+            "url": "https://betroia.com/promotion/6a4666984215517a7d424742",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a4666984215517a7d424742__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1093762,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "REEMBOLSO SEMANAL DE APUESTAS DEPORTIVAS VIP"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a4666984215517a7d424742__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a4666984215517a7d424742__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a54ecbe6c283095e72fc87a",
+            "title": "GACHAPÓN LOCO",
+            "url": "https://betroia.com/promotion/6a54ecbe6c283095e72fc87a",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a54ecbe6c283095e72fc87a__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 971868,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "GACHAPÓN LOCO"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a54ecbe6c283095e72fc87a__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a54ecbe6c283095e72fc87a__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a550334eaba873b2a90c1a5",
+            "title": "RUEDA DE LA SUERTE",
+            "url": "https://betroia.com/promotion/6a550334eaba873b2a90c1a5",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a550334eaba873b2a90c1a5__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 941250,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "RUEDA DE LA SUERTE"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a550334eaba873b2a90c1a5__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a550334eaba873b2a90c1a5__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6a5508fbeaba873b2a90c1ac",
+            "title": "REEMBOLSO DE APUESTAS DIARIO",
+            "url": "https://betroia.com/promotion/6a5508fbeaba873b2a90c1ac",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "详情首屏",
+                "screenshot": "promo_6a5508fbeaba873b2a90c1ac__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 981701,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "REEMBOLSO DE APUESTAS DIARIO"
+                ],
+                "src": "baseline/2026-12-04/es/promo_6a5508fbeaba873b2a90c1ac__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/promo_6a5508fbeaba873b2a90c1ac__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "sport",
+            "title": "体育",
+            "url": "https://betroia.com/sport",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "sport__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 580522,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Banner LIGAS DESTACADAS 等；Momios Mejorados；Partidos Destacados（Fútbol/Baloncesto/Tenis/Béisbol）"
+                ],
+                "src": "baseline/2026-12-04/es/sport__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/sport__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_slots",
+            "title": "Slots 大厅",
+            "url": "https://betroia.com/?nav=slot",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "slots__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1389392,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Banner MXN$300,000 15 DÍAS DE PREMIOS；分类条；Categorías Popular / Proveedor Todo；总数 5017"
+                ],
+                "src": "baseline/2026-12-04/es/slots__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/slots__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_lobby",
+            "title": "Live Casino 大厅",
+            "url": "https://betroia.com/casino/live",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "casino_live_lobby__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1089024,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Banner CASHBACK 20%；Inicio/Blackjack/Shows en vivo/Ruleta/Baccarat；TOP 10 Ice Fishing、Crazy Coin Flip…"
+                ],
+                "src": "baseline/2026-12-04/es/casino_live_lobby__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/casino_live_lobby__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_casual",
+            "title": "Casual 大厅",
+            "url": "https://betroia.com/?nav=special",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "casual__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1350217,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "总数 521"
+                ],
+                "src": "baseline/2026-12-04/es/casual__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/casual__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_game_show",
+            "title": "Game show 大厅",
+            "url": "https://betroia.com/?nav=show",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "game_show__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1274662,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "总数 53"
+                ],
+                "src": "baseline/2026-12-04/es/game_show__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/game_show__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_original",
+            "title": "Original 大厅",
+            "url": "https://betroia.com/?nav=original",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "original__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1078169,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "总数 14"
+                ],
+                "src": "baseline/2026-12-04/es/original__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/original__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "vip",
+            "title": "VIP",
+            "url": "https://betroia.com/vip",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "vip__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 885669,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "felix VIP 3，距 VIP 4 差 349 XP；Bono de Nivel、Bono diario de apuestas、Cashback、Bono Deportivo（VIP 4 解锁）"
+                ],
+                "src": "baseline/2026-12-04/es/vip__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/vip__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "providers",
+            "title": "Providers",
+            "url": "https://betroia.com/?nav=provider-list",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶部首屏",
+                "screenshot": "providers__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 581999,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "厂商列表顶部"
+                ],
+                "src": "baseline/2026-12-04/es/providers__01_top.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/providers__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "ks_check",
+            "title": "KS 上下架核对",
+            "url": "https://betroia.com/searcher",
+            "blocks": [
+              {
+                "id": "search_fortune_rainbow",
+                "name": "搜索 FORTUNE RAINBOW",
+                "screenshot": "ks__search_fortune_rainbow.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 160698,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "No hay registros disponibles todavía."
+                ],
+                "src": "baseline/2026-12-04/es/ks__search_fortune_rainbow.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/ks__search_fortune_rainbow.jpg"
+              },
+              {
+                "id": "search_santa_meow_mummy",
+                "name": "搜索 SANTA MEOW MUMMY",
+                "screenshot": "ks__search_santa_meow_mummy.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 160502,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "No hay registros disponibles todavía."
+                ],
+                "src": "baseline/2026-12-04/es/ks__search_santa_meow_mummy.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/ks__search_santa_meow_mummy.jpg"
+              },
+              {
+                "id": "provider_ajoyplay",
+                "name": "Slots Proveedor 搜 Ajoy",
+                "screenshot": "ks__provider_ajoyplay.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 177718,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "¡Vaya! ¡No hay datos disponibles!"
+                ],
+                "src": "baseline/2026-12-04/es/ks__provider_ajoyplay.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/ks__provider_ajoyplay.jpg"
+              }
+            ]
+          },
+          {
+            "id": "invite",
+            "title": "邀请页",
+            "url": "https://betroia.com/affiliate",
+            "blocks": [
+              {
+                "id": "00_rules_full",
+                "name": "邀请页长图",
+                "screenshot": "invite__00_rules_full.jpg",
+                "width": 750,
+                "height": 3000,
+                "bytes": 761303,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-04 17:55–18:18 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Premios por Referidos：邀请 $100、好友 $50、宝箱最高 $300,000（25,000 邀请）、合计 $1,276,360.00；页面文字到底栏为止，无 18+、负责任博彩、许可号"
+                ],
+                "src": "baseline/2026-12-04/es/invite__00_rules_full.jpg",
+                "thumb": "baseline/2026-12-04/thumbs/es/invite__00_rules_full.jpg"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "changes": [
@@ -44640,7 +45577,7 @@ window.DATA = {
       "page_title": "总代 4 注册",
       "area": "注册方式",
       "type": "其他",
-      "content": "Casillas 告知：总代 4 注册改为只能用手机号 + OTP，2026-12-02 07:00 墨西哥时间上线（埃里温 12-02 17:00）。本条不是今天拍到的变化，没有补拍。",
+      "content": "Casillas 告知：总代 4 注册改为只能用手机号 + OTP，12-01 上线，具体时间未告知。本条不是今天拍到的变化，没有补拍。",
       "before": null,
       "after": null,
       "diff": null,
@@ -44668,6 +45605,60 @@ window.DATA = {
       "after": null,
       "diff": null,
       "extra_images": [],
+      "langs": [
+        "es"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "id": "2026-12-04-001",
+      "datetime": "上次拍到 12-03 21:0x，本次 12-04 18:12（西语）、18:21（英文）（埃里温）之间",
+      "date": "2026-12-04",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "page": "lobby_slots",
+      "page_title": "Slots 大厅",
+      "area": "游戏计数",
+      "type": "游戏新增",
+      "content": "Slots 大厅游戏总数 5016 → 5017，多 1 款。西语页面读到 5017，英文补核「Showing 42 of 5017 games」；首屏看不出多的是哪一款。按英文原名搜 FORTUNE RAINBOW、SANTA MEOW MUMMY 仍无结果、Proveedor 仍无 AjoyPlay，所以多出的这一款还不能对上 KS 通知的两款。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-12-03/es/slots__01_top.jpg",
+      "after": "baseline/2026-12-04/es/slots__01_top.jpg",
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-04/en/slots__01_top.jpg"
+      ],
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "id": "2026-12-04-002",
+      "datetime": "12-04 18:16–18:17（埃里温）",
+      "date": "2026-12-04",
+      "lang": [
+        "es"
+      ],
+      "page": "lobby_slots",
+      "page_title": "Slots 大厅 / 首页搜索",
+      "area": "KS 上架复核",
+      "type": "其他",
+      "content": "复核 KS 通知（AjoyPlay FORTUNE RAINBOW、SANTA MEOW MUMMY，12-02 11:04 上架）：首页搜索「FORTUNE RAINBOW」「SANTA MEOW MUMMY」都是「No hay registros disponibles todavía.」；Slots Proveedor 搜「Ajoy」为「¡Vaya! ¡No hay datos disponibles!」，没有 AjoyPlay。前台仍未见这两款。Slots 总数已是 5017（见 2026-12-04-001），但对不上这两款。",
+      "before": null,
+      "after": null,
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-04/es/ks__search_fortune_rainbow.jpg",
+        "baseline/2026-12-04/es/ks__search_santa_meow_mummy.jpg",
+        "baseline/2026-12-04/es/ks__provider_ajoyplay.jpg"
+      ],
       "langs": [
         "es"
       ]
@@ -48152,6 +49143,163 @@ window.DATA = {
         "en": []
       },
       "summary": "西语与 12-01 相同；英文本日未拍（缩范围）"
+    },
+    "2026-12-04": {
+      "captured_at": {
+        "es": "2026-12-04 17:56–17:57",
+        "en": null
+      },
+      "note": "",
+      "es": [
+        {
+          "rank": 1,
+          "name": "Fortune Garuda 1000",
+          "provider": null,
+          "players": 569,
+          "image": "es/home__top10_a.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_a.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_a__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 1,
+          "prev_name": "Fortune Garuda 1000"
+        },
+        {
+          "rank": 2,
+          "name": "Fortune Gems 2",
+          "provider": null,
+          "players": 368,
+          "image": "es/home__top10_a.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_a.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_a__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 2,
+          "prev_name": "Fortune Gems 2"
+        },
+        {
+          "rank": 3,
+          "name": "Lucky Caramelo",
+          "provider": null,
+          "players": 353,
+          "image": "es/home__top10_a.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_a.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_a__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 3,
+          "prev_name": "Lucky Caramelo"
+        },
+        {
+          "rank": 4,
+          "name": "Lucky Caramelo",
+          "provider": null,
+          "players": 510,
+          "image": "es/home__top10_b.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_b.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_b__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 4,
+          "prev_name": "Lucky Caramelo"
+        },
+        {
+          "rank": 5,
+          "name": "Lucky Jaguar 500",
+          "provider": null,
+          "players": 529,
+          "image": "es/home__top10_b.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_b.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_b__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 5,
+          "prev_name": "Lucky Jaguar 500"
+        },
+        {
+          "rank": 6,
+          "name": "Fortune Garuda 500",
+          "provider": null,
+          "players": 318,
+          "image": "es/home__top10_b.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_b.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_b__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 6,
+          "prev_name": "Fortune Garuda 500"
+        },
+        {
+          "rank": 7,
+          "name": "Mines 2",
+          "provider": null,
+          "players": 411,
+          "image": "es/home__top10_c.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_c.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_c__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 7,
+          "prev_name": "Mines 2"
+        },
+        {
+          "rank": 8,
+          "name": "Fortune Gems 3",
+          "provider": null,
+          "players": 382,
+          "image": "es/home__top10_d.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_d.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_d__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 8,
+          "prev_name": "Fortune Gems 3"
+        },
+        {
+          "rank": 9,
+          "name": "Fortune Coins 2",
+          "provider": null,
+          "players": 510,
+          "image": "es/home__top10_e.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_e.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_e__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 9,
+          "prev_name": "Fortune Coins 2"
+        },
+        {
+          "rank": 10,
+          "name": "Joker's Jewels",
+          "provider": null,
+          "players": 502,
+          "image": "es/home__top10_e.jpg",
+          "src": "baseline/2026-12-04/es/home__top10_e.jpg",
+          "thumb": "baseline/2026-12-04/thumbs/es/home__top10_e__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 10,
+          "prev_name": "Joker's Jewels"
+        }
+      ],
+      "en": [],
+      "compare_date": "2026-12-03",
+      "not_captured": [
+        "en"
+      ],
+      "entered": {
+        "es": [],
+        "en": []
+      },
+      "exited": {
+        "es": [],
+        "en": []
+      },
+      "changed_ranks": {
+        "es": [],
+        "en": []
+      },
+      "summary": "西语与 12-03 相同；英文本日未拍（缩范围）"
     }
   },
   "top10_note": "后台「首页组件配置_new」最后更新 11-11 01:32:30 墨西哥时间（埃里温 11/11 11:32），之后没人动过；顺序变了说明可能是动态排序。"
