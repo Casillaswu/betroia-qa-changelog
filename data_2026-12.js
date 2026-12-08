@@ -1,11 +1,11 @@
 window.DATA = {
   "month": "2026-12",
-  "generated_at": "2026-12-06 20:56",
+  "generated_at": "2026-12-08 18:22",
   "timezone": "Asia/Yerevan",
   "timezone_label": "埃里温",
   "site": "betroia.com",
   "viewport": "375×812",
-  "today": "2026-12-06",
+  "today": "2026-12-08",
   "dates": [
     "2026-11-14",
     "2026-11-15",
@@ -25,7 +25,8 @@ window.DATA = {
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-08"
   ],
   "demo_dates": [],
   "demo": {
@@ -47042,6 +47043,512 @@ window.DATA = {
           }
         ]
       }
+    },
+    "2026-12-08": {
+      "_demo": false,
+      "es": {
+        "date": "2026-12-08",
+        "lang": "es",
+        "viewport": "375x812",
+        "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+        "notes": "名义日期 2026-12-08（周二，date +%u=2），按今日补项改跑周一全套瘦身版（12-07 周一没跑成）。17:52 打开 https://betroia.com/ 未跳 ip-restricted。比对对象 12-06；非每日页（整页长图、Live 分类、/affiliate Reglas）比上次拍到的 11-30。作废 2 张（首页整页第一次懒加载未全；活动列表第一次被地址补全带进详情页）。",
+        "pages": [
+          {
+            "id": "home",
+            "title": "首页",
+            "url": "https://betroia.com/",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "顶栏、Banner、分类导航",
+                "screenshot": "home__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 957066,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "顶栏余额 0.84、Depósito。Banner 轮播 MXN$300,000 15 DÍAS DE PREMIOS / CASHBACK 20% / SUBE DE NIVEL $100,000。Buscar。分类条 Lobby/Slots/Original/Casino en vivo/Game show/Juegos casuales/Proveedores。Continuar Jugando（Gates of Olympus 1000、Fortune Gems 2、Fortune Garuda 1000）。实时中奖条。Top 10 juegos。底部 Instala Betroia APP 条。"
+                ],
+                "src": "baseline/2026-12-08/es/home__01_top.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__01_top.jpg"
+              },
+              {
+                "id": "03_torneo",
+                "name": "Torneo",
+                "screenshot": "home__03_torneo.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1417581,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "TORNEO DIARIO DE TADA $20,000.00（Termina en ~16H 07M）；TADA JACKPOT $20,000,000.00（Termina en 23D 16H）"
+                ],
+                "src": "baseline/2026-12-08/es/home__03_torneo.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__03_torneo.jpg"
+              },
+              {
+                "id": "12_top10_a",
+                "name": "TOP 10 横滑 a",
+                "screenshot": "home__top10_a.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 987344,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#01 Fortune Garuda 1000；#02 Fortune Gems 2；#03 露一半"
+                ],
+                "src": "baseline/2026-12-08/es/home__top10_a.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__top10_a.jpg"
+              },
+              {
+                "id": "13_top10_b",
+                "name": "TOP 10 横滑 b",
+                "screenshot": "home__top10_b.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 984586,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#03 Lucky Caramelo；#04 Lucky Caramelo；#05 露一半"
+                ],
+                "src": "baseline/2026-12-08/es/home__top10_b.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__top10_b.jpg"
+              },
+              {
+                "id": "14_top10_c",
+                "name": "TOP 10 横滑 c",
+                "screenshot": "home__top10_c.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1023271,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#05 Lucky Jaguar 500；#06 露一半"
+                ],
+                "src": "baseline/2026-12-08/es/home__top10_c.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__top10_c.jpg"
+              },
+              {
+                "id": "15_top10_d",
+                "name": "TOP 10 横滑 d",
+                "screenshot": "home__top10_d.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 999904,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#06 Fortune Garuda 500；#07 Mines 2；#08"
+                ],
+                "src": "baseline/2026-12-08/es/home__top10_d.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__top10_d.jpg"
+              },
+              {
+                "id": "16_top10_e",
+                "name": "TOP 10 横滑 e",
+                "screenshot": "home__top10_e.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 999920,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "#08 Fortune Gems 3；#09 Fortune Coins 2；#10 Joker's Jewels"
+                ],
+                "src": "baseline/2026-12-08/es/home__top10_e.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__top10_e.jpg"
+              },
+              {
+                "id": "00_full",
+                "name": "首页整页长图",
+                "screenshot": "home__00_full.jpg",
+                "width": 750,
+                "height": 14914,
+                "bytes": 11514479,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "首页整页长图第一次懒加载未全已作废重拍",
+                "items": [
+                  "区块顺序：Banner、Continuar Jugando、Top 10 juegos、Juegos Crash、Slots Populares、Torneo、Slots Explosivas、Casino en Vivo Popular、Exclusivos、Juegos Nuevos、Juegos destacados、Juegos Mexicanos、Deportes top、Proveedores、Juegos de dulces、TADA Game、实时投注、¿Necesitas ayuda para elegir un juego?、页脚（Promoción/Deportes/Sobre Nosotros（含 Descargar la APP）/Juego Responsable/Contactos、18+、负责任博彩、许可文字、800 911 2000）"
+                ],
+                "src": "baseline/2026-12-08/es/home__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/home__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "menu",
+            "title": "菜单抽屉",
+            "url": "https://betroia.com/（底部 Menú）",
+            "blocks": [
+              {
+                "id": "01_drawer",
+                "name": "菜单抽屉",
+                "screenshot": "menu__01_drawer.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 416788,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Invita Y Gana；三图标；Club VIP；Bono；Afiliado；Promociones；Torneo；Descarga La App（Reclama un bono exclusivo）；Centro de Ayuda；Juego responsable"
+                ],
+                "src": "baseline/2026-12-08/es/menu__01_drawer.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/menu__01_drawer.jpg"
+              }
+            ]
+          },
+          {
+            "id": "deposit",
+            "title": "充值入口",
+            "url": "https://betroia.com/deposit（顶栏 Depósito）",
+            "blocks": [
+              {
+                "id": "01_popup",
+                "name": "充值页首屏",
+                "screenshot": "deposit__01_popup.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 220795,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "SPEI、OXXO（未选金额、未提交）"
+                ],
+                "src": "baseline/2026-12-08/es/deposit__01_popup.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/deposit__01_popup.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promotions",
+            "title": "活动列表",
+            "url": "https://betroia.com/promotion",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "活动列表整页长图",
+                "screenshot": "promotions__00_full.jpg",
+                "width": 750,
+                "height": 8784,
+                "bytes": 8904991,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "17 张：1 COFRE DEL TESORO POR REFERIDOS；2 TADA JACKPOT（Termina en 31/12/2026 11:59:59 p.m.）；3 Torneo Diario TADA（Termina en 10/12/2026 11:59:59 p.m.）；4 BONO DE PRIMER DEPÓSITO；5 REEMBOLSO DIARIO PARA NUEVOS USUARIOS；6 REEMBOLSO DIARIO POR PÉRDIDAS；7 REGISTRO DIARIO PARA NUEVOS USUARIOS；8 CHECK-IN DE 7 DÍAS；9 CASHBACK SEMANAL VIP；10 BONO MENSUAL VIP；11 BONO POR ASCENSO DE NIVEL；12 AUMENTO DIARIO DE CUOTAS；13 AUMENTO DE CUOTAS EN APUESTAS COMBINADAS；14 REEMBOLSO SEMANAL DE APUESTAS DEPORTIVAS VIP；15 GACHAPÓN LOCO；16 RUEDA DE LA SUERTE；17 REEMBOLSO DE APUESTAS DIARIO。页签 Todo/General/Evento VIP/Deportes/Torneos"
+                ],
+                "src": "baseline/2026-12-08/es/promotions__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/promotions__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "sport",
+            "title": "体育",
+            "url": "https://betroia.com/sport",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "体育顶部",
+                "screenshot": "sport__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 579686,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "LIGAS DESTACADAS；Momios Mejorados；Partidos Destacados；Fútbol/Baloncesto/Tenis/Béisbol"
+                ],
+                "src": "baseline/2026-12-08/es/sport__01_top.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/sport__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_slots",
+            "title": "Slots 大厅",
+            "url": "https://betroia.com/?nav=slot",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "Slots 整页",
+                "screenshot": "slots__00_full.jpg",
+                "width": 750,
+                "height": 7190,
+                "bytes": 6172530,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 5017 juegos；Categorías Popular / Proveedor Todo；页脚 18+、Gordon Moody、PERMISO DGJS/SCEVF/P-06/2005-TER"
+                ],
+                "src": "baseline/2026-12-08/es/slots__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/slots__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_lobby",
+            "title": "Live Casino 大厅",
+            "url": "https://betroia.com/casino/live",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "Live 大厅顶部",
+                "screenshot": "casino_live_lobby__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 923656,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "子导航 Inicio/Blackjack/Shows en vivo/Ruleta…；Top 10 juegos；Juegos Populares"
+                ],
+                "src": "baseline/2026-12-08/es/casino_live_lobby__01_top.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/casino_live_lobby__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_category",
+            "title": "Live Casino 分类页",
+            "url": "https://betroia.com/?nav=live",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "Live 分类整页",
+                "screenshot": "casino_live_cat__00_full.jpg",
+                "width": 750,
+                "height": 7190,
+                "bytes": 5618888,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 338 juegos"
+                ],
+                "src": "baseline/2026-12-08/es/casino_live_cat__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/casino_live_cat__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_casual",
+            "title": "Casual 大厅",
+            "url": "https://betroia.com/?nav=special",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "Casual 整页",
+                "screenshot": "casual__00_full.jpg",
+                "width": 750,
+                "height": 7190,
+                "bytes": 6072039,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 519 juegos"
+                ],
+                "src": "baseline/2026-12-08/es/casual__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/casual__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_game_show",
+            "title": "Game show 大厅",
+            "url": "https://betroia.com/?nav=show",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "Game show 整页",
+                "screenshot": "game_show__00_full.jpg",
+                "width": 750,
+                "height": 7190,
+                "bytes": 5819979,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 53 juegos"
+                ],
+                "src": "baseline/2026-12-08/es/game_show__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/game_show__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_original",
+            "title": "Original 大厅",
+            "url": "https://betroia.com/?nav=original",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "Original 整页",
+                "screenshot": "original__00_full.jpg",
+                "width": 750,
+                "height": 4234,
+                "bytes": 1862807,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 14 los 14 juegos"
+                ],
+                "src": "baseline/2026-12-08/es/original__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/original__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "vip",
+            "title": "VIP",
+            "url": "https://betroia.com/vip",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "VIP 整页",
+                "screenshot": "vip__00_full.jpg",
+                "width": 750,
+                "height": 3844,
+                "bytes": 1620060,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "felix VIP 3，651/1000 XP；Bono de Nivel、Bono diario de apuestas、Cashback、Bono Deportivo（VIP 4）、Bono Mensual（VIP 5）、Soporte VIP（VIP 10）、Bono Exclusivo（VIP 13）、Sorteos Premium（VIP 15）；8 条常见问题"
+                ],
+                "src": "baseline/2026-12-08/es/vip__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/vip__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "providers",
+            "title": "Proveedores",
+            "url": "https://betroia.com/?nav=provider-list",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "厂商整页",
+                "screenshot": "providers__00_full.jpg",
+                "width": 750,
+                "height": 6194,
+                "bytes": 1283716,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "TaDa、Pragmatic Play、Rectangle Games、PG Soft、Original、Evolution、3 Oaks Gaming、BlackWhite 等"
+                ],
+                "src": "baseline/2026-12-08/es/providers__00_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/providers__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "invite",
+            "title": "邀请/代理",
+            "url": "https://betroia.com/affiliate",
+            "blocks": [
+              {
+                "id": "00_rules_full",
+                "name": "Premios por Referidos 整页",
+                "screenshot": "invite__00_rules_full.jpg",
+                "width": 750,
+                "height": 3000,
+                "bytes": 753179,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "邀请 $100、好友 $50；Depósito $0 + Apuesta $300 → +$100；Referidos Diarios 0/10；Bono del cofre de referidos 23 个宝箱（$50…$300,000）；合计 $1,276,360.00；无 18+、负责任博彩、许可号"
+                ],
+                "src": "baseline/2026-12-08/es/invite__00_rules_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/invite__00_rules_full.jpg"
+              },
+              {
+                "id": "04_rules_full",
+                "name": "Reglas 页签整页",
+                "screenshot": "invite__04_rules_full.jpg",
+                "width": 750,
+                "height": 4618,
+                "bytes": 1183114,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-08 17:52–18:10 +0400（埃里温）",
+                "notes": "URL https://betroia.com/affiliate/rules",
+                "items": [
+                  "Detalle del Nivel del Equipo（Lv0–Lv5）；Detalles de la comisión de afiliados；Juegos Elegibles para Comisión；Calculadora de Comisiones；¿Cómo funciona la comisión?；底部许可与 JUEGO RESPONSABLEMENTE 文字"
+                ],
+                "src": "baseline/2026-12-08/es/invite__04_rules_full.jpg",
+                "thumb": "baseline/2026-12-08/thumbs/es/invite__04_rules_full.jpg"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "changes": [
@@ -47384,6 +47891,56 @@ window.DATA = {
       ],
       "langs": [
         "es"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "id": "2026-12-08-001",
+      "datetime": "上次拍到 12-06 20:2x，本次 12-08 18:0x（西语）、18:1x（英文）（埃里温）之间",
+      "date": "2026-12-08",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "page": "lobby_casual",
+      "page_title": "Casual 大厅",
+      "area": "游戏计数",
+      "type": "游戏删减",
+      "content": "Juegos casuales 大厅游戏总数 521 → 519，少 2 款。西语「Mostrar 42 los 519 juegos」，英文补核「Showing 42 of 519 games」（英文只读了文字，没存图）；首屏看不出少的是哪两款。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-12-06/es/casual__01_top.jpg",
+      "after": "baseline/2026-12-08/es/casual__00_full.jpg",
+      "diff": null,
+      "extra_images": [],
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "id": "2026-12-08-002",
+      "datetime": "上次拍到 11-30 18:1x，本次 12-08 18:0x（西语）、18:1x（英文）（埃里温）之间",
+      "date": "2026-12-08",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "page": "live_category",
+      "page_title": "Live Casino 分类页",
+      "area": "游戏计数",
+      "type": "游戏新增",
+      "content": "Live Casino 分类页（/?nav=live）游戏总数 326 → 338，多 12 款。西语「Mostrar 42 los 338 juegos」，英文补核「Showing 42 of 338 games」（英文只读了文字，没存图）。这一页平日不拍，12 款是 11-30 到 12-08 之间哪天加的不清楚；12-01 Game show 46 → 53 那 7 款可能也算在里面，未核。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-11-30/es/casino_live_cat__00_full.jpg",
+      "after": "baseline/2026-12-08/es/casino_live_cat__00_full.jpg",
+      "diff": null,
+      "extra_images": [],
+      "langs": [
+        "es",
+        "en"
       ]
     },
     {
@@ -51337,6 +51894,163 @@ window.DATA = {
         "en": []
       },
       "summary": "西语与 12-05 相同；英文本日未拍（缩范围）"
+    },
+    "2026-12-08": {
+      "captured_at": {
+        "es": "2026-12-08 17:53",
+        "en": null
+      },
+      "note": "",
+      "es": [
+        {
+          "rank": 1,
+          "name": "Fortune Garuda 1000",
+          "provider": "TADA",
+          "players": 392,
+          "image": "es/home__top10_a.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_a.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_a__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 1,
+          "prev_name": "Fortune Garuda 1000（TADA）"
+        },
+        {
+          "rank": 2,
+          "name": "Fortune Gems 2",
+          "provider": "TADA",
+          "players": 330,
+          "image": "es/home__top10_a.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_a.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_a__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 2,
+          "prev_name": "Fortune Gems 2（TADA）"
+        },
+        {
+          "rank": 3,
+          "name": "Lucky Caramelo",
+          "provider": "Rectangle",
+          "players": 442,
+          "image": "es/home__top10_b.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_b.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_b__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 3,
+          "prev_name": "Lucky Caramelo（Rectangle）"
+        },
+        {
+          "rank": 4,
+          "name": "Lucky Caramelo",
+          "provider": "TADA",
+          "players": 457,
+          "image": "es/home__top10_b.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_b.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_b__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 4,
+          "prev_name": "Lucky Caramelo（TADA）"
+        },
+        {
+          "rank": 5,
+          "name": "Lucky Jaguar 500",
+          "provider": "TADA",
+          "players": 385,
+          "image": "es/home__top10_c.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_c.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_c__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 5,
+          "prev_name": "Lucky Jaguar 500（TADA）"
+        },
+        {
+          "rank": 6,
+          "name": "Fortune Garuda 500",
+          "provider": "TADA",
+          "players": 346,
+          "image": "es/home__top10_d.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_d.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_d__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 6,
+          "prev_name": "Fortune Garuda 500（TADA）"
+        },
+        {
+          "rank": 7,
+          "name": "Mines 2",
+          "provider": null,
+          "players": 402,
+          "image": "es/home__top10_d.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_d.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_d__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 7,
+          "prev_name": "Mines 2"
+        },
+        {
+          "rank": 8,
+          "name": "Fortune Gems 3",
+          "provider": "TADA",
+          "players": 484,
+          "image": "es/home__top10_e.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_e.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_e__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 8,
+          "prev_name": "Fortune Gems 3（TADA）"
+        },
+        {
+          "rank": 9,
+          "name": "Fortune Coins 2",
+          "provider": "TADA",
+          "players": 323,
+          "image": "es/home__top10_e.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_e.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_e__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 9,
+          "prev_name": "Fortune Coins 2（TADA）"
+        },
+        {
+          "rank": 10,
+          "name": "Joker's Jewels",
+          "provider": "Pragmatic Play",
+          "players": 396,
+          "image": "es/home__top10_e.jpg",
+          "src": "baseline/2026-12-08/es/home__top10_e.jpg",
+          "thumb": "baseline/2026-12-08/thumbs/es/home__top10_e__top10.jpg",
+          "status": "不变",
+          "status_label": "不变",
+          "prev_rank": 10,
+          "prev_name": "Joker's Jewels（Pragmatic Play）"
+        }
+      ],
+      "en": [],
+      "compare_date": "2026-12-06",
+      "not_captured": [
+        "en"
+      ],
+      "entered": {
+        "es": [],
+        "en": []
+      },
+      "exited": {
+        "es": [],
+        "en": []
+      },
+      "changed_ranks": {
+        "es": [],
+        "en": []
+      },
+      "summary": "西语与 12-06 相同；英文本日未拍（缩范围）"
     }
   },
   "top10_note": "后台「首页组件配置_new」最后更新 11-11 01:32:30 墨西哥时间（埃里温 11/11 11:32），之后没人动过；顺序变了说明可能是动态排序。"
