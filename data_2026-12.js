@@ -1,6 +1,6 @@
 window.DATA = {
   "month": "2026-12",
-  "generated_at": "2026-12-08 18:22",
+  "generated_at": "2026-12-09 11:56",
   "timezone": "Asia/Yerevan",
   "timezone_label": "埃里温",
   "site": "betroia.com",
@@ -52053,5 +52053,16483 @@ window.DATA = {
       "summary": "西语与 12-06 相同；英文本日未拍（缩范围）"
     }
   },
-  "top10_note": "后台「首页组件配置_new」最后更新 11-11 01:32:30 墨西哥时间（埃里温 11/11 11:32），之后没人动过；顺序变了说明可能是动态排序。"
+  "top10_note": "后台「首页组件配置_new」最后更新 11-11 01:32:30 墨西哥时间（埃里温 11/11 11:32），之后没人动过；顺序变了说明可能是动态排序。",
+  "homepage": {
+    "generated_at": "2026-12-09 11:56",
+    "row_fields": [
+      "position",
+      "game_id",
+      "game_slug",
+      "game_name",
+      "vendor_name",
+      "first_screen",
+      "image_status",
+      "name_as_read",
+      "id_status",
+      "note",
+      "prize"
+    ],
+    "sections": [
+      {
+        "key": "top10",
+        "name_es": "Top 10 juegos",
+        "name_en": "Top 10 Games",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 6,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": null,
+        "home_order": 2,
+        "auto_added": null
+      },
+      {
+        "key": "crash",
+        "name_es": "Juegos Crash",
+        "name_en": "Crash Games",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e70153eb6ceda3bf03aa3",
+        "section_url": "/gamelist/6b0e70153eb6ceda3bf03aa3",
+        "home_order": 3,
+        "auto_added": null
+      },
+      {
+        "key": "popular_slots",
+        "name_es": "Slots Populares",
+        "name_en": "Popular Slots",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e700e3eb6ceda3bf03a62",
+        "section_url": "/gamelist/6b0e700e3eb6ceda3bf03a62",
+        "home_order": 4,
+        "auto_added": null
+      },
+      {
+        "key": "tournament",
+        "name_es": "Torneo",
+        "name_en": "Tournament",
+        "kind": "tournament",
+        "tracked": null,
+        "note": "条目是锦标赛（如 TADA JACKPOT），不是游戏；不参与跨区块重复",
+        "first_screen_count": null,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": null,
+        "home_order": 5,
+        "auto_added": null
+      },
+      {
+        "key": "explosive_slots",
+        "name_es": "Slots Explosivas",
+        "name_en": "Explosive Slots",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e70143eb6ceda3bf03a9f",
+        "section_url": "/gamelist/6b0e70143eb6ceda3bf03a9f",
+        "home_order": 6,
+        "auto_added": null
+      },
+      {
+        "key": "live_popular",
+        "name_es": "Casino en Vivo Popular",
+        "name_en": "Live Casino Popular",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e700e3eb6ceda3bf03a63",
+        "section_url": "/gamelist/6b0e700e3eb6ceda3bf03a63",
+        "home_order": 7,
+        "auto_added": null
+      },
+      {
+        "key": "exclusives",
+        "name_es": "Exclusivos",
+        "name_en": "Exclusives",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e70153eb6ceda3bf03aa6",
+        "section_url": "/gamelist/6b0e70153eb6ceda3bf03aa6",
+        "home_order": 8,
+        "auto_added": null
+      },
+      {
+        "key": "new_games",
+        "name_es": "Juegos Nuevos",
+        "name_en": "New Games",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": null,
+        "section_id": "6b0e70123eb6ceda3bf03a94",
+        "section_url": "/gamelist/6b0e70123eb6ceda3bf03a94",
+        "home_order": 9,
+        "auto_added": null
+      },
+      {
+        "key": "featured",
+        "name_es": "Juegos destacados",
+        "name_en": "Featured Games",
+        "kind": "banner",
+        "tracked": null,
+        "note": "大图推广卡，不是标准游戏行",
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": null,
+        "section_url": null,
+        "home_order": 10,
+        "auto_added": null
+      },
+      {
+        "key": "mexican",
+        "name_es": "Juegos Mexicanos",
+        "name_en": "Mexican Games",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70123eb6ceda3bf03a95",
+        "section_url": "/gamelist/6b0e70123eb6ceda3bf03a95",
+        "home_order": 11,
+        "auto_added": null
+      },
+      {
+        "key": "providers",
+        "name_es": "Proveedores",
+        "name_en": "Providers",
+        "kind": "provider",
+        "tracked": null,
+        "note": "条目是厂商，不是游戏；不参与跨区块重复",
+        "first_screen_count": null,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": "/providers",
+        "home_order": 13,
+        "auto_added": null
+      },
+      {
+        "key": "candy",
+        "name_es": "Juegos de dulces",
+        "name_en": "Candy Games",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70153eb6ceda3bf03aa4",
+        "section_url": "/gamelist/6b0e70153eb6ceda3bf03aa4",
+        "home_order": 14,
+        "auto_added": null
+      },
+      {
+        "key": "tada_game",
+        "name_es": "TADA Game",
+        "name_en": "TADA Game",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70123eb6ceda3bf03a92",
+        "section_url": "/gamelist/6b0e70123eb6ceda3bf03a92",
+        "home_order": 15,
+        "auto_added": null
+      },
+      {
+        "key": "rectangle",
+        "name_es": "Rectangle",
+        "name_en": "Rectangle",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70163eb6ceda3bf03aa7",
+        "section_url": "/gamelist/6b0e70163eb6ceda3bf03aa7",
+        "home_order": 16,
+        "auto_added": null
+      },
+      {
+        "key": "pragmatic",
+        "name_es": "Pragmatic Play",
+        "name_en": "Pragmatic Play",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70143eb6ceda3bf03aa1",
+        "section_url": "/gamelist/6b0e70143eb6ceda3bf03aa1",
+        "home_order": 17,
+        "auto_added": null
+      },
+      {
+        "key": "wild_west",
+        "name_es": "Oeste",
+        "name_en": "Wild West",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70123eb6ceda3bf03a96",
+        "section_url": "/gamelist/6b0e70123eb6ceda3bf03a96",
+        "home_order": 18,
+        "auto_added": null
+      },
+      {
+        "key": "slots_777",
+        "name_es": "Slots 777",
+        "name_en": "777 Slots",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70153eb6ceda3bf03aa5",
+        "section_url": "/gamelist/6b0e70153eb6ceda3bf03aa5",
+        "home_order": 19,
+        "auto_added": null
+      },
+      {
+        "key": "bingo",
+        "name_es": "Bingo",
+        "name_en": "Bingo",
+        "kind": "game",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70113eb6ceda3bf03a8f",
+        "section_url": "/gamelist/6b0e70113eb6ceda3bf03a8f",
+        "home_order": 20,
+        "auto_added": null
+      },
+      {
+        "key": "popular_list",
+        "name_es": "Juegos populares",
+        "name_en": "Popular Games",
+        "kind": "list",
+        "tracked": null,
+        "note": "带「Jugar」按钮的竖排列表",
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": null,
+        "section_url": null,
+        "home_order": null,
+        "auto_added": null
+      },
+      {
+        "key": "all_games",
+        "name_es": "Todos",
+        "name_en": "All Games",
+        "kind": "list",
+        "tracked": null,
+        "note": null,
+        "first_screen_count": 8,
+        "first_screen_note": "推定：桌面每区块 1–8 位",
+        "section_id": "6b0e70153eb6ceda3bf03aa2",
+        "section_url": "/gamelist/6b0e70153eb6ceda3bf03aa2",
+        "home_order": 21,
+        "auto_added": null
+      },
+      {
+        "key": "continuar",
+        "name_es": "Continuar Jugando",
+        "name_en": "Continue Playing",
+        "kind": "personal",
+        "tracked": false,
+        "note": "个人化区块（每个账号不同），先排除",
+        "first_screen_count": null,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": null,
+        "home_order": 1,
+        "auto_added": null
+      },
+      {
+        "key": "sports_top",
+        "name_es": "Deportes top",
+        "name_en": "Top Sports",
+        "kind": "events",
+        "tracked": false,
+        "note": "体育赛事卡，不是游戏配置，先排除",
+        "first_screen_count": null,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": null,
+        "home_order": 12,
+        "auto_added": null
+      },
+      {
+        "key": "recent_bets",
+        "name_es": "Apostado Recientemente",
+        "name_en": "Recent Bets",
+        "kind": "dynamic",
+        "tracked": false,
+        "note": "实时投注动态，先排除",
+        "first_screen_count": null,
+        "first_screen_note": null,
+        "section_id": null,
+        "section_url": null,
+        "home_order": null,
+        "auto_added": null
+      }
+    ],
+    "section_order": [
+      "continuar",
+      "top10",
+      "crash",
+      "popular_slots",
+      "tournament",
+      "explosive_slots",
+      "live_popular",
+      "exclusives",
+      "new_games",
+      "featured",
+      "mexican",
+      "sports_top",
+      "providers",
+      "candy",
+      "tada_game",
+      "rectangle",
+      "pragmatic",
+      "wild_west",
+      "slots_777",
+      "bingo",
+      "all_games"
+    ],
+    "snapshots": {
+      "2026-11-14": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-14",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-14/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-11-14/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-15": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-15 20:38",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-15/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-11-15/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-16": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-16 20:17",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-16/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-11-16/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-17": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-17 20:15",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-17/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-11-17/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-18": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-18 20:03",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-18/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-18/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-18/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-19": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-19 18:07",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-19/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-19/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-19/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-20": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-20 17:58",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-20/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-20/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-20/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-21": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-21 17:59",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-21/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-21/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-21/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-24": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-24 17:58",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-24/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-24/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-24/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-25": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-25 17:55",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-25/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-25/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-25/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-26": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-26 18:02",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-26/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-26/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-26/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-28": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-28 18:00",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-28/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-28/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-28/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-29": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-29 17:56",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-29/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-29/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-29/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-11-30": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-11-30 17:58",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-30/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-11-30/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-11-30/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-01": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-01 18:01",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-01/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-01/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-12-01/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-03": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-03",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-03/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-03/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-12-03/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-04": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-04 17:56",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-04/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 3 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Rectangle，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "顺位对应(未核)",
+                "回填自 baseline/2026-12-04/top10.json（西语）；同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)；ID 未补上（ambiguous）；按顺位对应补：第 4 位在有厂商/slug 的日子（2026-11-14…2026-12-09，共 8 天）都是 Tada，本日前台没显示厂商（未核）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name_unique",
+                "回填自 baseline/2026-12-04/top10.json（西语）；厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-05": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-05",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-05/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-12-05/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-06": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-06 20:25",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-06/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-12-06/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-08": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-08 17:53",
+            "backfilled": true,
+            "source": "前台（回填）",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 1000",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Gems 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Caramelo",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Lucky Jaguar 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "历史截图未核",
+                "Fortune Garuda 500",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "",
+                "Mines 2",
+                "Originals",
+                "0",
+                "历史截图未核",
+                "Mines 2",
+                "name_unique",
+                "回填自 baseline/2026-12-08/top10.json（西语）；厂商取自对照表",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Gems 3",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "历史截图未核",
+                "Fortune Coins 2",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "历史截图未核",
+                "Joker's Jewels",
+                "name+vendor",
+                "回填自 baseline/2026-12-08/top10.json（西语）",
+                ""
+              ]
+            ]
+          }
+        }
+      },
+      "2026-12-09": {
+        "sections": {
+          "Top 10 Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "1008299",
+                "fortune-garuda-1000-by-tada",
+                "Fortune Garuda 1000",
+                "Tada",
+                "1",
+                "未检查",
+                "Garuda de la Fortuna 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                2,
+                "100802070",
+                "fortune-gems-2-by-tada",
+                "Fortune Gems 2",
+                "Tada",
+                "1",
+                "未检查",
+                "Gemas de la Fortuna 2",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                3,
+                "3010033",
+                "lucky-caramelo-by-rectangle",
+                "Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                4,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "1",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                5,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "1",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "1008266",
+                "fortune-garuda-500-by-tada",
+                "Fortune Garuda 500",
+                "Tada",
+                "1",
+                "未检查",
+                "Garuda de la Fortuna 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "5021",
+                "mines-2-1",
+                "Mines 2",
+                "Originals",
+                "0",
+                "未检查",
+                "Minas 2",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                8,
+                "100802155",
+                "fortune-gems-3-by-tada",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "1008226",
+                "fortune-coins-2-by-tada",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Fortune Coins 2",
+                "slug名+name+vendor",
+                "名称取自 Casillas 截图（英文页），西语卡面名未读",
+                ""
+              ],
+              [
+                10,
+                "100602012",
+                "jokers-jewels-by-pragmatic-play",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joker's Jewels",
+                "slug名+name+vendor",
+                "名称取自 Casillas 截图（英文页），西语卡面名未读",
+                ""
+              ]
+            ]
+          },
+          "Crash Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "1027",
+                "aviator-1",
+                "Aviator",
+                "Originals",
+                "1",
+                "未检查",
+                "Aviador",
+                "name+vendor",
+                "完整列表 36 张（gamelist 页）",
+                ""
+              ],
+              [
+                2,
+                "109709004",
+                "aviator-by-spribe",
+                "Aviator",
+                "Spribe",
+                "1",
+                "未检查",
+                "Aviador",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                3,
+                "102000197",
+                "",
+                "Balloon Mania",
+                "BGaming",
+                "1",
+                "未检查",
+                "Balloon Mania",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                4,
+                "102000002",
+                "",
+                "Aviamasters",
+                "BGaming",
+                "1",
+                "未检查",
+                "Maestros de Aviación",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                5,
+                "100609001",
+                "spaceman-by-pragmatic-play",
+                "Spaceman",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Spaceman",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "1121002",
+                "",
+                "Balloon",
+                "SmartSoft",
+                "1",
+                "未检查",
+                "Globo",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "100609003",
+                "",
+                "High Flyer",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "High Flyer",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                8,
+                "100609002",
+                "",
+                "Big Bass Crash",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Big Bass Crash",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "1129109",
+                "",
+                "Fortune Crash",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque de la Fortuna",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                10,
+                "1129100",
+                "",
+                "Crash Infinity",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque Infinito",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                11,
+                "102000151",
+                "",
+                "Dragon's Crash",
+                "BGaming",
+                "0",
+                "未检查",
+                "Dragon's Crash",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1121017",
+                "",
+                "HelicopterX",
+                "SmartSoft",
+                "0",
+                "未检查",
+                "HelicópteroX",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                13,
+                "1080001",
+                "",
+                "America Goal Crash",
+                "Triple Cherry",
+                "0",
+                "未检查",
+                "Choque de Gol América",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                14,
+                "100801005",
+                "",
+                "Crash Goal",
+                "Tada",
+                "0",
+                "未检查",
+                "Crash Gol",
+                "name+vendor+区块清单",
+                "",
+                ""
+              ],
+              [
+                15,
+                "1121019",
+                "",
+                "Crash Duel X",
+                "SmartSoft",
+                "0",
+                "未检查",
+                "Duelo de Crash X",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                16,
+                "1129102",
+                "",
+                "Crash Extreme",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque Extremo",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                17,
+                "1129090",
+                "",
+                "Electric Crash",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque Eléctrico",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                18,
+                "1121001",
+                "jetx-by-smartsoft",
+                "JetX",
+                "SmartSoft",
+                "0",
+                "未检查",
+                "JetX",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                19,
+                "1051002",
+                "",
+                "BalloniX",
+                "InOut",
+                "0",
+                "未检查",
+                "BalloniX",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                20,
+                "104001017",
+                "",
+                "The Incredible Balloon Machine",
+                "Microgaming",
+                "0",
+                "未检查",
+                "The Incredible Balloon Machine",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                21,
+                "104402093",
+                "",
+                "Balloons",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Balloons",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                22,
+                "1083130",
+                "",
+                "Frog Rocket",
+                "KA Gaming",
+                "0",
+                "未检查",
+                "Cohete Rana",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                23,
+                "1129105",
+                "",
+                "First Balloon",
+                "PopOK",
+                "0",
+                "未检查",
+                "Primer Globo",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                24,
+                "100802199",
+                "",
+                "Crash Puck",
+                "Tada",
+                "0",
+                "未检查",
+                "Crash de Hockey",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                25,
+                "1129107",
+                "",
+                "Xmas Crash",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque de Navidad",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                26,
+                "104402155",
+                "",
+                "Speed Crash",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Speed Crash",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                27,
+                "1051001",
+                "",
+                "Avia Fly",
+                "InOut",
+                "0",
+                "未检查",
+                "Avia Fly",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                28,
+                "1129106",
+                "",
+                "Halloween Crash",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque de Halloween",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                29,
+                "1080002",
+                "",
+                "GOAL Crash",
+                "Triple Cherry",
+                "0",
+                "未检查",
+                "Choque de Gol",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                30,
+                "100801003",
+                "",
+                "Crash Bonus",
+                "Tada",
+                "0",
+                "未检查",
+                "Bono Crash",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                31,
+                "1121003",
+                "",
+                "JetX3",
+                "SmartSoft",
+                "0",
+                "未检查",
+                "JetX3",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                32,
+                "1129103",
+                "",
+                "CrashoSaurus",
+                "PopOK",
+                "0",
+                "未检查",
+                "CrashoSaurus",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                33,
+                "1129104",
+                "",
+                "Hezarfen Crash",
+                "PopOK",
+                "0",
+                "未检查",
+                "Choque de Hezarfen",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                34,
+                "100802170",
+                "",
+                "Crash Touchdown",
+                "Tada",
+                "0",
+                "未检查",
+                "Crash Touchdown",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                35,
+                "1137003",
+                "",
+                "Crash X",
+                "Turbo Games",
+                "0",
+                "未检查",
+                "Crash X",
+                "name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                36,
+                "1137010",
+                "crash-x-football-edition-by-turbo-games",
+                "Crash X Football Edition",
+                "Turbo Games",
+                "0",
+                "未检查",
+                "Crash X Edición Fútbol",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ]
+            ]
+          },
+          "Popular Slots": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100802210",
+                "jackpot-joker-fever-by-tada",
+                "Jackpot Joker FEVER",
+                "Tada",
+                "1",
+                "未检查",
+                "Fiebre del Comodín del Jackpot",
+                "slug名+name+vendor",
+                "卡面名「Fiebre del Comodín del Jackpot」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "",
+                "golden-jaguar-by-lucky8-games",
+                "Jaguar Dorado",
+                "Lucky8 Games",
+                "1",
+                "未检查",
+                "Jaguar Dorado",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                3,
+                "",
+                "gates-of-olympus-xmas-1000-by-pragmatic-play",
+                "Puertas del Olimpo Navidad 1000",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Puertas del Olimpo Navidad 1000",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                4,
+                "100402131",
+                "pinata-wins-by-pg-soft",
+                "Pinata Wins",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Piñata Gana",
+                "slug名+name+vendor",
+                "卡面名「Piñata Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "3010073",
+                "prism-riches-by-rectangle",
+                "Prism Riches",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Riquezas Prismáticas",
+                "slug名+name+vendor",
+                "卡面名「Riquezas Prismáticas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "100402059",
+                "fortune-ox-by-pg-soft",
+                "Fortune Ox",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Buey de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Buey de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "100402089",
+                "fortune-rabbit-by-pg-soft",
+                "Fortune Rabbit",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Conejo de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Conejo de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100802058",
+                "money-coming-by-tada",
+                "Money Coming",
+                "Tada",
+                "1",
+                "未检查",
+                "Dinero en Camino",
+                "slug名+name+vendor",
+                "卡面名「Dinero en Camino」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "100402125",
+                "fortune-dragon-by-pg-soft",
+                "Fortune Dragon",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Dragón de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Dragón de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "3010043",
+                "firecrackers-fortune-by-rectangle",
+                "Firecrackers Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de los Petardos",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de los Petardos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "1008224",
+                "100-blazing-clover-by-tada",
+                "100 Blazing Clover",
+                "Tada",
+                "0",
+                "未检查",
+                "100 Tréboles Ardientes",
+                "slug名+name+vendor",
+                "卡面名「100 Tréboles Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                12,
+                "100602491",
+                "gates-of-olympus-super-scatter-by-pragmatic-play",
+                "Gates of Olympus Super Scatter",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo Súper Scatter",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo Súper Scatter」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "1008299",
+                "fortune-garuda-1000-by-tada",
+                "Fortune Garuda 1000",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "100802070",
+                "fortune-gems-2-by-tada",
+                "Fortune Gems 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 2",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "1008266",
+                "fortune-garuda-500-by-tada",
+                "Fortune Garuda 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                17,
+                "3010033",
+                "lucky-caramelo-by-rectangle",
+                "Lucky Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                18,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                19,
+                "100802155",
+                "fortune-gems-3-by-tada",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                20,
+                "1008226",
+                "fortune-coins-2-by-tada",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna 2",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "100602012",
+                "jokers-jewels-by-pragmatic-play",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "100802209",
+                "fortune-gems-500-by-tada",
+                "Fortune Gems 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 500",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "100600013",
+                "gates-of-olympus-1000-by-pragmatic-play",
+                "Gates of Olympus 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo 1000",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "100802007",
+                "fortune-gems-by-tada",
+                "Fortune Gems",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "100802207",
+                "3-coin-wild-horse-by-tada",
+                "3 Coin Wild Horse",
+                "Tada",
+                "0",
+                "未检查",
+                "Caballo Salvaje de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Caballo Salvaje de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "100802147",
+                "lucky-jaguar-by-tada",
+                "Lucky Jaguar",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "100802204",
+                "tigre-da-sorte-by-tada",
+                "Tigre Da Sorte",
+                "Tada",
+                "0",
+                "未检查",
+                "Tigre de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "100402010",
+                "fortune-tiger-by-pg-soft",
+                "Fortune Tiger",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Tigre de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "100802196",
+                "10-sparkling-crown-by-tada",
+                "10 Sparkling Crown",
+                "Tada",
+                "0",
+                "未检查",
+                "10 Coronas Brillantes",
+                "slug名+name+vendor",
+                "卡面名「10 Coronas Brillantes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "100802200",
+                "fortune-coins-by-tada",
+                "Fortune Coins",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                31,
+                "3010057",
+                "firecrackers-fortune-100-by-rectangle",
+                "Firecrackers Fortune 100",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de Petardos 100",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de Petardos 100」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "3010051",
+                "lucky-caramelo-1000-by-rectangle",
+                "Lucky Caramelo 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte 1000",
+                "slug名+name+vendor",
+                "卡面名「Caramelo de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "3010040",
+                "swaggy-caramelo-super-prize-by-rectangle",
+                "Swaggy Caramelo Super Prize",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Súper Premio Swaggy Caramelo",
+                "slug名+name+vendor",
+                "卡面名「Súper Premio Swaggy Caramelo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "100802202",
+                "lucky-jaguar-2-by-tada",
+                "Lucky Jaguar 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 2",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "3010063",
+                "aries-reactor-of-fortune-by-rectangle",
+                "Aries Reactor of Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Reactor de la Fortuna de Aries",
+                "slug名+name+vendor",
+                "卡面名「Reactor de la Fortuna de Aries」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "3010001",
+                "swaggy-caramelo-by-rectangle",
+                "Swaggy Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo Elegante",
+                "slug名+name+vendor",
+                "卡面名「Caramelo Elegante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "1008268",
+                "joker-coins-unlimited-fortune-by-tada",
+                "Joker Coins Unlimited Fortune",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas del Comodín Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas del Comodín Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "100802161",
+                "money-coming-expanded-bets-by-tada",
+                "Money Coming Expanded Bets",
+                "Tada",
+                "0",
+                "未检查",
+                "Dinero en Camino: Apuestas Ampliadas",
+                "slug名+name+vendor",
+                "卡面名「Dinero en Camino: Apuestas Ampliadas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "1008298",
+                "3-coin-golden-peacock-by-tada",
+                "3 Coin Golden Peacock",
+                "Tada",
+                "0",
+                "未检查",
+                "Pavo Real Dorado de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Pavo Real Dorado de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "100602067",
+                "gold-party-by-pragmatic-play",
+                "Gold Party",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Fiesta Dorada",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Dorada」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                41,
+                "1008315",
+                "3-gold-seeker-by-tada",
+                "3 Gold Seeker",
+                "Tada",
+                "0",
+                "未检查",
+                "3 Buscadores de Oro",
+                "slug名+name+vendor",
+                "卡面名「3 Buscadores de Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Explosive Slots": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "1006672",
+                "gates-of-olympus-2500-by-pragmatic-play",
+                "Gates of Olympus 2500",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Gates of Olympus 2500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                2,
+                "3010051",
+                "lucky-caramelo-1000-by-rectangle",
+                "Lucky Caramelo 1000",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Caramelo de la Suerte 1000",
+                "slug名+name+vendor",
+                "卡面名「Caramelo de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100602349",
+                "sugar-rush-1000-by-pragmatic-play",
+                "Sugar Rush 1000",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Carrera de Azúcar 1000",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100602020",
+                "5-lions-megaways-by-pragmatic-play",
+                "5 Lions Megaways",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "5 Leones Megaways",
+                "slug名+name+vendor",
+                "卡面名「5 Leones Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "100602456",
+                "aztec-gems-megaways-by-pragmatic-play",
+                "Aztec Gems Megaways?",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Gemas Aztecas Megaways™",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas Megaways™」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "3010074",
+                "jeweled-guardian-1000-by-rectangle",
+                "Jeweled Guardian 1000",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Guardián de las Joyas 1000",
+                "slug名+name+vendor",
+                "卡面名「Guardián de las Joyas 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "3010075",
+                "mystic-tiger-1000-by-rectangle",
+                "Mystic Tiger 1000",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Tigre Místico 1000",
+                "slug名+name+vendor",
+                "卡面名「Tigre Místico 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100602102",
+                "sweet-bonanza-1000-by-pragmatic-play",
+                "Sweet Bonanza 1000",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Dulce Bonanza 1000",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "1008246",
+                "fortune-yuri-500-by-tada",
+                "Fortune Yuri 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Fortuna de Yuri 500",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de Yuri 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "1006622",
+                "sweet-bonanza-2500-by-pragmatic-play",
+                "Sweet Bonanza 2500",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza 2500",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 2500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "1008299",
+                "fortune-garuda-1000-by-tada",
+                "Fortune Garuda 1000",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "1008266",
+                "fortune-garuda-500-by-tada",
+                "Fortune Garuda 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "100802209",
+                "fortune-gems-500-by-tada",
+                "Fortune Gems 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 500",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "100600013",
+                "gates-of-olympus-1000-by-pragmatic-play",
+                "Gates of Olympus 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo 1000",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "100600020",
+                "power-of-merlin-megaways-by-pragmatic-play",
+                "Power of Merlin Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Poder de Merlin Megaways",
+                "slug名+name+vendor",
+                "卡面名「Poder de Merlin Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "1008284",
+                "golden-empire-1000-by-tada",
+                "Golden Empire 1000",
+                "Tada",
+                "0",
+                "未检查",
+                "Imperio Dorado 1000",
+                "slug名+name+vendor",
+                "卡面名「Imperio Dorado 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "100602157",
+                "big-bass-bonanza-1000-by-pragmatic-play",
+                "Big Bass Bonanza 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Big Bass Bonanza 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                19,
+                "1008319",
+                "fortune-skull-500-by-tada",
+                "Fortune Skull 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Calavera de la Fortuna 500",
+                "slug名+name+vendor",
+                "卡面名「Calavera de la Fortuna 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "1008291",
+                "lucky-cerol-500-by-tada",
+                "Lucky Cerol 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Cerol de la Suerte 500",
+                "slug名+name+vendor",
+                "卡面名「Cerol de la Suerte 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "100602285",
+                "zombie-school-megaways-by-pragmatic-play",
+                "Zombie School Megaways?",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Escuela de Zombis Megaways?",
+                "slug名+name+vendor",
+                "卡面名「Escuela de Zombis Megaways?」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "100600010",
+                "5-frozen-charms-megaways-by-pragmatic-play",
+                "5 Frozen Charms Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "5 Amuletos Congelados Megaways",
+                "slug名+name+vendor",
+                "卡面名「5 Amuletos Congelados Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "",
+                "5-lions-megaways-2-by-pragmatic-play",
+                "5 Leones Megaways™ 2",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "5 Leones Megaways™ 2",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                24,
+                "104002090",
+                "4-diamond-blues-megaways-by-microgaming",
+                "4 Diamond Blues Megaways",
+                "Microgaming",
+                "0",
+                "未检查",
+                "4 Diamond Blues Megaways",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                25,
+                "103602047",
+                "sugar-teddy-x1000-by-playson",
+                "Sugar Teddy x1000",
+                "PlaySon",
+                "0",
+                "未检查",
+                "Cerdito de Azúcar x1000",
+                "slug名+name+vendor",
+                "卡面名「Cerdito de Azúcar x1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "1024160",
+                "aztec-fortune-megaways-by-funky-games",
+                "Aztec Fortune Megaways",
+                "Funky Games",
+                "0",
+                "未检查",
+                "Fortuna Azteca Megaways",
+                "slug名+name+vendor",
+                "卡面名「Fortuna Azteca Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "",
+                "bandit-megaways-by-pragmatic-play",
+                "Bandido Megaway",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bandido Megaway",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                28,
+                "104102190",
+                "lucky-streak-1000-by-endorphina",
+                "lucky Streak 1000",
+                "Endorphina",
+                "0",
+                "未检查",
+                "Racha de la Suerte 1000",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Racha de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "",
+                "lucky-tiger-1000-by-pragmatic-play-pop",
+                "Tigre de la Suerte 1000",
+                "Pragmatic Play POP",
+                "0",
+                "未检查",
+                "Tigre de la Suerte 1000",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                30,
+                "",
+                "dragon-pots-megaways-by-pragmatic-play",
+                "Ollas de Dragón Megaways?",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Ollas de Dragón Megaways?",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                31,
+                "100602007",
+                "buffalo-king-megaways-by-pragmatic-play",
+                "Buffalo King Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Rey Búfalo Megaways",
+                "slug名+name+vendor",
+                "卡面名「Rey Búfalo Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "102000235",
+                "always-up-x10000-by-bgaming",
+                "Always Up! x10000",
+                "BGaming",
+                "0",
+                "未检查",
+                "Always Up x10000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                33,
+                "102000067",
+                "aztec-magic-megaways-by-bgaming",
+                "Aztec Magic Megaways",
+                "BGaming",
+                "0",
+                "未检查",
+                "Aztec Magic Megaways",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                34,
+                "100602279",
+                "muertos-multiplier-megaways-by-pragmatic-play",
+                "Muertos Multiplier Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Multiplicador de Muertos Megaways",
+                "slug名+name+vendor",
+                "卡面名「Multiplicador de Muertos Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "100602017",
+                "madame-destiny-megaways-by-pragmatic-play",
+                "Madame Destiny Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Madame Destino Megaways",
+                "slug名+name+vendor",
+                "卡面名「Madame Destino Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "100602344",
+                "pompeii-megareels-megaways-by-pragmatic-play",
+                "Pompeii Megareels Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Pompeya Megareels Megaways",
+                "slug名+name+vendor",
+                "卡面名「Pompeya Megareels Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "104002091",
+                "9-pots-of-gold-megaways-by-microgaming",
+                "9 Pots of Gold Megaways",
+                "Microgaming",
+                "0",
+                "未检查",
+                "9 Pots of Gold Megaways",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                38,
+                "1006664",
+                "the-dog-house-megaways-1000-by-pragmatic-play",
+                "The Dog House Megaways 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "La Casita del Perro Megaways 1000",
+                "slug名+name+vendor",
+                "卡面名「La Casita del Perro Megaways 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "100602042",
+                "elemental-gems-megaways-by-pragmatic-play",
+                "Elemental Gems Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Elementales Megaways",
+                "slug名+name+vendor",
+                "卡面名「Gemas Elementales Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "100602027",
+                "extra-juicy-megaways-by-pragmatic-play",
+                "Extra Juicy Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Extra Jugoso Megaways",
+                "slug名+name+vendor",
+                "卡面名「Extra Jugoso Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Live Casino Popular": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "2006008",
+                "mega-wheel-by-pragmatic-play",
+                "Mega Wheel",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Mega Rueda",
+                "slug名+name+vendor",
+                "卡面名「Mega Rueda」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "101803005",
+                "bac-bo-by-evolution",
+                "Bac Bo",
+                "Evolution",
+                "1",
+                "未检查",
+                "Bac Bo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                3,
+                "",
+                "speed-baccarat-1-by-playtech",
+                "Speed Baccarat 1",
+                "PlayTech",
+                "1",
+                "未检查",
+                "Speed Baccarat 1",
+                "ambiguous",
+                "同名同厂商多条：110703075/110703141",
+                ""
+              ],
+              [
+                4,
+                "2006010",
+                "speed-baccarat-1-by-pragmatic-play",
+                "Speed Baccarat 1",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Bacará Rápido 1",
+                "slug名+name+vendor",
+                "卡面名「Bacará Rápido 1」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "101803101",
+                "infinite-blackjack-by-evolution",
+                "Infinite Blackjack",
+                "Evolution",
+                "1",
+                "未检查",
+                "Infinite Blackjack",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "101803001",
+                "american-roulette-by-evolution",
+                "American Roulette",
+                "Evolution",
+                "1",
+                "未检查",
+                "American Roulette",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "110703103",
+                "american-roulette-by-playtech",
+                "American Roulette",
+                "PlayTech",
+                "1",
+                "未检查",
+                "American Roulette",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                8,
+                "110703166",
+                "vzn-brasileiro-1-by-playtech",
+                "VZN Brasileiro 1",
+                "PlayTech",
+                "1",
+                "未检查",
+                "VZN Brasileño 1",
+                "slug名+name+vendor",
+                "卡面名「VZN Brasileño 1」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "110703053",
+                "grand-baccarat-by-playtech",
+                "Grand Baccarat",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Grand Baccarat",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                10,
+                "110703084",
+                "3-card-brag-by-playtech",
+                "3 Card Brag",
+                "PlayTech",
+                "0",
+                "未检查",
+                "3 Card Brag",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                11,
+                "110703049",
+                "all-bets-blackjack-by-playtech",
+                "All Bets Blackjack",
+                "PlayTech",
+                "0",
+                "未检查",
+                "All Bets Blackjack",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "101803002",
+                "auto-roulette-by-evolution",
+                "Auto-Roulette",
+                "Evolution",
+                "0",
+                "未检查",
+                "Auto-Roulette",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "110703001",
+                "mega-fire-blaze-lucky-ball-live-by-playtech",
+                "Mega Fire Blaze Lucky Ball Live",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Mega Fire Blaze Lucky Ball Live",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "2006005",
+                "baccarat-1-by-pragmatic-play",
+                "Baccarat 1",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bacará 1",
+                "slug名+name+vendor",
+                "卡面名「Bacará 1」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "101803175",
+                "2-hand-casino-holdem-by-evolution",
+                "2 Hand Casino Hold'em",
+                "Evolution",
+                "0",
+                "未检查",
+                "2 Hand Casino Hold'em",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "110703044",
+                "blackjack-3-by-playtech",
+                "Blackjack 3",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Blackjack 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                17,
+                "101803004",
+                "auto-roulette-vip-by-evolution",
+                "Auto-Roulette VIP",
+                "Evolution",
+                "0",
+                "未检查",
+                "Auto-Roulette VIP",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                18,
+                "1018151",
+                "ice-fishing-by-evolution",
+                "Ice Fishing",
+                "Evolution",
+                "0",
+                "未检查",
+                "Pesca en el Hielo",
+                "slug名+name+vendor",
+                "卡面名「Pesca en el Hielo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "101803009",
+                "baccarat-control-squeeze-by-evolution",
+                "Baccarat Control Squeeze",
+                "Evolution",
+                "0",
+                "未检查",
+                "Baccarat Control Squeeze",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                20,
+                "101803187",
+                "texas-holdem-bonus-poker-by-evolution",
+                "Texas Hold'em Bonus Poker",
+                "Evolution",
+                "0",
+                "未检查",
+                "Texas Hold'em Bonus Poker",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                21,
+                "110703016",
+                "blackjack-1-by-playtech",
+                "Blackjack 1",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Blackjack 1",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                22,
+                "2006020",
+                "auto-roulette-1-by-pragmatic-play",
+                "Auto-Roulette 1",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Ruleta Automática 1",
+                "slug名+name+vendor",
+                "卡面名「Ruleta Automática 1」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "110703101",
+                "adventures-beyond-wonderland-live-by-playtech",
+                "Adventures Beyond Wonderland Live",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Adventures Beyond Wonderland Live",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                24,
+                "110703142",
+                "speed-baccarat-2-by-playtech",
+                "Speed Baccarat 2",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Bacará Rápido 2",
+                "slug名+name+vendor",
+                "卡面名「Bacará Rápido 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "110703188",
+                "wonderland-lucky-ball-by-playtech",
+                "Wonderland Lucky Ball",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Wonderland Bola de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Wonderland Bola de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "110703176",
+                "sports-blackjack-2-by-playtech",
+                "Sports Blackjack 2",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Blackjack Deportivo 2",
+                "slug名+name+vendor",
+                "卡面名「Blackjack Deportivo 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "101810015",
+                "red-door-roulette-by-evolution",
+                "Red Door Roulette",
+                "Evolution",
+                "0",
+                "未检查",
+                "Red Door Roulette",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                28,
+                "101810002",
+                "crazy-time-by-evolution",
+                "Crazy Time",
+                "Evolution",
+                "0",
+                "未检查",
+                "Crazy Time",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                29,
+                "110703007",
+                "gangnam-speed-baccarat-by-playtech",
+                "Gangnam Speed Baccarat",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Gangnam Speed Baccarat",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                30,
+                "110703109",
+                "casino-holdem-by-playtech",
+                "Casino Hold'em",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Casino Hold'em",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                31,
+                "110703043",
+                "blackjack-4-by-playtech",
+                "Blackjack 4",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Blackjack 4",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                32,
+                "110703019",
+                "mega-fire-blaze-roulette-live-by-playtech",
+                "Mega Fire Blaze Roulette Live",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Mega Fire Blaze Roulette Live",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                33,
+                "110703165",
+                "vzn-brasileiro-2-by-playtech",
+                "VZN Brasileiro 2",
+                "PlayTech",
+                "0",
+                "未检查",
+                "VZN Brasileño 2",
+                "slug名+name+vendor",
+                "卡面名「VZN Brasileño 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "110703140",
+                "super-speed-baccarat-by-playtech",
+                "Super Speed Baccarat",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Bacará Súper Rápido",
+                "slug名+name+vendor",
+                "卡面名「Bacará Súper Rápido」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "110703056",
+                "buffalo-blitz-espana-by-playtech",
+                "Buffalo Blitz España",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Buffalo Blitz España",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                36,
+                "110703177",
+                "sports-blackjack-1-by-playtech",
+                "Sports Blackjack 1",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Blackjack Deportivo 1",
+                "slug名+name+vendor",
+                "卡面名「Blackjack Deportivo 1」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "110703185",
+                "mega-fire-blaze-age-of-the-gods-roulette-live-by-playtech",
+                "Mega Fire Blaze Age of the Gods Roulette Live",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Mega Fire Blaze Era de los Dioses Ruleta En Vivo",
+                "slug名+name+vendor",
+                "卡面名「Mega Fire Blaze Era de los Dioses Ruleta En Vivo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "101810005",
+                "crazy-time-a-by-evolution",
+                "Crazy Time A",
+                "Evolution",
+                "0",
+                "未检查",
+                "Crazy Time A",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                39,
+                "110703003",
+                "emperor-baccarat-by-playtech",
+                "Emperor Baccarat",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Emperor Baccarat",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                40,
+                "101803182",
+                "extreme-texas-holdem-by-evolution",
+                "Extreme Texas Hold'em",
+                "Evolution",
+                "0",
+                "未检查",
+                "Extreme Texas Hold'em",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                41,
+                "2006034",
+                "blackjack-14-by-pragmatic-play",
+                "Blackjack 14",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Blackjack 14",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                42,
+                "112702123",
+                "auto-roulette-phenom-x500-by-pateplay",
+                "Auto Roulette Phenom x500",
+                "PatePlay",
+                "0",
+                "未检查",
+                "Ruleta Automática Phenom x500",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Ruleta Automática Phenom x500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Exclusives": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "5009",
+                "mines-1",
+                "Mines",
+                "Originals",
+                "1",
+                "未检查",
+                "Minas",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                2,
+                "",
+                "mines-by-live22",
+                "Minas",
+                "Live22",
+                "1",
+                "未检查",
+                "Minas",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                3,
+                "5020",
+                "tower-1",
+                "Tower",
+                "Originals",
+                "1",
+                "未检查",
+                "Torre",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                4,
+                "",
+                "tower-by-tada",
+                "Torre",
+                "Tada",
+                "1",
+                "未检查",
+                "Torre",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                5,
+                "5008",
+                "plinko-1",
+                "PLINKO",
+                "Originals",
+                "1",
+                "未检查",
+                "PLINKO",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "5012",
+                "dice-1",
+                "Dice",
+                "Originals",
+                "1",
+                "未检查",
+                "Dados",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "",
+                "dice-by-popok",
+                "Dados",
+                "PopOK",
+                "1",
+                "未检查",
+                "Dados",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                8,
+                "5018",
+                "penalty-shootout-1",
+                "Penalty Shootout",
+                "Originals",
+                "1",
+                "未检查",
+                "Disparo de Penalti",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "5013",
+                "classic-dice-1",
+                "Classic Dice",
+                "Originals",
+                "0",
+                "未检查",
+                "Dados Clásicos",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                10,
+                "5010",
+                "hilo-1",
+                "HiLo",
+                "Originals",
+                "0",
+                "未检查",
+                "Alto-Bajo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                11,
+                "",
+                "hilo-by-eazygaming",
+                "HiLo",
+                "EazyGaming",
+                "0",
+                "未检查",
+                "HiLo",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Originals(5010)",
+                ""
+              ],
+              [
+                12,
+                "5016",
+                "lucky-wheel-1",
+                "Lucky Wheel",
+                "Originals",
+                "0",
+                "未检查",
+                "Rueda de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "5011",
+                "heads-tails-1",
+                "Heads Tails",
+                "Originals",
+                "0",
+                "未检查",
+                "Cara o Cruz",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "5021",
+                "mines-2-1",
+                "Mines 2",
+                "Originals",
+                "0",
+                "未检查",
+                "Minas 2",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "1027",
+                "aviator-1",
+                "Aviator",
+                "Originals",
+                "0",
+                "未检查",
+                "Aviador",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "109709004",
+                "aviator-by-spribe",
+                "Aviator",
+                "Spribe",
+                "0",
+                "未检查",
+                "Aviador",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                17,
+                "1025",
+                "doctor-rocket-1",
+                "Doctor Rocket",
+                "Originals",
+                "0",
+                "未检查",
+                "Doctor Cohete",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                18,
+                "5019",
+                "limbo-1",
+                "Limbo",
+                "Originals",
+                "0",
+                "未检查",
+                "Limbo",
+                "name+vendor",
+                "",
+                ""
+              ],
+              [
+                19,
+                "5017",
+                "football-scratch-1",
+                "Football Scratch",
+                "Originals",
+                "0",
+                "未检查",
+                "Rasca de Fútbol",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                20,
+                "",
+                "football-scratch-by-hacksaw",
+                "Football Scratch",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Football Scratch",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Originals(5017)",
+                ""
+              ],
+              [
+                21,
+                "",
+                "blackjack-by-tada",
+                "Blackjack",
+                "Tada",
+                "0",
+                "未检查",
+                "Blackjack",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：BlackWhite(1105003)",
+                ""
+              ],
+              [
+                22,
+                "",
+                "wheel-by-tada",
+                "Rueda",
+                "Tada",
+                "0",
+                "未检查",
+                "Rueda",
+                "not_in_map",
+                "",
+                ""
+              ]
+            ]
+          },
+          "New Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "3010082",
+                "grand-prix-nitros-by-rectangle",
+                "Grand Prix Nitros",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Gran Premio Nitros",
+                "slug名+name+vendor",
+                "卡面名「Gran Premio Nitros」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "1008216",
+                "crazy-hunter-2-by-tada",
+                "Crazy Hunter 2",
+                "Tada",
+                "1",
+                "未检查",
+                "Cazador Loco 2",
+                "slug名+name+vendor",
+                "卡面名「Cazador Loco 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "110703077",
+                "blackjack-2-by-playtech",
+                "Blackjack 2",
+                "PlayTech",
+                "1",
+                "未检查",
+                "Blackjack 2",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                4,
+                "110703163",
+                "italian-cashback-blackjack-by-playtech",
+                "Italian Cashback Blackjack",
+                "PlayTech",
+                "1",
+                "未检查",
+                "Blackjack Reembolso Italiano",
+                "slug名+name+vendor",
+                "卡面名「Blackjack Reembolso Italiano」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "110702181",
+                "monkey-and-rat-by-playtech",
+                "Monkey and Rat",
+                "PlayTech",
+                "1",
+                "未检查",
+                "Monkey and Rat",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "100802017",
+                "fortune-roulette-by-tada",
+                "Fortune Roulette",
+                "Tada",
+                "1",
+                "未检查",
+                "Ruleta de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Ruleta de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "1137009",
+                "dice-twice-by-turbo-games",
+                "Dice Twice",
+                "Turbo Games",
+                "1",
+                "未检查",
+                "Dados Dobles",
+                "slug名+name+vendor",
+                "卡面名「Dados Dobles」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "101803112",
+                "roulette-by-evolution",
+                "Roulette",
+                "Evolution",
+                "1",
+                "未检查",
+                "Roulette",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "",
+                "roulette-by-microgaming",
+                "Roulette",
+                "Microgaming",
+                "0",
+                "未检查",
+                "Roulette",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(101803112)",
+                ""
+              ],
+              [
+                10,
+                "110702440",
+                "phoenix-heat-by-playtech",
+                "Phoenix Heat",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Fuego del Fénix",
+                "slug名+name+vendor",
+                "卡面名「Fuego del Fénix」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "1088018",
+                "silver-fox-by-novomatic",
+                "Silver Fox",
+                "Novomatic",
+                "0",
+                "未检查",
+                "Zorro Plateado",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Zorro Plateado」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                12,
+                "",
+                "regal-beasts-by-red-tiger",
+                "Bestias Reales™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Bestias Reales™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                13,
+                "1072073",
+                "phantoms-mirror-by-gamomat",
+                "Phantom's Mirror",
+                "Gamomat",
+                "0",
+                "未检查",
+                "Espejo del Fantasma",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Espejo del Fantasma」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "110702343",
+                "queens-mystery-by-playtech",
+                "Queen’s Mystery",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Misterio de la Reina",
+                "slug名+name+vendor",
+                "卡面名「Misterio de la Reina」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "1008215",
+                "crash-goal-by-tada",
+                "Crash Goal",
+                "Tada",
+                "0",
+                "未检查",
+                "Crash Gol",
+                "slug名+name+vendor+区块清单",
+                "",
+                ""
+              ],
+              [
+                16,
+                "",
+                "rocket-men-by-red-tiger",
+                "Hombres del Cohete™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Hombres del Cohete™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                17,
+                "1072035",
+                "expanding-fireworks-by-gamomat",
+                "Expanding Fireworks",
+                "Gamomat",
+                "0",
+                "未检查",
+                "Fuegos Artificiales Expansibles",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Fuegos Artificiales Expansibles」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "102000219",
+                "ultras-by-bgaming",
+                "Ultras",
+                "BGaming",
+                "0",
+                "未检查",
+                "Ultras",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                19,
+                "102000164",
+                "rotating-element-by-bgaming",
+                "Rotating Element",
+                "BGaming",
+                "0",
+                "未检查",
+                "Elemento Giratorio",
+                "slug名+name+vendor",
+                "卡面名「Elemento Giratorio」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "104402059",
+                "cubes-by-hacksaw",
+                "Cubes",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Cubes",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                21,
+                "",
+                "rave-jump-mobile-by-cq9",
+                "Rave Jump Mobile",
+                "CQ9",
+                "0",
+                "未检查",
+                "Rave Jump Mobile",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(1016162)",
+                ""
+              ],
+              [
+                22,
+                "1008214",
+                "blackjack-lucky-ladies-by-tada",
+                "Blackjack Lucky Ladies",
+                "Tada",
+                "0",
+                "未检查",
+                "Blackjack Damas de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Blackjack Damas de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "104202043",
+                "gold-fever-by-caleta",
+                "Gold Fever",
+                "Caleta",
+                "0",
+                "未检查",
+                "Fiebre del Oro",
+                "slug名+name+vendor",
+                "卡面名「Fiebre del Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "104102121",
+                "silk-road-by-endorphina",
+                "Silk Road",
+                "Endorphina",
+                "0",
+                "未检查",
+                "Ruta de la Seda",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Ruta de la Seda」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "104102055",
+                "kamchatka-by-endorphina",
+                "Kamchatka",
+                "Endorphina",
+                "0",
+                "未检查",
+                "Kamchatka",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                26,
+                "110702180",
+                "murder-mystery-by-playtech",
+                "Murder Mystery",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Murder Mystery",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                27,
+                "1077052",
+                "k9-kingdom-christmas-by-blaze-gaming",
+                "K9 Kingdom Christmas",
+                "Blaze Gaming",
+                "0",
+                "未检查",
+                "Reino K9 Navideño",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Reino K9 Navideño」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "1065196",
+                "prison-break-by-1bet",
+                "Prison Break",
+                "1BET",
+                "0",
+                "未检查",
+                "Prison Break",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                29,
+                "",
+                "fire-chibi-m-by-cq9",
+                "Chibi de Fuego M",
+                "CQ9",
+                "0",
+                "未检查",
+                "Chibi de Fuego M",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                30,
+                "104402110",
+                "frogs-scratch-by-hacksaw",
+                "Frogs Scratch",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Frogs Scratch",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                31,
+                "",
+                "three-musketeers-by-red-tiger",
+                "Los Tres Mosqueteros™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Los Tres Mosqueteros™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                32,
+                "1102048",
+                "thai-boxing-by-funta-gaming",
+                "Thai Boxing",
+                "Funta Gaming",
+                "0",
+                "未检查",
+                "Boxeo Tailandés",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Boxeo Tailandés」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "1065132",
+                "kirby-by-1bet",
+                "Kirby",
+                "1BET",
+                "0",
+                "未检查",
+                "Kirby",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                34,
+                "1065133",
+                "pikmin-by-1bet",
+                "PIKMIN",
+                "1BET",
+                "0",
+                "未检查",
+                "PIKMIN",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                35,
+                "102402095",
+                "sparta-by-funky-games",
+                "Sparta",
+                "Funky Games",
+                "0",
+                "未检查",
+                "Sparta",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                36,
+                "1136071",
+                "super-rich-by-playstar",
+                "Super Rich",
+                "PlayStar",
+                "0",
+                "未检查",
+                "Súper Rico",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Súper Rico」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "1136071",
+                "super-rich-by-tada",
+                "Super Rich",
+                "Tada",
+                "0",
+                "未检查",
+                "Súper Rico",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Súper Rico」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "",
+                "winter-wonders-by-red-tiger",
+                "Maravillas de Invierno™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Maravillas de Invierno™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                39,
+                "1071003",
+                "speed-6-by-running-ball",
+                "Speed 6",
+                "Running Ball",
+                "0",
+                "未检查",
+                "Velocidad 6",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Velocidad 6」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "1129020",
+                "novel-of-alexander-by-popok",
+                "Novel of Alexander",
+                "PopOK",
+                "0",
+                "未检查",
+                "Novela de Alejandro",
+                "slug名+name+vendor",
+                "卡面名「Novela de Alejandro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Mexican Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "104502109",
+                "chili-coins-by-3oaks",
+                "Chili Coins",
+                "3Oaks",
+                "1",
+                "未检查",
+                "Monedas Picantes",
+                "slug名+name+vendor",
+                "卡面名「Monedas Picantes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "1063096",
+                "3-chili-charms-by-avatarux",
+                "3 Chili Charms",
+                "AvatarUx",
+                "1",
+                "未检查",
+                "3 Amuletos de Chile",
+                "slug名+name+vendor",
+                "卡面名「3 Amuletos de Chile」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "104502054",
+                "3-hot-chillies-by-3oaks",
+                "3 Hot Chillies",
+                "3Oaks",
+                "1",
+                "未检查",
+                "3 Chiles Picantes",
+                "slug名+name+vendor",
+                "卡面名「3 Chiles Picantes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100802147",
+                "lucky-jaguar-by-tada",
+                "Lucky Jaguar",
+                "Tada",
+                "1",
+                "未检查",
+                "Jaguar de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "100802202",
+                "lucky-jaguar-2-by-tada",
+                "Lucky Jaguar 2",
+                "Tada",
+                "1",
+                "未检查",
+                "Jaguar de la Suerte 2",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "100602010",
+                "aztec-gems-by-pragmatic-play",
+                "Aztec Gems",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Gemas Aztecas",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "104502079",
+                "3-aztec-temples-by-3oaks",
+                "3 Aztec Temples",
+                "3Oaks",
+                "1",
+                "未检查",
+                "3 Templos Aztecas",
+                "slug名+name+vendor",
+                "卡面名「3 Templos Aztecas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100602099",
+                "chilli-heat-by-pragmatic-play",
+                "Chilli Heat",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Calor Picante",
+                "slug名+name+vendor",
+                "卡面名「Calor Picante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "3010032",
+                "aztecs-mystery-by-rectangle",
+                "Aztec's Mystery",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Misterio Azteca",
+                "slug名+name+vendor",
+                "卡面名「Misterio Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "102000183",
+                "golden-pinata-hold-and-win-by-bgaming",
+                "Golden Pinata Hold and Win",
+                "BGaming",
+                "0",
+                "未检查",
+                "Pinata Dorada: Retén y Gana",
+                "slug名+name+vendor",
+                "卡面名「Pinata Dorada: Retén y Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "100402131",
+                "pinata-wins-by-pg-soft",
+                "Pinata Wins",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Piñata Gana",
+                "slug名+name+vendor",
+                "卡面名「Piñata Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "100602456",
+                "aztec-gems-megaways-by-pragmatic-play",
+                "Aztec Gems Megaways?",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Aztecas Megaways™",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas Megaways™」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "104502130",
+                "3-super-hot-chillies-by-3oaks",
+                "3 Super Hot Chillies",
+                "3Oaks",
+                "0",
+                "未检查",
+                "3 Súper Chiles Ardientes",
+                "slug名+name+vendor",
+                "卡面名「3 Súper Chiles Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "100602037",
+                "aztec-gems-deluxe-by-pragmatic-play",
+                "Aztec Gems Deluxe",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Aztecas Deluxe",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas Deluxe」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "103602038",
+                "4-chili-pots-hold-and-win-by-playson",
+                "4 Chili Pots: Hold and Win",
+                "PlaySon",
+                "0",
+                "未检查",
+                "4 Botes de Chile: Mantén y Gana",
+                "slug名+name+vendor",
+                "卡面名「4 Botes de Chile: Mantén y Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100402066",
+                "treasures-of-aztec-by-pg-soft",
+                "Treasures of Aztec",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Tesoros de los Aztecas",
+                "slug名+name+vendor",
+                "卡面名「Tesoros de los Aztecas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "1083051",
+                "pinata-by-ka-gaming",
+                "Pinata",
+                "KA Gaming",
+                "0",
+                "未检查",
+                "Piñata",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                19,
+                "102000176",
+                "hot-chilli-bells-by-bgaming",
+                "Hot Chilli Bells",
+                "BGaming",
+                "0",
+                "未检查",
+                "Campanas de Chile Picante",
+                "slug名+name+vendor",
+                "卡面名「Campanas de Chile Picante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "3010017",
+                "fiesta-blue-by-rectangle",
+                "Fiesta Blue",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Azul",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Azul」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "1008296",
+                "fortune-of-aztec-by-tada",
+                "Fortune of Aztec",
+                "Tada",
+                "0",
+                "未检查",
+                "Fortuna Azteca",
+                "slug名+name+vendor",
+                "卡面名「Fortuna Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "",
+                "fortune-of-aztec-by-pragmatic-play-pop",
+                "Fortuna Azteca",
+                "Pragmatic Play POP",
+                "0",
+                "未检查",
+                "Fortuna Azteca",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                23,
+                "",
+                "esqueleto-mariachi-by-red-tiger",
+                "Mariachi Esqueleto™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Mariachi Esqueleto™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                24,
+                "",
+                "pinatas-ponies-by-red-tiger",
+                "Piñatas y Ponis™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Piñatas y Ponis™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                25,
+                "104502057",
+                "aztec-fire-2-by-3oaks",
+                "Aztec Fire 2",
+                "3Oaks",
+                "0",
+                "未检查",
+                "Fuego Azteca 2",
+                "slug名+name+vendor",
+                "卡面名「Fuego Azteca 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "1072067",
+                "mayan-fire-by-gamomat",
+                "Mayan Fire",
+                "Gamomat",
+                "0",
+                "未检查",
+                "Fuego Maya",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Fuego Maya」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "1006643",
+                "fiesta-fortune-by-pragmatic-play",
+                "Fiesta Fortune",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Fortuna de Fiesta",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de Fiesta」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "1099068",
+                "aztec-legacy-by-live22",
+                "Aztec Legacy",
+                "Live22",
+                "0",
+                "未检查",
+                "Legado Azteca",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Legado Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "3010021",
+                "fiesta-green-by-rectangle",
+                "Fiesta Green",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Verde",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Verde」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "3010025",
+                "fiesta-magenta-by-rectangle",
+                "Fiesta Magenta",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Magenta",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                31,
+                "100802159",
+                "aztec-priestess-by-tada",
+                "Aztec Priestess",
+                "Tada",
+                "0",
+                "未检查",
+                "Sacerdotisa Azteca",
+                "slug名+name+vendor",
+                "卡面名「Sacerdotisa Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "1024160",
+                "aztec-fortune-megaways-by-funky-games",
+                "Aztec Fortune Megaways",
+                "Funky Games",
+                "0",
+                "未检查",
+                "Fortuna Azteca Megaways",
+                "slug名+name+vendor",
+                "卡面名「Fortuna Azteca Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "3010026",
+                "fiesta-red-by-rectangle",
+                "Fiesta Red",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Roja",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Roja」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "",
+                "treasures-of-aztec-rewind-by-revenge",
+                "Tesoros de Azteca Rewind",
+                "Revenge",
+                "0",
+                "未检查",
+                "Tesoros de Azteca Rewind",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                35,
+                "",
+                "aztec-spins-by-red-tiger",
+                "Giros Aztecas™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Giros Aztecas™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                36,
+                "100602041",
+                "aztec-bonanza-by-pragmatic-play",
+                "Aztec Bonanza",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bonanza Azteca",
+                "slug名+name+vendor",
+                "卡面名「Bonanza Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "104502067",
+                "green-chilli-2-by-3oaks",
+                "Green Chilli 2",
+                "3Oaks",
+                "0",
+                "未检查",
+                "Chile Verde 2",
+                "slug名+name+vendor",
+                "卡面名「Chile Verde 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "102000137",
+                "aztec-clusters-by-bgaming",
+                "Aztec Clusters",
+                "BGaming",
+                "0",
+                "未检查",
+                "Aztec Clusters",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                39,
+                "102000067",
+                "aztec-magic-megaways-by-bgaming",
+                "Aztec Magic Megaways",
+                "BGaming",
+                "0",
+                "未检查",
+                "Aztec Magic Megaways",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                40,
+                "104202013",
+                "bingo-senor-taco-by-caleta",
+                "Bingo Senor Taco",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Señor Taco",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                41,
+                "110702298",
+                "azteca-bonus-lines-by-playtech",
+                "Azteca Bonus Lines",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Azteca Bonus Lines",
+                "slug名+name+vendor",
+                "",
+                ""
+              ]
+            ]
+          },
+          "Candy Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "3010064",
+                "super-lucky-caramelo-by-rectangle",
+                "Super Lucky Caramelo",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Súper Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Súper Caramelo de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100602004",
+                "sweet-bonanza-by-pragmatic-play",
+                "Sweet Bonanza",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Dulce Bonanza",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100602252",
+                "sugar-rush-by-pragmatic-play",
+                "Sugar Rush",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Carrera de Azúcar",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "103102052",
+                "sugar-bang-bang-2-by-fachai",
+                "SUGAR BANG BANG 2",
+                "FaChai",
+                "1",
+                "未检查",
+                "Ráfaga de Azúcar 2",
+                "slug名+name+vendor",
+                "卡面名「Ráfaga de Azúcar 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "1006574",
+                "sugar-rush-super-scatter-by-pragmatic-play",
+                "Sugar Rush Super Scatter",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Subidón de Azúcar: Súper Dispersión",
+                "slug名+name+vendor",
+                "卡面名「Subidón de Azúcar: Súper Dispersión」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "103602063",
+                "25-cookies-hit-the-bonus-by-playson",
+                "25 Cookies: Hit the Bonus",
+                "PlaySon",
+                "1",
+                "未检查",
+                "25 Cookies: Golpea el Bonus",
+                "slug名+name+vendor",
+                "卡面名「25 Cookies: Golpea el Bonus」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "103102062",
+                "sugar-bang-bang-plus-by-fachai",
+                "SUGAR BANG BANG PLUS",
+                "FaChai",
+                "1",
+                "未检查",
+                "Ráfaga de Azúcar PLUS",
+                "slug名+name+vendor",
+                "卡面名「Ráfaga de Azúcar PLUS」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "103602047",
+                "sugar-teddy-x1000-by-playson",
+                "Sugar Teddy x1000",
+                "PlaySon",
+                "1",
+                "未检查",
+                "Cerdito de Azúcar x1000",
+                "slug名+name+vendor",
+                "卡面名「Cerdito de Azúcar x1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "100602006",
+                "sweet-bonanza-xmas-by-pragmatic-play",
+                "Sweet Bonanza Xmas",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza Navidad",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza Navidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "1006013",
+                "sweet-rush-bonanza-by-pragmatic-play",
+                "Sweet Rush Bonanza",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Fiebre Bonanza",
+                "slug名+name+vendor",
+                "卡面名「Dulce Fiebre Bonanza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "3010033",
+                "lucky-caramelo-by-rectangle",
+                "Lucky Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "3010040",
+                "swaggy-caramelo-super-prize-by-rectangle",
+                "Swaggy Caramelo Super Prize",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Súper Premio Swaggy Caramelo",
+                "slug名+name+vendor",
+                "卡面名「Súper Premio Swaggy Caramelo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "3010051",
+                "lucky-caramelo-1000-by-rectangle",
+                "Lucky Caramelo 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte 1000",
+                "slug名+name+vendor",
+                "卡面名「Caramelo de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "3010001",
+                "swaggy-caramelo-by-rectangle",
+                "Swaggy Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo Elegante",
+                "slug名+name+vendor",
+                "卡面名「Caramelo Elegante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "100602349",
+                "sugar-rush-1000-by-pragmatic-play",
+                "Sugar Rush 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Carrera de Azúcar 1000",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100602102",
+                "sweet-bonanza-1000-by-pragmatic-play",
+                "Sweet Bonanza 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza 1000",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "1006622",
+                "sweet-bonanza-2500-by-pragmatic-play",
+                "Sweet Bonanza 2500",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza 2500",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 2500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "1006567",
+                "super-gummy-strike-by-pragmatic-play",
+                "Super Gummy Strike",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Super Gummy Strike",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                20,
+                "100402144",
+                "chocolate-deluxe-by-pg-soft",
+                "Chocolate Deluxe",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Chocolate Deluxe",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                21,
+                "100600005",
+                "sugar-supreme-powernudge-by-pragmatic-play",
+                "Sugar Supreme Powernudge",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Azúcar Supremo Powernudge",
+                "slug名+name+vendor",
+                "卡面名「Azúcar Supremo Powernudge」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "100402044",
+                "candy-bonanza-by-pg-soft",
+                "Candy Bonanza",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Dulce Bonanza",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "100600009",
+                "sugar-rush-xmas-by-pragmatic-play",
+                "Sugar Rush Xmas",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Carrera de Azúcar Navidad",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar Navidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "100602101",
+                "candy-blitz-bombs-by-pragmatic-play",
+                "Candy Blitz Bombs",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bombas de Dulce Blitz",
+                "slug名+name+vendor",
+                "卡面名「Bombas de Dulce Blitz」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "1136066",
+                "sugar-boom-by-playstar",
+                "Sugar Boom",
+                "PlayStar",
+                "0",
+                "未检查",
+                "Explosión de Azúcar",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Explosión de Azúcar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "103102011",
+                "sugar-bang-bang-by-fachai",
+                "Sugar Bang Bang",
+                "FaChai",
+                "0",
+                "未检查",
+                "Sugar Bang Bang",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                27,
+                "102000226",
+                "sugar-merge-up-by-bgaming",
+                "Sugar Merge Up",
+                "BGaming",
+                "0",
+                "未检查",
+                "Sugar Merge Up",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                28,
+                "103602042",
+                "sugar-piggy-hold-and-win-by-playson",
+                "Sugar Piggy: Hold and Win",
+                "PlaySon",
+                "0",
+                "未检查",
+                "Cerdito de Azúcar: Mantén y Gana",
+                "slug名+name+vendor",
+                "卡面名「Cerdito de Azúcar: Mantén y Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "1006636",
+                "candy-rush-by-pragmatic-play",
+                "Candy Rush",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Fiebre de Dulces",
+                "slug名+name+vendor",
+                "卡面名「Fiebre de Dulces」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "",
+                "candy-rush-by-triple-cherry",
+                "Carrera de Dulces",
+                "Triple Cherry",
+                "0",
+                "未检查",
+                "Carrera de Dulces",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                31,
+                "2006014",
+                "sweet-bonanza-candyland-by-pragmatic-play",
+                "Sweet Bonanza CandyLand",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "100600008",
+                "candy-jar-clusters-by-pragmatic-play",
+                "Candy Jar Clusters",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Racimos de Tarros de Dulces",
+                "slug名+name+vendor",
+                "卡面名「Racimos de Tarros de Dulces」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "100602282",
+                "sweet-bonanza-super-scatter-by-pragmatic-play",
+                "Sweet Bonanza Super Scatter",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza Súper Dispersión",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza Súper Dispersión」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "104002125",
+                "sugar-craze-bonanza-by-microgaming",
+                "Sugar Craze Bonanza",
+                "Microgaming",
+                "0",
+                "未检查",
+                "Sugar Craze Bonanza",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                35,
+                "100402043",
+                "candy-burst-by-pg-soft",
+                "Candy Burst",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Explosión de Caramelos",
+                "slug名+name+vendor",
+                "卡面名「Explosión de Caramelos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "100802049",
+                "candy-baby-by-tada",
+                "Candy Baby",
+                "Tada",
+                "0",
+                "未检查",
+                "Bebé Dulce",
+                "slug名+name+vendor",
+                "卡面名「Bebé Dulce」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "1061154",
+                "pop-pop-candy-1000-by-jdb",
+                "Pop Pop Candy 1000",
+                "JDB",
+                "0",
+                "未检查",
+                "Dulces Pop Pop 1000",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Dulces Pop Pop 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "102000094",
+                "sweet-rush-megaways-by-bgaming",
+                "Sweet Rush Megaways",
+                "BGaming",
+                "0",
+                "未检查",
+                "Sweet Rush Megaways",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                39,
+                "100602039",
+                "candy-blitz-by-pragmatic-play",
+                "Candy Blitz",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Blitz de Dulces",
+                "slug名+name+vendor",
+                "卡面名「Blitz de Dulces」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "",
+                "sweet-bonanza-pop-by-pragmatic-play-pop",
+                "Dulce Bonanza POP",
+                "Pragmatic Play POP",
+                "0",
+                "未检查",
+                "Dulce Bonanza POP",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                41,
+                "1051028",
+                "sweet-keno-by-inout",
+                "Sweet Keno",
+                "InOut",
+                "0",
+                "未检查",
+                "Sweet Keno",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ]
+            ]
+          },
+          "TADA Game": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100802007",
+                "fortune-gems-by-tada",
+                "Fortune Gems",
+                "Tada",
+                "1",
+                "未检查",
+                "Gemas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100802207",
+                "3-coin-wild-horse-by-tada",
+                "3 Coin Wild Horse",
+                "Tada",
+                "1",
+                "未检查",
+                "Caballo Salvaje de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Caballo Salvaje de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100802204",
+                "tigre-da-sorte-by-tada",
+                "Tigre Da Sorte",
+                "Tada",
+                "1",
+                "未检查",
+                "Tigre de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "1008298",
+                "3-coin-golden-peacock-by-tada",
+                "3 Coin Golden Peacock",
+                "Tada",
+                "1",
+                "未检查",
+                "Pavo Real Dorado de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Pavo Real Dorado de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "100802200",
+                "fortune-coins-by-tada",
+                "Fortune Coins",
+                "Tada",
+                "1",
+                "未检查",
+                "Monedas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "1008268",
+                "joker-coins-unlimited-fortune-by-tada",
+                "Joker Coins Unlimited Fortune",
+                "Tada",
+                "1",
+                "未检查",
+                "Monedas del Comodín Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas del Comodín Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "100802196",
+                "10-sparkling-crown-by-tada",
+                "10 Sparkling Crown",
+                "Tada",
+                "1",
+                "未检查",
+                "10 Coronas Brillantes",
+                "slug名+name+vendor",
+                "卡面名「10 Coronas Brillantes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100802161",
+                "money-coming-expanded-bets-by-tada",
+                "Money Coming Expanded Bets",
+                "Tada",
+                "1",
+                "未检查",
+                "Dinero en Camino: Apuestas Ampliadas",
+                "slug名+name+vendor",
+                "卡面名「Dinero en Camino: Apuestas Ampliadas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "1008232",
+                "3-coin-golden-ox-by-tada",
+                "3 Coin Golden OX",
+                "Tada",
+                "0",
+                "未检查",
+                "Buey Dorado de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Buey Dorado de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "1008299",
+                "fortune-garuda-1000-by-tada",
+                "Fortune Garuda 1000",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                11,
+                "100802070",
+                "fortune-gems-2-by-tada",
+                "Fortune Gems 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 2",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "1008266",
+                "fortune-garuda-500-by-tada",
+                "Fortune Garuda 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "100802155",
+                "fortune-gems-3-by-tada",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "1008226",
+                "fortune-coins-2-by-tada",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna 2",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "100802209",
+                "fortune-gems-500-by-tada",
+                "Fortune Gems 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 500",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100802210",
+                "jackpot-joker-fever-by-tada",
+                "Jackpot Joker FEVER",
+                "Tada",
+                "0",
+                "未检查",
+                "Fiebre del Comodín del Jackpot",
+                "slug名+name+vendor",
+                "卡面名「Fiebre del Comodín del Jackpot」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "100802058",
+                "money-coming-by-tada",
+                "Money Coming",
+                "Tada",
+                "0",
+                "未检查",
+                "Dinero en Camino",
+                "slug名+name+vendor",
+                "卡面名「Dinero en Camino」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "1008224",
+                "100-blazing-clover-by-tada",
+                "100 Blazing Clover",
+                "Tada",
+                "0",
+                "未检查",
+                "100 Tréboles Ardientes",
+                "slug名+name+vendor",
+                "卡面名「100 Tréboles Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "100802147",
+                "lucky-jaguar-by-tada",
+                "Lucky Jaguar",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "100802202",
+                "lucky-jaguar-2-by-tada",
+                "Lucky Jaguar 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 2",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                23,
+                "1008295",
+                "3-charge-bison-by-tada",
+                "3 Charge Bison",
+                "Tada",
+                "0",
+                "未检查",
+                "3 Bisontes al Ataque",
+                "slug名+name+vendor",
+                "卡面名「3 Bisontes al Ataque」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "1008275",
+                "clover-coins-4x4-unlimited-fortune-by-tada",
+                "Clover Coins 4x4 Unlimited Fortune",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de Trébol 4x4 Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas de Trébol 4x4 Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "1008315",
+                "3-gold-seeker-by-tada",
+                "3 Gold Seeker",
+                "Tada",
+                "0",
+                "未检查",
+                "3 Buscadores de Oro",
+                "slug名+name+vendor",
+                "卡面名「3 Buscadores de Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "1008247",
+                "x7-hot-by-tada",
+                "X7-Hot",
+                "Tada",
+                "0",
+                "未检查",
+                "X7 HOT",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                27,
+                "1008262",
+                "3-charge-buffalo-by-tada",
+                "3 Charge Buffalo",
+                "Tada",
+                "0",
+                "未检查",
+                "3 Búfalos al Ataque",
+                "slug名+name+vendor",
+                "卡面名「3 Búfalos al Ataque」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "100802194",
+                "joker-coins-by-tada",
+                "Joker Coins",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas del Comodín",
+                "slug名+name+vendor",
+                "卡面名「Monedas del Comodín」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "1008280",
+                "fortune-coins-unlimited-fortune-by-tada",
+                "Fortune Coins Unlimited Fortune",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "1008316",
+                "gold-mine-express-by-tada",
+                "Gold Mine Express",
+                "Tada",
+                "0",
+                "未检查",
+                "Expreso de la Mina de Oro",
+                "slug名+name+vendor",
+                "卡面名「Expreso de la Mina de Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                31,
+                "1008260",
+                "20-blazing-clover-by-tada",
+                "20 Blazing Clover",
+                "Tada",
+                "0",
+                "未检查",
+                "20 Tréboles Ardientes",
+                "slug名+name+vendor",
+                "卡面名「20 Tréboles Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "1008294",
+                "lucky-tiger-2-by-tada",
+                "Lucky Tiger 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Tigre de la Suerte 2",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Suerte 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "100802043",
+                "crazy777-by-tada",
+                "Crazy777",
+                "Tada",
+                "0",
+                "未检查",
+                "777 Loco",
+                "slug名+name+vendor",
+                "卡面名「777 Loco」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "1008267",
+                "lucky-tamarin-by-tada",
+                "Lucky Tamarin",
+                "Tada",
+                "0",
+                "未检查",
+                "Tití de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Tití de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "1008297",
+                "3-lightning-blitz-by-tada",
+                "3 Lightning Blitz",
+                "Tada",
+                "0",
+                "未检查",
+                "3 Ataques Relámpago",
+                "slug名+name+vendor",
+                "卡面名「3 Ataques Relámpago」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "1008318",
+                "bison-fortune-coins-by-tada",
+                "Bison Fortune Coins",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna del Bisonte",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna del Bisonte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "1008225",
+                "crazy777-2-by-tada",
+                "Crazy777 2",
+                "Tada",
+                "0",
+                "未检查",
+                "777 Loco 2",
+                "slug名+name+vendor",
+                "卡面名「777 Loco 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "1008276",
+                "3-pot-panda-by-tada",
+                "3 Pot Panda",
+                "Tada",
+                "0",
+                "未检查",
+                "Panda de los 3 Calderos",
+                "slug名+name+vendor",
+                "卡面名「Panda de los 3 Calderos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "100802208",
+                "3-coin-treasures-2-by-tada",
+                "3 Coin Treasures 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Tesoros de las 3 Monedas 2",
+                "slug名+name+vendor",
+                "卡面名「Tesoros de las 3 Monedas 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Rectangle": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "3010057",
+                "firecrackers-fortune-100-by-rectangle",
+                "Firecrackers Fortune 100",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Fortuna de Petardos 100",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de Petardos 100」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "3010040",
+                "swaggy-caramelo-super-prize-by-rectangle",
+                "Swaggy Caramelo Super Prize",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Súper Premio Swaggy Caramelo",
+                "slug名+name+vendor",
+                "卡面名「Súper Premio Swaggy Caramelo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "3010063",
+                "aries-reactor-of-fortune-by-rectangle",
+                "Aries Reactor of Fortune",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Reactor de la Fortuna de Aries",
+                "slug名+name+vendor",
+                "卡面名「Reactor de la Fortuna de Aries」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "3010039",
+                "prosperity-rabbit-by-rectangle",
+                "Prosperity Rabbit",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Conejo de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Conejo de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "3010001",
+                "swaggy-caramelo-by-rectangle",
+                "Swaggy Caramelo",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Caramelo Elegante",
+                "slug名+name+vendor",
+                "卡面名「Caramelo Elegante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "3010015",
+                "aphrodite-kiss-of-fortune-by-rectangle",
+                "Aphrodite - Kiss of Fortune",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Aphrodite: Beso de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Aphrodite: Beso de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "3010059",
+                "prosperity-horse-by-rectangle",
+                "Prosperity Horse",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Caballo de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Caballo de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "3010002",
+                "capricorns-orb-of-fortune-by-rectangle",
+                "Capricorn's Orb of Fortune",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Orbe de la Fortuna de Capricornio",
+                "slug名+name+vendor",
+                "卡面名「Orbe de la Fortuna de Capricornio」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "3010013",
+                "aquarius-fortune-wheel-by-rectangle",
+                "Aquarius Fortune Wheel",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Rueda de la Fortuna de Acuario",
+                "slug名+name+vendor",
+                "卡面名「Rueda de la Fortuna de Acuario」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "3010065",
+                "firecrackers-fortune-2-by-rectangle",
+                "Firecrackers Fortune 2",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de los Petardos 2",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de los Petardos 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "3010033",
+                "lucky-caramelo-by-rectangle",
+                "Lucky Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "3010073",
+                "prism-riches-by-rectangle",
+                "Prism Riches",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Riquezas Prismáticas",
+                "slug名+name+vendor",
+                "卡面名「Riquezas Prismáticas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "3010043",
+                "firecrackers-fortune-by-rectangle",
+                "Firecrackers Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de los Petardos",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de los Petardos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "3010051",
+                "lucky-caramelo-1000-by-rectangle",
+                "Lucky Caramelo 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte 1000",
+                "slug名+name+vendor",
+                "卡面名「Caramelo de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "3010074",
+                "jeweled-guardian-1000-by-rectangle",
+                "Jeweled Guardian 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Guardián de las Joyas 1000",
+                "slug名+name+vendor",
+                "卡面名「Guardián de las Joyas 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "3010075",
+                "mystic-tiger-1000-by-rectangle",
+                "Mystic Tiger 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Tigre Místico 1000",
+                "slug名+name+vendor",
+                "卡面名「Tigre Místico 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "3010032",
+                "aztecs-mystery-by-rectangle",
+                "Aztec's Mystery",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Misterio Azteca",
+                "slug名+name+vendor",
+                "卡面名「Misterio Azteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "3010012",
+                "wheel-of-wealth-by-rectangle",
+                "Wheel of Wealth",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Rueda de la Riqueza",
+                "slug名+name+vendor",
+                "卡面名「Rueda de la Riqueza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "3010042",
+                "prosperity-ox-by-rectangle",
+                "Prosperity Ox",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Buey de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Buey de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "3010064",
+                "super-lucky-caramelo-by-rectangle",
+                "Super Lucky Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Súper Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Súper Caramelo de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "3010017",
+                "fiesta-blue-by-rectangle",
+                "Fiesta Blue",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Azul",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Azul」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "3010034",
+                "fortune-pig-by-rectangle",
+                "Fortune Pig",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Cerdo de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Cerdo de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "3010011",
+                "disco-fever-by-rectangle",
+                "Disco Fever",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiebre de la Discoteca",
+                "slug名+name+vendor",
+                "卡面名「Fiebre de la Discoteca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "3010014",
+                "year-of-the-golden-horse-by-rectangle",
+                "Year of the Golden Horse",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Año del Caballo Dorado",
+                "slug名+name+vendor",
+                "卡面名「Año del Caballo Dorado」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "3010068",
+                "treasures-of-hades-2-by-rectangle",
+                "Treasures of Hades 2",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Tesoros de Hades 2",
+                "slug名+name+vendor",
+                "卡面名「Tesoros de Hades 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "3010076",
+                "skeleton-jewels-by-rectangle",
+                "Skeleton Jewels",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Joyas de Esqueletos",
+                "slug名+name+vendor",
+                "卡面名「Joyas de Esqueletos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "3010028",
+                "lucky-panda-by-rectangle",
+                "Lucky Panda",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Panda de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Panda de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "",
+                "lucky-panda-by-playstar",
+                "Panda de la Suerte",
+                "PlayStar",
+                "0",
+                "未检查",
+                "Panda de la Suerte",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                30,
+                "3010029",
+                "money-mania-by-rectangle",
+                "Money Mania",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Manía de Dinero",
+                "slug名+name+vendor",
+                "卡面名「Manía de Dinero」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                31,
+                "3010066",
+                "pirates-treasure-reel-2-by-rectangle",
+                "Pirate's Treasure Reel 2",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Rodillo del Tesoro Pirata 2",
+                "slug名+name+vendor",
+                "卡面名「Rodillo del Tesoro Pirata 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "3010036",
+                "prosperity-mouse-by-rectangle",
+                "Prosperity Mouse",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Ratón de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Ratón de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "3010037",
+                "prosperity-tiger-by-rectangle",
+                "Prosperity Tiger",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Tigre de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "3010044",
+                "eggy-pop-by-rectangle",
+                "Eggy Pop",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Eggy Pop",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                35,
+                "3010021",
+                "fiesta-green-by-rectangle",
+                "Fiesta Green",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Verde",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Verde」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "3010025",
+                "fiesta-magenta-by-rectangle",
+                "Fiesta Magenta",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Magenta",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                37,
+                "3010038",
+                "prosperity-dragon-by-rectangle",
+                "Prosperity Dragon",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Dragón de la Prosperidad",
+                "slug名+name+vendor",
+                "卡面名「Dragón de la Prosperidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "3010060",
+                "pisces-realm-of-fortune-by-rectangle",
+                "Pisces Realm of Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Reino de Fortuna de Piscis",
+                "slug名+name+vendor",
+                "卡面名「Reino de Fortuna de Piscis」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "3010024",
+                "black-assassin-by-rectangle",
+                "Black Assassin",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Asesino Negro",
+                "slug名+name+vendor",
+                "卡面名「Asesino Negro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "3010058",
+                "shapes-of-fortune-xmas-by-rectangle",
+                "Shapes of Fortune Xmas",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Formas de la Fortuna Navidad",
+                "slug名+name+vendor",
+                "卡面名「Formas de la Fortuna Navidad」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                41,
+                "3010027",
+                "farmageddon-by-rectangle",
+                "Farmageddon",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Farmageddon",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                42,
+                "3010026",
+                "fiesta-red-by-rectangle",
+                "Fiesta Red",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fiesta Roja",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Roja」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Pragmatic Play": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100602491",
+                "gates-of-olympus-super-scatter-by-pragmatic-play",
+                "Gates of Olympus Super Scatter",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Puertas del Olimpo Súper Scatter",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo Súper Scatter」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100602067",
+                "gold-party-by-pragmatic-play",
+                "Gold Party",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Fiesta Dorada",
+                "slug名+name+vendor",
+                "卡面名「Fiesta Dorada」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100602494",
+                "jokers-jewels-cash-by-pragmatic-play",
+                "Joker’s Jewels Cash",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Joyas del Bromista Efectivo",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Bromista Efectivo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100602003",
+                "gates-of-olympus-by-pragmatic-play",
+                "Gates of Olympus",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Puertas del Olimpo",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "1006627",
+                "777-wheel-blitz-by-pragmatic-play",
+                "777 Wheel Blitz",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "777 Wheel Blitz",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                6,
+                "100602407",
+                "jokers-jewels-hot-by-pragmatic-play",
+                "Joker’s Jewels Hot",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Joyas del Joker Calientes",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker Calientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "100602471",
+                "jokers-jewels-wild-by-pragmatic-play",
+                "Joker’s Jewels Wild",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Joyas Salvajes del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas Salvajes del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100602162",
+                "super-joker-by-pragmatic-play",
+                "Super Joker",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Super Joker",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "",
+                "super-joker-by-cp-games",
+                "Super Joker",
+                "CP Games",
+                "0",
+                "未检查",
+                "Super Joker",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Pragmatic Play(100602162)",
+                ""
+              ],
+              [
+                10,
+                "100602005",
+                "starlight-princess-by-pragmatic-play",
+                "Starlight Princess",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Princesa de la Luz Estelar",
+                "slug名+name+vendor",
+                "卡面名「Princesa de la Luz Estelar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "100602435",
+                "7-clovers-of-fortune-by-pragmatic-play",
+                "7 Clovers of Fortune",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "7 Tréboles de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「7 Tréboles de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                12,
+                "100602012",
+                "jokers-jewels-by-pragmatic-play",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "100600013",
+                "gates-of-olympus-1000-by-pragmatic-play",
+                "Gates of Olympus 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo 1000",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "100602010",
+                "aztec-gems-by-pragmatic-play",
+                "Aztec Gems",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Aztecas",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "1006672",
+                "gates-of-olympus-2500-by-pragmatic-play",
+                "Gates of Olympus 2500",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gates of Olympus 2500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "100602349",
+                "sugar-rush-1000-by-pragmatic-play",
+                "Sugar Rush 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Carrera de Azúcar 1000",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100602020",
+                "5-lions-megaways-by-pragmatic-play",
+                "5 Lions Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "5 Leones Megaways",
+                "slug名+name+vendor",
+                "卡面名「5 Leones Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "100602456",
+                "aztec-gems-megaways-by-pragmatic-play",
+                "Aztec Gems Megaways?",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Aztecas Megaways™",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas Megaways™」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "100602102",
+                "sweet-bonanza-1000-by-pragmatic-play",
+                "Sweet Bonanza 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza 1000",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "100602099",
+                "chilli-heat-by-pragmatic-play",
+                "Chilli Heat",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Calor Picante",
+                "slug名+name+vendor",
+                "卡面名「Calor Picante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "100602004",
+                "sweet-bonanza-by-pragmatic-play",
+                "Sweet Bonanza",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "100602252",
+                "sugar-rush-by-pragmatic-play",
+                "Sugar Rush",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Carrera de Azúcar",
+                "slug名+name+vendor",
+                "卡面名「Carrera de Azúcar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "1006010",
+                "777-rush-by-pragmatic-play",
+                "777 Rush",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Fiebre 777",
+                "slug名+name+vendor",
+                "卡面名「Fiebre 777」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "1006574",
+                "sugar-rush-super-scatter-by-pragmatic-play",
+                "Sugar Rush Super Scatter",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Subidón de Azúcar: Súper Dispersión",
+                "slug名+name+vendor",
+                "卡面名「Subidón de Azúcar: Súper Dispersión」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "100602037",
+                "aztec-gems-deluxe-by-pragmatic-play",
+                "Aztec Gems Deluxe",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Gemas Aztecas Deluxe",
+                "slug名+name+vendor",
+                "卡面名「Gemas Aztecas Deluxe」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "100602229",
+                "cosmic-cash-by-pragmatic-play",
+                "Cosmic Cash",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dinero Cósmico",
+                "slug名+name+vendor",
+                "卡面名「Dinero Cósmico」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "1006012",
+                "hundreds-and-thousands-by-pragmatic-play",
+                "Hundreds and Thousands",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Cientos y Miles",
+                "slug名+name+vendor",
+                "卡面名「Cientos y Miles」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "1006622",
+                "sweet-bonanza-2500-by-pragmatic-play",
+                "Sweet Bonanza 2500",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Dulce Bonanza 2500",
+                "slug名+name+vendor",
+                "卡面名「Dulce Bonanza 2500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "1006602",
+                "mummys-jewels-100-by-pragmatic-play",
+                "Mummy’s Jewels 100",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas de la Momia 100",
+                "slug名+name+vendor",
+                "卡面名「Joyas de la Momia 100」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "100602064",
+                "888-gold-by-pragmatic-play",
+                "888 Gold",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "888 Oro",
+                "slug名+name+vendor",
+                "卡面名「888 Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                31,
+                "1006597",
+                "3-magic-eggs-by-pragmatic-play",
+                "3 Magic Eggs",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "3 Huevos Mágicos",
+                "slug名+name+vendor",
+                "卡面名「3 Huevos Mágicos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "100602031",
+                "888-dragons-by-pragmatic-play",
+                "888 Dragons",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "888 Dragones",
+                "slug名+name+vendor",
+                "卡面名「888 Dragones」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "100602281",
+                "plinko-by-pragmatic-play",
+                "Plinko+",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Plinko+",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                34,
+                "1006623",
+                "great-ghosts-by-pragmatic-play",
+                "Great Ghosts!",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Grandes Fantasmas!",
+                "slug名+name+vendor",
+                "卡面名「Grandes Fantasmas!」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "100602405",
+                "6-jokers-by-pragmatic-play",
+                "6 Jokers",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "6 Jokers",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                36,
+                "1006003",
+                "bubble-up-by-pragmatic-play",
+                "Bubble Up!",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bubble Up",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                37,
+                "100600020",
+                "power-of-merlin-megaways-by-pragmatic-play",
+                "Power of Merlin Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Poder de Merlin Megaways",
+                "slug名+name+vendor",
+                "卡面名「Poder de Merlin Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "1006630",
+                "super-serge-by-pragmatic-play",
+                "Super Serge",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Super Serge",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                39,
+                "1006640",
+                "fury-of-anubis-by-pragmatic-play",
+                "Fury of Anubis",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Furia de Anubis",
+                "slug名+name+vendor",
+                "卡面名「Furia de Anubis」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "1006589",
+                "jokers-jewels-hold-spin-by-pragmatic-play",
+                "Joker's Jewels Hold & Spin",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker Mantener y Girar",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker Mantener y Girar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                41,
+                "100602157",
+                "big-bass-bonanza-1000-by-pragmatic-play",
+                "Big Bass Bonanza 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Big Bass Bonanza 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ]
+            ]
+          },
+          "Wild West": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100402058",
+                "wild-bandito-by-pg-soft",
+                "Wild Bandito",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Bandido Salvaje",
+                "slug名+name+vendor",
+                "卡面名「Bandido Salvaje」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100402095",
+                "wild-bounty-showdown-by-pg-soft",
+                "Wild Bounty Showdown",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Duelo de Recompensas Salvajes",
+                "slug名+name+vendor",
+                "卡面名「Duelo de Recompensas Salvajes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100602269",
+                "wild-west-gold-blazing-bounty-by-pragmatic-play",
+                "Wild West Gold Blazing Bounty",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Oro del Viejo Oeste: Botín Ardiente",
+                "slug名+name+vendor",
+                "卡面名「Oro del Viejo Oeste: Botín Ardiente」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100602327",
+                "cowboy-coins-by-pragmatic-play",
+                "Cowboy Coins",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Monedas de Vaquero",
+                "slug名+name+vendor",
+                "卡面名「Monedas de Vaquero」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "102000031",
+                "wild-west-trueways-by-bgaming",
+                "Wild West TRUEWAYS",
+                "BGaming",
+                "1",
+                "未检查",
+                "Oeste Salvaje TRUEWAYS",
+                "slug名+name+vendor",
+                "卡面名「Oeste Salvaje TRUEWAYS」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "1024161",
+                "outlaw-trails-by-funky-games",
+                "Outlaw Trails",
+                "Funky Games",
+                "1",
+                "未检查",
+                "Caminos de Forajidos",
+                "slug名+name+vendor",
+                "卡面名「Caminos de Forajidos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "100602119",
+                "mustang-gold-by-pragmatic-play",
+                "Mustang Gold",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Oro Mustang",
+                "slug名+name+vendor",
+                "卡面名「Oro Mustang」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "100602219",
+                "mustang-trail-by-pragmatic-play",
+                "Mustang Trail",
+                "Pragmatic Play",
+                "1",
+                "未检查",
+                "Sendero Mustang",
+                "slug名+name+vendor",
+                "卡面名「Sendero Mustang」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "110702329",
+                "silver-bullet-bandit-cash-collect-by-playtech",
+                "Silver Bullet Bandit: Cash Collect",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Silver Bullet Bandit: Cash Collect",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                10,
+                "100602016",
+                "wild-west-gold-by-pragmatic-play",
+                "Wild West Gold",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Oro del Viejo Oeste",
+                "slug名+name+vendor",
+                "卡面名「Oro del Viejo Oeste」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "110702121",
+                "wild-west-wilds-by-playtech",
+                "Wild West Wilds",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Wild West Wilds",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "100602053",
+                "cowboys-gold-by-pragmatic-play",
+                "Cowboys Gold",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Oro de Vaqueros",
+                "slug名+name+vendor",
+                "卡面名「Oro de Vaqueros」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "110702186",
+                "mega-fireblaze-wild-pistolero-by-playtech",
+                "Mega FireBlaze: Wild Pistolero",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Mega FireBlaze: Wild Pistolero",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "103102023",
+                "cowboys-by-fachai",
+                "Cowboys",
+                "FaChai",
+                "0",
+                "未检查",
+                "Cowboys",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "100802111",
+                "west-hunter-bingo-by-tada",
+                "West Hunter Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo del Cazador del Oeste",
+                "slug名+name+vendor",
+                "卡面名「Bingo del Cazador del Oeste」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "1078004",
+                "deadly-outlaw-by-revolver-gaming",
+                "Deadly Outlaw",
+                "Revolver Gaming",
+                "0",
+                "未检查",
+                "Forajido Mortal",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Forajido Mortal」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "110702285",
+                "bonus-train-bandit-by-playtech",
+                "Bonus Train Bandit",
+                "PlayTech",
+                "0",
+                "未检查",
+                "Bonus Train Bandit",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                18,
+                "100602068",
+                "wild-west-gold-megaways-by-pragmatic-play",
+                "Wild West Gold Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Oro del Viejo Oeste Megaways",
+                "slug名+name+vendor",
+                "卡面名「Oro del Viejo Oeste Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "",
+                "last-chance-saloon-by-red-tiger",
+                "Última Oportunidad en el Saloon™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Última Oportunidad en el Saloon™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                20,
+                "102000193",
+                "big-bucks-saloon-by-bgaming",
+                "Big Bucks Saloon",
+                "BGaming",
+                "0",
+                "未检查",
+                "Saloon de las Grandes Ganancias",
+                "slug名+name+vendor",
+                "卡面名「Saloon de las Grandes Ganancias」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "103602073",
+                "arizona-heist-hold-and-win-by-playson",
+                "Arizona Heist: Hold and Win",
+                "PlaySon",
+                "0",
+                "未检查",
+                "Arizona Heist: Mantén y Gana",
+                "slug名+name+vendor",
+                "卡面名「Arizona Heist: Mantén y Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "104402009",
+                "wanted-dead-or-a-wild-by-hacksaw",
+                "Wanted Dead or a Wild",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Wanted Dead or a Wild",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                23,
+                "",
+                "el-paso-gunfight-xnudge-by-nolimit-city",
+                "El Paso Gunfight xNudge",
+                "Nolimit City",
+                "0",
+                "未检查",
+                "El Paso Gunfight xNudge",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(1015019)",
+                ""
+              ],
+              [
+                24,
+                "104402160",
+                "duel-at-dawn-by-hacksaw",
+                "Duel at Dawn",
+                "Hacksaw",
+                "0",
+                "未检查",
+                "Duelo al Amanecer",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Duelo al Amanecer」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "100602419",
+                "mustang-gold-megaways-by-pragmatic-play",
+                "Mustang Gold Megaways",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Oro Mustang Megaways",
+                "slug名+name+vendor",
+                "卡面名「Oro Mustang Megaways」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "",
+                "deadwood-rip-by-nolimit-city",
+                "Deadwood R.I.P",
+                "Nolimit City",
+                "0",
+                "未检查",
+                "Deadwood R.I.P",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(1015090)",
+                ""
+              ],
+              [
+                27,
+                "100602325",
+                "wild-west-duels-by-pragmatic-play",
+                "Wild West Duels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Duelos del Oeste Salvaje",
+                "slug名+name+vendor",
+                "卡面名「Duelos del Oeste Salvaje」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "",
+                "bounty-hunters-xnudge-by-nolimit-city",
+                "Bounty Hunters xNudge®",
+                "Nolimit City",
+                "0",
+                "未检查",
+                "Bounty Hunters xNudge®",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(1015006)",
+                ""
+              ],
+              [
+                29,
+                "102000079",
+                "gold-rush-johnny-cash-by-bgaming",
+                "Gold Rush - Johnny Cash",
+                "BGaming",
+                "0",
+                "未检查",
+                "Gold Rush - Johnny Cash",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                30,
+                "104002302",
+                "wanted-outlaws-by-microgaming",
+                "Wanted Outlaws",
+                "Microgaming",
+                "0",
+                "未检查",
+                "Wanted Outlaws",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                31,
+                "1065181",
+                "western-cowboy-by-1bet",
+                "Western Cowboy",
+                "1BET",
+                "0",
+                "未检查",
+                "Western Cowboy",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                32,
+                "",
+                "deadwood-xnudge-by-nolimit-city",
+                "Deadwood xNudge",
+                "Nolimit City",
+                "0",
+                "未检查",
+                "Deadwood xNudge",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Evolution(1015013)",
+                ""
+              ],
+              [
+                33,
+                "1079044",
+                "western-duel-by-9game",
+                "Western Duel",
+                "9Game",
+                "0",
+                "未检查",
+                "Vaquero del Oeste",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Vaquero del Oeste」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "102000213",
+                "dusty-duel-by-bgaming",
+                "Dusty Duel",
+                "BGaming",
+                "0",
+                "未检查",
+                "Dusty Duel",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                35,
+                "1065180",
+                "western-cowboy-pro-by-1bet",
+                "Western Cowboy PRO",
+                "1BET",
+                "0",
+                "未检查",
+                "Western Cowboy PRO",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                36,
+                "",
+                "tombstone-slaughter-by-nolimit-city",
+                "Masacre en la Tumba",
+                "Nolimit City",
+                "0",
+                "未检查",
+                "Masacre en la Tumba",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                37,
+                "1083108",
+                "mad-west-chicken-by-ka-gaming",
+                "Mad West Chicken",
+                "KA Gaming",
+                "0",
+                "未检查",
+                "Pollo Loco del Oeste",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Pollo Loco del Oeste」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "1080087",
+                "wanted-wilds-by-triple-cherry",
+                "Wanted WILDS",
+                "Triple Cherry",
+                "0",
+                "未检查",
+                "Salvajes Buscados",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Salvajes Buscados」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "1106276",
+                "bull-in-a-rodeo-by-playn-go",
+                "Bull in a Rodeo",
+                "Play'n GO",
+                "0",
+                "未检查",
+                "Bull in a Rodeo",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ]
+            ]
+          },
+          "777 Slots": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "1024153",
+                "777-blazing-2-bonus-strike-by-funky-games",
+                "777 Blazing 2 Bonus Strike",
+                "Funky Games",
+                "1",
+                "未检查",
+                "777 Blazing 2 Golpe de Bonificación",
+                "slug名+name+vendor",
+                "卡面名「777 Blazing 2 Golpe de Bonificación」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100802043",
+                "crazy777-by-tada",
+                "Crazy777",
+                "Tada",
+                "1",
+                "未检查",
+                "777 Loco",
+                "slug名+name+vendor",
+                "卡面名「777 Loco」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "1008225",
+                "crazy777-2-by-tada",
+                "Crazy777 2",
+                "Tada",
+                "1",
+                "未检查",
+                "777 Loco 2",
+                "slug名+name+vendor",
+                "卡面名「777 Loco 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100802193",
+                "rapid-gems-777-by-tada",
+                "Rapid Gems 777",
+                "Tada",
+                "1",
+                "未检查",
+                "Gemas Veloces 777",
+                "slug名+name+vendor",
+                "卡面名「Gemas Veloces 777」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "104502056",
+                "777-coins-by-3oaks",
+                "777 Coins",
+                "3Oaks",
+                "1",
+                "未检查",
+                "777 Monedas",
+                "slug名+name+vendor",
+                "卡面名「777 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "100802194",
+                "joker-coins-by-tada",
+                "Joker Coins",
+                "Tada",
+                "1",
+                "未检查",
+                "Monedas del Comodín",
+                "slug名+name+vendor",
+                "卡面名「Monedas del Comodín」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                7,
+                "103602087",
+                "100-joker-staxx-by-playson",
+                "100 Joker Staxx",
+                "PlaySon",
+                "1",
+                "未检查",
+                "100 Joker Staxx",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                8,
+                "1129010",
+                "100-lucky-bell-by-popok",
+                "100 Lucky Bell",
+                "PopOK",
+                "1",
+                "未检查",
+                "100 Campanas de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「100 Campanas de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "1006010",
+                "777-rush-by-pragmatic-play",
+                "777 Rush",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Fiebre 777",
+                "slug名+name+vendor",
+                "卡面名「Fiebre 777」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "100802042",
+                "sevensevenseven-by-tada",
+                "SevenSevenSeven",
+                "Tada",
+                "0",
+                "未检查",
+                "777",
+                "slug名+name+vendor",
+                "卡面名「777」配到 1136001，slug 英文名配到 100802042，以 slug 为准（未核）",
+                ""
+              ],
+              [
+                11,
+                "100602012",
+                "jokers-jewels-by-pragmatic-play",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                12,
+                "1008268",
+                "joker-coins-unlimited-fortune-by-tada",
+                "Joker Coins Unlimited Fortune",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas del Comodín Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas del Comodín Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "100602494",
+                "jokers-jewels-cash-by-pragmatic-play",
+                "Joker’s Jewels Cash",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Bromista Efectivo",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Bromista Efectivo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                14,
+                "1006627",
+                "777-wheel-blitz-by-pragmatic-play",
+                "777 Wheel Blitz",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "777 Wheel Blitz",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "100602407",
+                "jokers-jewels-hot-by-pragmatic-play",
+                "Joker’s Jewels Hot",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker Calientes",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker Calientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                16,
+                "100602471",
+                "jokers-jewels-wild-by-pragmatic-play",
+                "Joker’s Jewels Wild",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas Salvajes del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas Salvajes del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100602162",
+                "super-joker-by-pragmatic-play",
+                "Super Joker",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Super Joker",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                18,
+                "",
+                "super-joker-by-cp-games",
+                "Super Joker",
+                "CP Games",
+                "0",
+                "未检查",
+                "Super Joker",
+                "vendor_mismatch",
+                "对照表同名游戏的厂商：Pragmatic Play(100602162)",
+                ""
+              ],
+              [
+                19,
+                "",
+                "777-diamond-strike-by-red-tiger",
+                "777 Racha Ganador de Diamantes",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "777 Racha Ganador de Diamantes",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                20,
+                "1129007",
+                "20-hot-bar-by-popok",
+                "20 Hot Bar",
+                "PopOK",
+                "0",
+                "未检查",
+                "20 Barras Calientes",
+                "slug名+name+vendor",
+                "卡面名「20 Barras Calientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "100802068",
+                "golden-joker-by-tada",
+                "Golden Joker",
+                "Tada",
+                "0",
+                "未检查",
+                "Comodín Dorado",
+                "slug名+name+vendor",
+                "卡面名「Comodín Dorado」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "1136001",
+                "777-by-playstar",
+                "777",
+                "PlayStar",
+                "0",
+                "未检查",
+                "777",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                23,
+                "100602405",
+                "6-jokers-by-pragmatic-play",
+                "6 Jokers",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "6 Jokers",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                24,
+                "103602012",
+                "777-sizzling-wins-5-lines-by-playson",
+                "777 Sizzling Wins: 5 lines",
+                "PlaySon",
+                "0",
+                "未检查",
+                "777 Victorias Candentes: 5 Líneas",
+                "slug名+name+vendor",
+                "卡面名「777 Victorias Candentes: 5 Líneas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "102000176",
+                "hot-chilli-bells-by-bgaming",
+                "Hot Chilli Bells",
+                "BGaming",
+                "0",
+                "未检查",
+                "Campanas de Chile Picante",
+                "slug名+name+vendor",
+                "卡面名「Campanas de Chile Picante」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "1006589",
+                "jokers-jewels-hold-spin-by-pragmatic-play",
+                "Joker's Jewels Hold & Spin",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker Mantener y Girar",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker Mantener y Girar」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "104102181",
+                "burning-coins-40-by-endorphina",
+                "Burning Coins 40",
+                "Endorphina",
+                "0",
+                "未检查",
+                "40 Monedas Ardientes",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「40 Monedas Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "104502125",
+                "777-fruity-coins-by-3oaks",
+                "777 Fruity Coins",
+                "3Oaks",
+                "0",
+                "未检查",
+                "777 Monedas Frutales",
+                "slug名+name+vendor",
+                "卡面名「777 Monedas Frutales」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "104002388",
+                "777-super-big-buildup-deluxe-by-microgaming",
+                "777 Super BIG BuildUp Deluxe",
+                "Microgaming",
+                "0",
+                "未检查",
+                "777 Super BIG BuildUp Deluxe",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                30,
+                "1083075",
+                "777-vegas-by-ka-gaming",
+                "777 Vegas",
+                "KA Gaming",
+                "0",
+                "未检查",
+                "777 Vegas",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                31,
+                "102000209",
+                "alien-fruits-3-by-bgaming",
+                "Alien Fruits 3",
+                "BGaming",
+                "0",
+                "未检查",
+                "Alien Fruits 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                32,
+                "1024152",
+                "777-blazing-classic-by-funky-games",
+                "777 Blazing Classic",
+                "Funky Games",
+                "0",
+                "未检查",
+                "777 Clásico Ardiente",
+                "slug名+name+vendor",
+                "卡面名「777 Clásico Ardiente」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "1129004",
+                "20-lucky-bell-by-popok",
+                "20 Lucky Bell",
+                "PopOK",
+                "0",
+                "未检查",
+                "20 Campanas de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「20 Campanas de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "1072001",
+                "100-flaring-fruits-by-gamomat",
+                "100 Flaring Fruits",
+                "Gamomat",
+                "0",
+                "未检查",
+                "100 Frutas Llamativas",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「100 Frutas Llamativas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "104002385",
+                "777-mega-deluxe-by-microgaming",
+                "777 Mega Deluxe",
+                "Microgaming",
+                "0",
+                "未检查",
+                "777 Mega Deluxe",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                36,
+                "104002157",
+                "777-surge-by-microgaming",
+                "777 Surge",
+                "Microgaming",
+                "0",
+                "未检查",
+                "777 Surge",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                37,
+                "1121014",
+                "multi-hot5-by-smartsoft",
+                "Multi Hot5",
+                "SmartSoft",
+                "0",
+                "未检查",
+                "Multi Hot5",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                38,
+                "",
+                "777-strike-by-red-tiger",
+                "Golpe 777™",
+                "Red Tiger",
+                "0",
+                "未检查",
+                "Golpe 777™",
+                "not_in_map",
+                "",
+                ""
+              ],
+              [
+                39,
+                "1026027",
+                "lucky-777-by-cp-games",
+                "Lucky 777",
+                "CP Games",
+                "0",
+                "未检查",
+                "777 de la Suerte",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「777 de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "1129078",
+                "777-triple-sevens-by-popok",
+                "777 Triple Sevens",
+                "PopOK",
+                "0",
+                "未检查",
+                "777 Triple Sietes",
+                "slug名+name+vendor",
+                "卡面名「777 Triple Sietes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                41,
+                "100602080",
+                "master-joker-by-pragmatic-play",
+                "Master Joker",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Maestro Joker",
+                "slug名+name+vendor",
+                "卡面名「Maestro Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Bingo": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100802106",
+                "jackpot-bingo-by-tada",
+                "Jackpot Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo con Jackpot",
+                "slug名+name+vendor",
+                "卡面名「Bingo con Jackpot」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "100802144",
+                "bonus-bingo-by-tada",
+                "Bonus Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo de Bonos",
+                "slug名+name+vendor",
+                "卡面名「Bingo de Bonos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "100802101",
+                "bingo-carnaval-by-tada",
+                "Bingo Carnaval",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo de Carnaval",
+                "slug名+name+vendor",
+                "卡面名「Bingo de Carnaval」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "100802097",
+                "fortune-bingo-by-tada",
+                "Fortune Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "100802090",
+                "irich-bingo-by-tada",
+                "iRich Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo iRich",
+                "slug名+name+vendor",
+                "卡面名「Bingo iRich」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "100802100",
+                "super-bingo-by-tada",
+                "Super Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Súper Bingo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "100802108",
+                "calaca-bingo-by-tada",
+                "Calaca Bingo",
+                "Tada",
+                "1",
+                "未检查",
+                "Bingo Calaca",
+                "slug名+name+vendor",
+                "卡面名「Bingo Calaca」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "104202013",
+                "bingo-senor-taco-by-caleta",
+                "Bingo Senor Taco",
+                "Caleta",
+                "1",
+                "未检查",
+                "Bingo Señor Taco",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                9,
+                "104202096",
+                "bingo-bingo-by-caleta",
+                "Bingo Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Bingo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                10,
+                "100802102",
+                "lucky-bingo-by-tada",
+                "Lucky Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                11,
+                "104202068",
+                "bingolicia-by-caleta",
+                "Bingolicia",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingolicia",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "104202106",
+                "amazon-wildlife-bingo-by-caleta",
+                "Amazon Wildlife Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo de Vida Salvaje del Amazonas",
+                "slug名+name+vendor",
+                "卡面名「Bingo de Vida Salvaje del Amazonas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                13,
+                "104202077",
+                "bingo-bruxaria-by-caleta",
+                "Bingo Bruxaria",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Bruxaria",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "100802075",
+                "elf-bingo-by-tada",
+                "Elf Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo del Duende",
+                "slug名+name+vendor",
+                "卡面名「Bingo del Duende」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                15,
+                "1006019",
+                "bingo-mania-by-pragmatic-play",
+                "Bingo Mania",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Bingo Manía",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "100802143",
+                "bingo-empire-by-tada",
+                "Bingo Empire",
+                "Tada",
+                "0",
+                "未检查",
+                "Imperio del Bingo",
+                "slug名+name+vendor",
+                "卡面名「Imperio del Bingo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                17,
+                "100801009",
+                "pearls-of-bingo-by-tada",
+                "Pearls of Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Perlas del Bingo",
+                "slug名+name+vendor",
+                "卡面名「Perlas del Bingo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "100802116",
+                "bingo-adventure-by-tada",
+                "Bingo Adventure",
+                "Tada",
+                "0",
+                "未检查",
+                "Aventura de Bingo",
+                "slug名+name+vendor",
+                "卡面名「Aventura de Bingo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "100802111",
+                "west-hunter-bingo-by-tada",
+                "West Hunter Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo del Cazador del Oeste",
+                "slug名+name+vendor",
+                "卡面名「Bingo del Cazador del Oeste」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "104001007",
+                "immortal-romance-video-bingo-by-microgaming",
+                "Immortal Romance Video Bingo",
+                "Microgaming",
+                "0",
+                "未检查",
+                "Immortal Romance Video Bingo",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                21,
+                "100802127",
+                "magic-lamp-bingo-by-tada",
+                "Magic Lamp Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo de la Lámpara Mágica",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Lámpara Mágica」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "104202108",
+                "aqua-boutique-bingo-by-caleta",
+                "Aqua boutique bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Aqua Boutique Bingo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                23,
+                "104202014",
+                "bingo-senorita-calavera-by-caleta",
+                "Bingo Senorita Calavera",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Senorita Calavera",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                24,
+                "104202072",
+                "bingo-halloween-by-caleta",
+                "Bingo Halloween",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Halloween",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                25,
+                "104202090",
+                "bingo-volcano-by-caleta",
+                "Bingo Volcano",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Volcano",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                26,
+                "104202094",
+                "zen-tiger-bingo-by-caleta",
+                "Zen Tiger Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Tigre Zen",
+                "slug名+name+vendor",
+                "卡面名「Bingo Tigre Zen」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "1061098",
+                "cai-shen-bingo-by-jdb",
+                "Cai Shen Bingo",
+                "JDB",
+                "0",
+                "未检查",
+                "Bingo de Cai Shen",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "卡面名「Bingo de Cai Shen」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "104202069",
+                "bingolaco-by-caleta",
+                "Bingolaço",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingolaço",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                29,
+                "104202073",
+                "bingo-genio-by-caleta",
+                "Bingo Gênio",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo del Genio",
+                "slug名+name+vendor",
+                "卡面名「Bingo del Genio」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "104202127",
+                "bingo-tesoro-maya-by-caleta",
+                "Bingo Tesoro Maya",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Tesoro Maya",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                31,
+                "104202065",
+                "bingo-trevo-da-sorte-by-caleta",
+                "Bingo Trevo da Sorte",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Trevo da Sorte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                32,
+                "100802125",
+                "candyland-bingo-by-tada",
+                "Candyland Bingo",
+                "Tada",
+                "0",
+                "未检查",
+                "Bingo de la Tierra de Dulces",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Tierra de Dulces」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "104202085",
+                "banana-bingo-by-caleta",
+                "Banana Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Banana Bingo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                34,
+                "104202066",
+                "bingo-tornado-by-caleta",
+                "Bingo Tornado",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Tornado",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                35,
+                "104202129",
+                "mega-bingo-by-caleta",
+                "Mega Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Mega Bingo",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                36,
+                "104202078",
+                "bingo-billion-llama-by-caleta",
+                "Bingo Billion Llama",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo Billion Llama",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                37,
+                "104202104",
+                "grandma-bingo-by-caleta",
+                "Grandma Bingo",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo de la Abuela",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Abuela」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "104202071",
+                "bingo-hortinha-by-caleta",
+                "Bingo Hortinha",
+                "Caleta",
+                "0",
+                "未检查",
+                "Bingo de la Huerta",
+                "slug名+name+vendor",
+                "卡面名「Bingo de la Huerta」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "1106166",
+                "rainforest-magic-bingo-by-playn-go",
+                "Rainforest Magic Bingo",
+                "Play'n GO",
+                "0",
+                "未检查",
+                "Rainforest Magic Bingo",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ],
+              [
+                40,
+                "1106164",
+                "sweet-alchemy-bingo-by-playn-go",
+                "Sweet Alchemy Bingo",
+                "Play'n GO",
+                "0",
+                "未检查",
+                "Sweet Alchemy Bingo",
+                "slug名+name_unique(对照表无厂商,未核)",
+                "",
+                ""
+              ]
+            ]
+          },
+          "All Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "100402010",
+                "fortune-tiger-by-pg-soft",
+                "Fortune Tiger",
+                "PG Soft",
+                "1",
+                "未检查",
+                "Tigre de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                2,
+                "1008295",
+                "3-charge-bison-by-tada",
+                "3 Charge Bison",
+                "Tada",
+                "1",
+                "未检查",
+                "3 Bisontes al Ataque",
+                "slug名+name+vendor",
+                "卡面名「3 Bisontes al Ataque」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                3,
+                "1061004",
+                "piggy-bank-by-jdb",
+                "Piggy Bank",
+                "JDB",
+                "1",
+                "未检查",
+                "Hucha",
+                "slug名+name+vendor",
+                "卡面名「Hucha」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                4,
+                "1008275",
+                "clover-coins-4x4-unlimited-fortune-by-tada",
+                "Clover Coins 4x4 Unlimited Fortune",
+                "Tada",
+                "1",
+                "未检查",
+                "Monedas de Trébol 4x4 Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas de Trébol 4x4 Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                5,
+                "1008315",
+                "3-gold-seeker-by-tada",
+                "3 Gold Seeker",
+                "Tada",
+                "1",
+                "未检查",
+                "3 Buscadores de Oro",
+                "slug名+name+vendor",
+                "卡面名「3 Buscadores de Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                6,
+                "1008247",
+                "x7-hot-by-tada",
+                "X7-Hot",
+                "Tada",
+                "1",
+                "未检查",
+                "X7 HOT",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                7,
+                "1008262",
+                "3-charge-buffalo-by-tada",
+                "3 Charge Buffalo",
+                "Tada",
+                "1",
+                "未检查",
+                "3 Búfalos al Ataque",
+                "slug名+name+vendor",
+                "卡面名「3 Búfalos al Ataque」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                8,
+                "1008280",
+                "fortune-coins-unlimited-fortune-by-tada",
+                "Fortune Coins Unlimited Fortune",
+                "Tada",
+                "1",
+                "未检查",
+                "Monedas de la Fortuna Unlimited Fortune",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna Unlimited Fortune」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                9,
+                "1008316",
+                "gold-mine-express-by-tada",
+                "Gold Mine Express",
+                "Tada",
+                "0",
+                "未检查",
+                "Expreso de la Mina de Oro",
+                "slug名+name+vendor",
+                "卡面名「Expreso de la Mina de Oro」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                10,
+                "1008299",
+                "fortune-garuda-1000-by-tada",
+                "Fortune Garuda 1000",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 1000",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                11,
+                "100802070",
+                "fortune-gems-2-by-tada",
+                "Fortune Gems 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 2",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                12,
+                "1008248",
+                "lucky-jaguar-500-by-tada",
+                "Lucky Jaguar 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                13,
+                "1008266",
+                "fortune-garuda-500-by-tada",
+                "Fortune Garuda 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Garuda de la Fortuna 500",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                14,
+                "3010033",
+                "lucky-caramelo-by-rectangle",
+                "Lucky Caramelo",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                15,
+                "1008278",
+                "lucky-caramelo-by-tada",
+                "Lucky Caramelo",
+                "Tada",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                16,
+                "100802155",
+                "fortune-gems-3-by-tada",
+                "Fortune Gems 3",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 3",
+                "slug名+name+vendor",
+                "",
+                ""
+              ],
+              [
+                17,
+                "1008226",
+                "fortune-coins-2-by-tada",
+                "Fortune Coins 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna 2",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                18,
+                "100602012",
+                "jokers-jewels-by-pragmatic-play",
+                "Joker's Jewels",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Joyas del Joker",
+                "slug名+name+vendor",
+                "卡面名「Joyas del Joker」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                19,
+                "100802209",
+                "fortune-gems-500-by-tada",
+                "Fortune Gems 500",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna 500",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna 500」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                20,
+                "100802210",
+                "jackpot-joker-fever-by-tada",
+                "Jackpot Joker FEVER",
+                "Tada",
+                "0",
+                "未检查",
+                "Fiebre del Comodín del Jackpot",
+                "slug名+name+vendor",
+                "卡面名「Fiebre del Comodín del Jackpot」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                21,
+                "3010073",
+                "prism-riches-by-rectangle",
+                "Prism Riches",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Riquezas Prismáticas",
+                "slug名+name+vendor",
+                "卡面名「Riquezas Prismáticas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                22,
+                "100402131",
+                "pinata-wins-by-pg-soft",
+                "Pinata Wins",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Piñata Gana",
+                "slug名+name+vendor",
+                "卡面名「Piñata Gana」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                23,
+                "100802058",
+                "money-coming-by-tada",
+                "Money Coming",
+                "Tada",
+                "0",
+                "未检查",
+                "Dinero en Camino",
+                "slug名+name+vendor",
+                "卡面名「Dinero en Camino」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                24,
+                "100402059",
+                "fortune-ox-by-pg-soft",
+                "Fortune Ox",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Buey de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Buey de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                25,
+                "100402089",
+                "fortune-rabbit-by-pg-soft",
+                "Fortune Rabbit",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Conejo de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Conejo de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                26,
+                "100402125",
+                "fortune-dragon-by-pg-soft",
+                "Fortune Dragon",
+                "PG Soft",
+                "0",
+                "未检查",
+                "Dragón de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Dragón de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                27,
+                "1008224",
+                "100-blazing-clover-by-tada",
+                "100 Blazing Clover",
+                "Tada",
+                "0",
+                "未检查",
+                "100 Tréboles Ardientes",
+                "slug名+name+vendor",
+                "卡面名「100 Tréboles Ardientes」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                28,
+                "3010043",
+                "firecrackers-fortune-by-rectangle",
+                "Firecrackers Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de los Petardos",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de los Petardos」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                29,
+                "100600013",
+                "gates-of-olympus-1000-by-pragmatic-play",
+                "Gates of Olympus 1000",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo 1000",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                30,
+                "100802007",
+                "fortune-gems-by-tada",
+                "Fortune Gems",
+                "Tada",
+                "0",
+                "未检查",
+                "Gemas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Gemas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                31,
+                "100802207",
+                "3-coin-wild-horse-by-tada",
+                "3 Coin Wild Horse",
+                "Tada",
+                "0",
+                "未检查",
+                "Caballo Salvaje de las 3 Monedas",
+                "slug名+name+vendor",
+                "卡面名「Caballo Salvaje de las 3 Monedas」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                32,
+                "100802147",
+                "lucky-jaguar-by-tada",
+                "Lucky Jaguar",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                33,
+                "100602491",
+                "gates-of-olympus-super-scatter-by-pragmatic-play",
+                "Gates of Olympus Super Scatter",
+                "Pragmatic Play",
+                "0",
+                "未检查",
+                "Puertas del Olimpo Súper Scatter",
+                "slug名+name+vendor",
+                "卡面名「Puertas del Olimpo Súper Scatter」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                34,
+                "100802200",
+                "fortune-coins-by-tada",
+                "Fortune Coins",
+                "Tada",
+                "0",
+                "未检查",
+                "Monedas de la Fortuna",
+                "slug名+name+vendor",
+                "卡面名「Monedas de la Fortuna」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                35,
+                "3010057",
+                "firecrackers-fortune-100-by-rectangle",
+                "Firecrackers Fortune 100",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Fortuna de Petardos 100",
+                "slug名+name+vendor",
+                "卡面名「Fortuna de Petardos 100」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                36,
+                "100802204",
+                "tigre-da-sorte-by-tada",
+                "Tigre Da Sorte",
+                "Tada",
+                "0",
+                "未检查",
+                "Tigre de la Suerte",
+                "slug名+name+vendor",
+                "卡面名「Tigre de la Suerte」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                37,
+                "3010040",
+                "swaggy-caramelo-super-prize-by-rectangle",
+                "Swaggy Caramelo Super Prize",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Súper Premio Swaggy Caramelo",
+                "slug名+name+vendor",
+                "卡面名「Súper Premio Swaggy Caramelo」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                38,
+                "100802202",
+                "lucky-jaguar-2-by-tada",
+                "Lucky Jaguar 2",
+                "Tada",
+                "0",
+                "未检查",
+                "Jaguar de la Suerte 2",
+                "slug名+name+vendor",
+                "卡面名「Jaguar de la Suerte 2」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                39,
+                "3010051",
+                "lucky-caramelo-1000-by-rectangle",
+                "Lucky Caramelo 1000",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Caramelo de la Suerte 1000",
+                "slug名+name+vendor",
+                "卡面名「Caramelo de la Suerte 1000」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ],
+              [
+                40,
+                "3010063",
+                "aries-reactor-of-fortune-by-rectangle",
+                "Aries Reactor of Fortune",
+                "Rectangle",
+                "0",
+                "未检查",
+                "Reactor de la Fortuna de Aries",
+                "slug名+name+vendor",
+                "卡面名「Reactor de la Fortuna de Aries」单独查是 not_in_map，按 slug 里的英文名配",
+                ""
+              ]
+            ]
+          },
+          "Tournament": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "",
+                "",
+                "TORNEO DIARIO DE TADA",
+                "",
+                "1",
+                "未检查",
+                "TORNEO DIARIO DE TADA",
+                "not_in_map",
+                "奖池卡，不是游戏；金额据 meta 文件",
+                "$20,000"
+              ],
+              [
+                2,
+                "",
+                "",
+                "TADA JACKPOT",
+                "",
+                "1",
+                "未检查",
+                "TADA JACKPOT",
+                "not_in_map",
+                "奖池卡，不是游戏；金额据 meta 文件",
+                "$20,000,000"
+              ]
+            ]
+          },
+          "Featured Games": {
+            "captured_at": "2026-12-09 11:20",
+            "backfilled": false,
+            "source": "前台",
+            "rows": [
+              [
+                1,
+                "",
+                "",
+                "Lucky Caramelo",
+                "",
+                "1",
+                "未检查",
+                "Lucky Caramelo",
+                "ambiguous",
+                "同名多款，前台没显示厂商：Tada(1008278)/Rectangle(3010033)",
+                ""
+              ],
+              [
+                2,
+                "3010001",
+                "",
+                "Swaggy Caramelo",
+                "Rectangle",
+                "1",
+                "未检查",
+                "Swaggy Caramelo",
+                "name_unique",
+                "厂商取自对照表",
+                ""
+              ]
+            ]
+          }
+        },
+        "section_order": {
+          "order": [
+            "continuar",
+            "top10",
+            "crash",
+            "popular_slots",
+            "tournament",
+            "explosive_slots",
+            "live_popular",
+            "exclusives",
+            "new_games",
+            "featured",
+            "mexican",
+            "sports_top",
+            "providers",
+            "candy",
+            "tada_game",
+            "rectangle",
+            "pragmatic",
+            "wild_west",
+            "slots_777",
+            "bingo",
+            "all_games"
+          ],
+          "source": "config.json 的 section_order（首页从上到下）",
+          "recorded_at": "2026-12-09 11:20"
+        },
+        "providers": {
+          "captured_at": "2026-12-09 11:20",
+          "count": 53,
+          "source": "前台（12-09 11:20 浏览器，图标 alt）",
+          "rows": [
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 1,
+              "provider_name": "Tada",
+              "provider_as_read": "Tada",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 2,
+              "provider_name": "Pragmatic Play",
+              "provider_as_read": "PragmaticPlay",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 3,
+              "provider_name": "Rectangle",
+              "provider_as_read": "Rectangle",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 4,
+              "provider_name": "PG Soft",
+              "provider_as_read": "PGSoft",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 5,
+              "provider_name": "Originals",
+              "provider_as_read": "Originals",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 6,
+              "provider_name": "Evolution",
+              "provider_as_read": "Evolution",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 7,
+              "provider_name": "3Oaks",
+              "provider_as_read": "3Oaks",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 8,
+              "provider_name": "BlackWhite",
+              "provider_as_read": "BlackWhite",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 9,
+              "provider_name": "PlayTech",
+              "provider_as_read": "PlayTech",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 10,
+              "provider_name": "PlaySon",
+              "provider_as_read": "PlaySon",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 11,
+              "provider_name": "Funky Games",
+              "provider_as_read": "FunkyGames",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 12,
+              "provider_name": "JDB",
+              "provider_as_read": "JDB",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 13,
+              "provider_name": "PopOK",
+              "provider_as_read": "PopOK",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 14,
+              "provider_name": "Microgaming",
+              "provider_as_read": "Microgaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 15,
+              "provider_name": "Endorphina",
+              "provider_as_read": "Endorphina",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 16,
+              "provider_name": "BGaming",
+              "provider_as_read": "BGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 17,
+              "provider_name": "PatePlay",
+              "provider_as_read": "PatePlay",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 18,
+              "provider_name": "KA Gaming",
+              "provider_as_read": "KAGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 19,
+              "provider_name": "AvatarUx",
+              "provider_as_read": "AvatarUx",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 20,
+              "provider_name": "FaChai",
+              "provider_as_read": "FaChai",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 21,
+              "provider_name": "Red Tiger",
+              "provider_as_read": "RedTiger",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 22,
+              "provider_name": "SmartSoft",
+              "provider_as_read": "SmartSoft",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 23,
+              "provider_name": "759 Gaming",
+              "provider_as_read": "759Gaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 24,
+              "provider_name": "Revenge",
+              "provider_as_read": "Revenge",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 25,
+              "provider_name": "Pppop",
+              "provider_as_read": "PPPOP",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 26,
+              "provider_name": "CQ9",
+              "provider_as_read": "CQ9",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 27,
+              "provider_name": "Gamomat",
+              "provider_as_read": "Gamomat",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 28,
+              "provider_name": "Live22",
+              "provider_as_read": "Live22",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 29,
+              "provider_name": "Spribe",
+              "provider_as_read": "Spribe",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 30,
+              "provider_name": "InOut",
+              "provider_as_read": "InOut",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 31,
+              "provider_name": "PlayStar",
+              "provider_as_read": "PlayStar",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 32,
+              "provider_name": "Play'n GO",
+              "provider_as_read": "PlaynGo",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 33,
+              "provider_name": "Novomatic",
+              "provider_as_read": "Novomatic",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 34,
+              "provider_name": "CP Games",
+              "provider_as_read": "CPGames",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 35,
+              "provider_name": "Caleta",
+              "provider_as_read": "Caleta",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 36,
+              "provider_name": "Spirit",
+              "provider_as_read": "Spirit",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 37,
+              "provider_name": "Nolimit City",
+              "provider_as_read": "NolimitCity",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 38,
+              "provider_name": "9Game",
+              "provider_as_read": "9Game",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 39,
+              "provider_name": "Hacksaw",
+              "provider_as_read": "HackSaw",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 40,
+              "provider_name": "Funta Gaming",
+              "provider_as_read": "FuntaGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 41,
+              "provider_name": "Triple Cherry",
+              "provider_as_read": "TripleCherry",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 42,
+              "provider_name": "Evoplay",
+              "provider_as_read": "Evoplay",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 43,
+              "provider_name": "1BET",
+              "provider_as_read": "1BET",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 44,
+              "provider_name": "Revolver Gaming",
+              "provider_as_read": "RevolverGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 45,
+              "provider_name": "Blaze Gaming",
+              "provider_as_read": "BlazeGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 46,
+              "provider_name": "EazyGaming",
+              "provider_as_read": "EazyGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 47,
+              "provider_name": "Turbo Games",
+              "provider_as_read": "TurboGames",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 48,
+              "provider_name": "Running Ball",
+              "provider_as_read": "RunningBall",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 49,
+              "provider_name": "Odin",
+              "provider_as_read": "Odin",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 50,
+              "provider_name": "FumaGaming",
+              "provider_as_read": "FumaGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 51,
+              "provider_name": "Lucky8Games",
+              "provider_as_read": "Lucky8Games",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 52,
+              "provider_name": "Gameline",
+              "provider_as_read": "Gameline",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            },
+            {
+              "snapshot_date": "2026-12-09",
+              "snapshot_time": "11:20",
+              "position": 53,
+              "provider_name": "WudiGaming",
+              "provider_as_read": "WudiGaming",
+              "source": "前台（12-09 11:20 浏览器，图标 alt）"
+            }
+          ]
+        }
+      }
+    },
+    "changes": {
+      "2026-11-14": {
+        "index": {
+          "date": "2026-11-14",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-15": {
+        "index": {
+          "date": "2026-11-15",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-14",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-16": {
+        "index": {
+          "date": "2026-11-16",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-15",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-17": {
+        "index": {
+          "date": "2026-11-17",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-16",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-18": {
+        "index": {
+          "date": "2026-11-18",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-17",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-19": {
+        "index": {
+          "date": "2026-11-19",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-18",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-20": {
+        "index": {
+          "date": "2026-11-20",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-19",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-21": {
+        "index": {
+          "date": "2026-11-21",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-20",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-24": {
+        "index": {
+          "date": "2026-11-24",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-21",
+              "counts": {},
+              "status": "无变化；对比日期 2026-11-21（不是前一天，中间 2 天没有快照）",
+              "gap_note": "对比日期 2026-11-21（不是前一天，中间 2 天没有快照）"
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-25": {
+        "index": {
+          "date": "2026-11-25",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-24",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-26": {
+        "index": {
+          "date": "2026-11-26",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-25",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-28": {
+        "index": {
+          "date": "2026-11-28",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-26",
+              "counts": {},
+              "status": "无变化；对比日期 2026-11-26（不是前一天，中间 1 天没有快照）",
+              "gap_note": "对比日期 2026-11-26（不是前一天，中间 1 天没有快照）"
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-29": {
+        "index": {
+          "date": "2026-11-29",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-28",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-11-30": {
+        "index": {
+          "date": "2026-11-30",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-29",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-01": {
+        "index": {
+          "date": "2026-12-01",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-11-30",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-03": {
+        "index": {
+          "date": "2026-12-03",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-01",
+              "counts": {},
+              "status": "无变化；对比日期 2026-12-01（不是前一天，中间 1 天没有快照）",
+              "gap_note": "对比日期 2026-12-01（不是前一天，中间 1 天没有快照）"
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-04": {
+        "index": {
+          "date": "2026-12-04",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-03",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-05": {
+        "index": {
+          "date": "2026-12-05",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-04",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-06": {
+        "index": {
+          "date": "2026-12-06",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-05",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-08": {
+        "index": {
+          "date": "2026-12-08",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-06",
+              "counts": {},
+              "status": "无变化；对比日期 2026-12-06（不是前一天，中间 1 天没有快照）",
+              "gap_note": "对比日期 2026-12-06（不是前一天，中间 1 天没有快照）"
+            }
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10
+            }
+          },
+          "games": []
+        },
+        "rows": []
+      },
+      "2026-12-09": {
+        "index": {
+          "date": "2026-12-09",
+          "sections": {
+            "Top 10 Games": {
+              "name_es": "Top 10 juegos",
+              "rows": 10,
+              "prev_date": "2026-12-08",
+              "counts": {},
+              "status": "无变化",
+              "gap_note": ""
+            },
+            "Crash Games": {
+              "name_es": "Juegos Crash",
+              "rows": 36,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Popular Slots": {
+              "name_es": "Slots Populares",
+              "rows": 41,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Tournament": {
+              "name_es": "Torneo",
+              "rows": 2,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Explosive Slots": {
+              "name_es": "Slots Explosivas",
+              "rows": 40,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Live Casino Popular": {
+              "name_es": "Casino en Vivo Popular",
+              "rows": 42,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Exclusives": {
+              "name_es": "Exclusivos",
+              "rows": 22,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "New Games": {
+              "name_es": "Juegos Nuevos",
+              "rows": 40,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Featured Games": {
+              "name_es": "Juegos destacados",
+              "rows": 2,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Mexican Games": {
+              "name_es": "Juegos Mexicanos",
+              "rows": 41,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Candy Games": {
+              "name_es": "Juegos de dulces",
+              "rows": 41,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "TADA Game": {
+              "name_es": "TADA Game",
+              "rows": 39,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Rectangle": {
+              "name_es": "Rectangle",
+              "rows": 42,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Pragmatic Play": {
+              "name_es": "Pragmatic Play",
+              "rows": 41,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Wild West": {
+              "name_es": "Oeste",
+              "rows": 39,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "777 Slots": {
+              "name_es": "Slots 777",
+              "rows": 41,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "Bingo": {
+              "name_es": "Bingo",
+              "rows": 40,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            },
+            "All Games": {
+              "name_es": "Todos",
+              "rows": 40,
+              "prev_date": null,
+              "counts": {},
+              "status": "首次采集，没有可比的旧快照"
+            }
+          },
+          "section_order": {
+            "prev_date": null,
+            "status": "首次记录区块顺序，没有可比的旧记录"
+          },
+          "providers": {
+            "rows": 53,
+            "prev_date": null,
+            "status": "首次采集，没有可比的旧快照"
+          }
+        },
+        "matrix": {
+          "sections": [
+            "Top 10 Games",
+            "Crash Games",
+            "Popular Slots",
+            "Explosive Slots",
+            "Live Casino Popular",
+            "Exclusives",
+            "New Games",
+            "Featured Games",
+            "Mexican Games",
+            "Candy Games",
+            "TADA Game",
+            "Rectangle",
+            "Pragmatic Play",
+            "Wild West",
+            "777 Slots",
+            "Bingo",
+            "All Games"
+          ],
+          "counts": {
+            "Top 10 Games": {
+              "Top 10 Games": 10,
+              "Crash Games": 0,
+              "Popular Slots": 9,
+              "Explosive Slots": 3,
+              "Live Casino Popular": 0,
+              "Exclusives": 1,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 1,
+              "Candy Games": 2,
+              "TADA Game": 7,
+              "Rectangle": 2,
+              "Pragmatic Play": 1,
+              "Wild West": 0,
+              "777 Slots": 1,
+              "Bingo": 0,
+              "All Games": 9
+            },
+            "Crash Games": {
+              "Top 10 Games": 0,
+              "Crash Games": 36,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 2,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 0,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 0
+            },
+            "Popular Slots": {
+              "Top 10 Games": 9,
+              "Crash Games": 0,
+              "Popular Slots": 41,
+              "Explosive Slots": 6,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 1,
+              "Mexican Games": 4,
+              "Candy Games": 5,
+              "TADA Game": 22,
+              "Rectangle": 9,
+              "Pragmatic Play": 4,
+              "Wild West": 0,
+              "777 Slots": 2,
+              "Bingo": 0,
+              "All Games": 33
+            },
+            "Explosive Slots": {
+              "Top 10 Games": 3,
+              "Crash Games": 0,
+              "Popular Slots": 6,
+              "Explosive Slots": 40,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 4,
+              "Candy Games": 5,
+              "TADA Game": 4,
+              "Rectangle": 3,
+              "Pragmatic Play": 9,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 6
+            },
+            "Live Casino Popular": {
+              "Top 10 Games": 0,
+              "Crash Games": 0,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 42,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 0,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 0
+            },
+            "Exclusives": {
+              "Top 10 Games": 1,
+              "Crash Games": 2,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 22,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 0,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 0
+            },
+            "New Games": {
+              "Top 10 Games": 0,
+              "Crash Games": 0,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 40,
+              "Featured Games": 0,
+              "Mexican Games": 0,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 0
+            },
+            "Featured Games": {
+              "Top 10 Games": 0,
+              "Crash Games": 0,
+              "Popular Slots": 1,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 2,
+              "Mexican Games": 0,
+              "Candy Games": 1,
+              "TADA Game": 0,
+              "Rectangle": 1,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 0
+            },
+            "Mexican Games": {
+              "Top 10 Games": 1,
+              "Crash Games": 0,
+              "Popular Slots": 4,
+              "Explosive Slots": 4,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 41,
+              "Candy Games": 0,
+              "TADA Game": 3,
+              "Rectangle": 5,
+              "Pragmatic Play": 4,
+              "Wild West": 0,
+              "777 Slots": 1,
+              "Bingo": 1,
+              "All Games": 4
+            },
+            "Candy Games": {
+              "Top 10 Games": 2,
+              "Crash Games": 0,
+              "Popular Slots": 5,
+              "Explosive Slots": 5,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 1,
+              "Mexican Games": 0,
+              "Candy Games": 41,
+              "TADA Game": 1,
+              "Rectangle": 6,
+              "Pragmatic Play": 6,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 4
+            },
+            "TADA Game": {
+              "Top 10 Games": 7,
+              "Crash Games": 0,
+              "Popular Slots": 22,
+              "Explosive Slots": 4,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 3,
+              "Candy Games": 1,
+              "TADA Game": 39,
+              "Rectangle": 1,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 4,
+              "Bingo": 0,
+              "All Games": 24
+            },
+            "Rectangle": {
+              "Top 10 Games": 2,
+              "Crash Games": 0,
+              "Popular Slots": 9,
+              "Explosive Slots": 3,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 1,
+              "Mexican Games": 5,
+              "Candy Games": 6,
+              "TADA Game": 1,
+              "Rectangle": 42,
+              "Pragmatic Play": 0,
+              "Wild West": 0,
+              "777 Slots": 0,
+              "Bingo": 0,
+              "All Games": 8
+            },
+            "Pragmatic Play": {
+              "Top 10 Games": 1,
+              "Crash Games": 0,
+              "Popular Slots": 4,
+              "Explosive Slots": 9,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 4,
+              "Candy Games": 6,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 41,
+              "Wild West": 0,
+              "777 Slots": 10,
+              "Bingo": 0,
+              "All Games": 3
+            },
+            "Wild West": {
+              "Top 10 Games": 0,
+              "Crash Games": 0,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 0,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 39,
+              "777 Slots": 0,
+              "Bingo": 1,
+              "All Games": 0
+            },
+            "777 Slots": {
+              "Top 10 Games": 1,
+              "Crash Games": 0,
+              "Popular Slots": 2,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 1,
+              "Candy Games": 0,
+              "TADA Game": 4,
+              "Rectangle": 0,
+              "Pragmatic Play": 10,
+              "Wild West": 0,
+              "777 Slots": 41,
+              "Bingo": 0,
+              "All Games": 1
+            },
+            "Bingo": {
+              "Top 10 Games": 0,
+              "Crash Games": 0,
+              "Popular Slots": 0,
+              "Explosive Slots": 0,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 1,
+              "Candy Games": 0,
+              "TADA Game": 0,
+              "Rectangle": 0,
+              "Pragmatic Play": 0,
+              "Wild West": 1,
+              "777 Slots": 0,
+              "Bingo": 40,
+              "All Games": 0
+            },
+            "All Games": {
+              "Top 10 Games": 9,
+              "Crash Games": 0,
+              "Popular Slots": 33,
+              "Explosive Slots": 6,
+              "Live Casino Popular": 0,
+              "Exclusives": 0,
+              "New Games": 0,
+              "Featured Games": 0,
+              "Mexican Games": 4,
+              "Candy Games": 4,
+              "TADA Game": 24,
+              "Rectangle": 8,
+              "Pragmatic Play": 3,
+              "Wild West": 0,
+              "777 Slots": 1,
+              "Bingo": 0,
+              "All Games": 40
+            }
+          },
+          "games": [
+            {
+              "key": "id:1008278",
+              "game_id": "1008278",
+              "game_name": "Lucky Caramelo",
+              "vendor_name": "Tada",
+              "game_slug": "lucky-caramelo-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    4
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    18
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    22
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    15
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008248",
+              "game_id": "1008248",
+              "game_name": "Lucky Jaguar 500",
+              "vendor_name": "Tada",
+              "game_slug": "lucky-jaguar-500-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    12
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008299",
+              "game_id": "1008299",
+              "game_name": "Fortune Garuda 1000",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-garuda-1000-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    10
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    10
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008266",
+              "game_id": "1008266",
+              "game_name": "Fortune Garuda 500",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-garuda-500-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    16
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    13
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602012",
+              "game_id": "100602012",
+              "game_name": "Joker's Jewels",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "jokers-jewels-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    10
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    21
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    18
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010033",
+              "game_id": "3010033",
+              "game_name": "Lucky Caramelo",
+              "vendor_name": "Rectangle",
+              "game_slug": "lucky-caramelo-by-rectangle",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    17
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    14
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010051",
+              "game_id": "3010051",
+              "game_name": "Lucky Caramelo 1000",
+              "vendor_name": "Rectangle",
+              "game_slug": "lucky-caramelo-1000-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    32
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    14
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    39
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008226",
+              "game_id": "1008226",
+              "game_name": "Fortune Coins 2",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-coins-2-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    9
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    20
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    17
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802070",
+              "game_id": "100802070",
+              "game_name": "Fortune Gems 2",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-gems-2-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    14
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    11
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802155",
+              "game_id": "100802155",
+              "game_name": "Fortune Gems 3",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-gems-3-by-tada",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    8
+                  ]
+                },
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    19
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    14
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    16
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802209",
+              "game_id": "100802209",
+              "game_name": "Fortune Gems 500",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-gems-500-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    22
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    14
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    16
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    19
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100600013",
+              "game_id": "100600013",
+              "game_name": "Gates of Olympus 1000",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "gates-of-olympus-1000-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    23
+                  ]
+                },
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    29
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802147",
+              "game_id": "100802147",
+              "game_name": "Lucky Jaguar",
+              "vendor_name": "Tada",
+              "game_slug": "lucky-jaguar-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    26
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    4
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    20
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    32
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802202",
+              "game_id": "100802202",
+              "game_name": "Lucky Jaguar 2",
+              "vendor_name": "Tada",
+              "game_slug": "lucky-jaguar-2-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    34
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    21
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    38
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010001",
+              "game_id": "3010001",
+              "game_name": "Swaggy Caramelo",
+              "vendor_name": "Rectangle",
+              "game_slug": "swaggy-caramelo-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    36
+                  ]
+                },
+                {
+                  "section": "Featured Games",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    5
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010040",
+              "game_id": "3010040",
+              "game_name": "Swaggy Caramelo Super Prize",
+              "vendor_name": "Rectangle",
+              "game_slug": "swaggy-caramelo-super-prize-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    33
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    37
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008224",
+              "game_id": "1008224",
+              "game_name": "100 Blazing Clover",
+              "vendor_name": "Tada",
+              "game_slug": "100-blazing-clover-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    11
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    19
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    27
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802207",
+              "game_id": "100802207",
+              "game_name": "3 Coin Wild Horse",
+              "vendor_name": "Tada",
+              "game_slug": "3-coin-wild-horse-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    25
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    31
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008315",
+              "game_id": "1008315",
+              "game_name": "3 Gold Seeker",
+              "vendor_name": "Tada",
+              "game_slug": "3-gold-seeker-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    41
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    25
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    5
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010063",
+              "game_id": "3010063",
+              "game_name": "Aries Reactor of Fortune",
+              "vendor_name": "Rectangle",
+              "game_slug": "aries-reactor-of-fortune-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    35
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    40
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602456",
+              "game_id": "100602456",
+              "game_name": "Aztec Gems Megaways?",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "aztec-gems-megaways-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    18
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010043",
+              "game_id": "3010043",
+              "game_name": "Firecrackers Fortune",
+              "vendor_name": "Rectangle",
+              "game_slug": "firecrackers-fortune-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    10
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    14
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    28
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010057",
+              "game_id": "3010057",
+              "game_name": "Firecrackers Fortune 100",
+              "vendor_name": "Rectangle",
+              "game_slug": "firecrackers-fortune-100-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    31
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    35
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802200",
+              "game_id": "100802200",
+              "game_name": "Fortune Coins",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-coins-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    30
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    34
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802007",
+              "game_id": "100802007",
+              "game_name": "Fortune Gems",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-gems-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    24
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    30
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602491",
+              "game_id": "100602491",
+              "game_name": "Gates of Olympus Super Scatter",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "gates-of-olympus-super-scatter-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    33
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802210",
+              "game_id": "100802210",
+              "game_name": "Jackpot Joker FEVER",
+              "vendor_name": "Tada",
+              "game_slug": "jackpot-joker-fever-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    17
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    20
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008268",
+              "game_id": "1008268",
+              "game_name": "Joker Coins Unlimited Fortune",
+              "vendor_name": "Tada",
+              "game_slug": "joker-coins-unlimited-fortune-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    37
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    12
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802058",
+              "game_id": "100802058",
+              "game_name": "Money Coming",
+              "vendor_name": "Tada",
+              "game_slug": "money-coming-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    8
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    18
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    23
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100402131",
+              "game_id": "100402131",
+              "game_name": "Pinata Wins",
+              "vendor_name": "PG Soft",
+              "game_slug": "pinata-wins-by-pg-soft",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    4
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    12
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    22
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010073",
+              "game_id": "3010073",
+              "game_name": "Prism Riches",
+              "vendor_name": "Rectangle",
+              "game_slug": "prism-riches-by-rectangle",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    13
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    21
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602349",
+              "game_id": "100602349",
+              "game_name": "Sugar Rush 1000",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sugar-rush-1000-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    16
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    16
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602102",
+              "game_id": "100602102",
+              "game_name": "Sweet Bonanza 1000",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sweet-bonanza-1000-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    8
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    17
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    19
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006622",
+              "game_id": "1006622",
+              "game_name": "Sweet Bonanza 2500",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sweet-bonanza-2500-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    10
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    18
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    28
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802204",
+              "game_id": "100802204",
+              "game_name": "Tigre Da Sorte",
+              "vendor_name": "Tada",
+              "game_slug": "tigre-da-sorte-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    27
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    36
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802196",
+              "game_id": "100802196",
+              "game_name": "10 Sparkling Crown",
+              "vendor_name": "Tada",
+              "game_slug": "10-sparkling-crown-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    29
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    7
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008295",
+              "game_id": "1008295",
+              "game_name": "3 Charge Bison",
+              "vendor_name": "Tada",
+              "game_slug": "3-charge-bison-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    23
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    2
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008262",
+              "game_id": "1008262",
+              "game_name": "3 Charge Buffalo",
+              "vendor_name": "Tada",
+              "game_slug": "3-charge-buffalo-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    27
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    7
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008298",
+              "game_id": "1008298",
+              "game_name": "3 Coin Golden Peacock",
+              "vendor_name": "Tada",
+              "game_slug": "3-coin-golden-peacock-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    39
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    4
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602020",
+              "game_id": "100602020",
+              "game_name": "5 Lions Megaways",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "5-lions-megaways-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    4
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    17
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602405",
+              "game_id": "100602405",
+              "game_name": "6 Jokers",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "6-jokers-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    35
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    23
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006010",
+              "game_id": "1006010",
+              "game_name": "777 Rush",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "777-rush-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    23
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    9
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006627",
+              "game_id": "1006627",
+              "game_name": "777 Wheel Blitz",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "777-wheel-blitz-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    14
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1027",
+              "game_id": "1027",
+              "game_name": "Aviator",
+              "vendor_name": "Originals",
+              "game_slug": "aviator-1",
+              "where": [
+                {
+                  "section": "Crash Games",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "Exclusives",
+                  "positions": [
+                    15
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:109709004",
+              "game_id": "109709004",
+              "game_name": "Aviator",
+              "vendor_name": "Spribe",
+              "game_slug": "aviator-by-spribe",
+              "where": [
+                {
+                  "section": "Crash Games",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "Exclusives",
+                  "positions": [
+                    16
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1024160",
+              "game_id": "1024160",
+              "game_name": "Aztec Fortune Megaways",
+              "vendor_name": "Funky Games",
+              "game_slug": "aztec-fortune-megaways-by-funky-games",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    26
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    32
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602010",
+              "game_id": "100602010",
+              "game_name": "Aztec Gems",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "aztec-gems-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    14
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602037",
+              "game_id": "100602037",
+              "game_name": "Aztec Gems Deluxe",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "aztec-gems-deluxe-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    25
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:102000067",
+              "game_id": "102000067",
+              "game_name": "Aztec Magic Megaways",
+              "vendor_name": "BGaming",
+              "game_slug": "aztec-magic-megaways-by-bgaming",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    33
+                  ]
+                },
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    39
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010032",
+              "game_id": "3010032",
+              "game_name": "Aztec's Mystery",
+              "vendor_name": "Rectangle",
+              "game_slug": "aztecs-mystery-by-rectangle",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    9
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    18
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602157",
+              "game_id": "100602157",
+              "game_name": "Big Bass Bonanza 1000",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "big-bass-bonanza-1000-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    18
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    41
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:104202013",
+              "game_id": "104202013",
+              "game_name": "Bingo Senor Taco",
+              "vendor_name": "Caleta",
+              "game_slug": "bingo-senor-taco-by-caleta",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    40
+                  ]
+                },
+                {
+                  "section": "Bingo",
+                  "positions": [
+                    8
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602099",
+              "game_id": "100602099",
+              "game_name": "Chilli Heat",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "chilli-heat-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    8
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    20
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008275",
+              "game_id": "1008275",
+              "game_name": "Clover Coins 4x4 Unlimited Fortune",
+              "vendor_name": "Tada",
+              "game_slug": "clover-coins-4x4-unlimited-fortune-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    24
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    4
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802043",
+              "game_id": "100802043",
+              "game_name": "Crazy777",
+              "vendor_name": "Tada",
+              "game_slug": "crazy777-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    33
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    2
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008225",
+              "game_id": "1008225",
+              "game_name": "Crazy777 2",
+              "vendor_name": "Tada",
+              "game_slug": "crazy777-2-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    37
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    3
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010017",
+              "game_id": "3010017",
+              "game_name": "Fiesta Blue",
+              "vendor_name": "Rectangle",
+              "game_slug": "fiesta-blue-by-rectangle",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    20
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    22
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010021",
+              "game_id": "3010021",
+              "game_name": "Fiesta Green",
+              "vendor_name": "Rectangle",
+              "game_slug": "fiesta-green-by-rectangle",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    29
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    35
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010025",
+              "game_id": "3010025",
+              "game_name": "Fiesta Magenta",
+              "vendor_name": "Rectangle",
+              "game_slug": "fiesta-magenta-by-rectangle",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    30
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    36
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010026",
+              "game_id": "3010026",
+              "game_name": "Fiesta Red",
+              "vendor_name": "Rectangle",
+              "game_slug": "fiesta-red-by-rectangle",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    33
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    42
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008280",
+              "game_id": "1008280",
+              "game_name": "Fortune Coins Unlimited Fortune",
+              "vendor_name": "Tada",
+              "game_slug": "fortune-coins-unlimited-fortune-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    29
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    8
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100402125",
+              "game_id": "100402125",
+              "game_name": "Fortune Dragon",
+              "vendor_name": "PG Soft",
+              "game_slug": "fortune-dragon-by-pg-soft",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    9
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    26
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100402059",
+              "game_id": "100402059",
+              "game_name": "Fortune Ox",
+              "vendor_name": "PG Soft",
+              "game_slug": "fortune-ox-by-pg-soft",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    24
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100402089",
+              "game_id": "100402089",
+              "game_name": "Fortune Rabbit",
+              "vendor_name": "PG Soft",
+              "game_slug": "fortune-rabbit-by-pg-soft",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    7
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    25
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100402010",
+              "game_id": "100402010",
+              "game_name": "Fortune Tiger",
+              "vendor_name": "PG Soft",
+              "game_slug": "fortune-tiger-by-pg-soft",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    28
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    1
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006672",
+              "game_id": "1006672",
+              "game_name": "Gates of Olympus 2500",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "gates-of-olympus-2500-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    15
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008316",
+              "game_id": "1008316",
+              "game_name": "Gold Mine Express",
+              "vendor_name": "Tada",
+              "game_slug": "gold-mine-express-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    30
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    9
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602067",
+              "game_id": "100602067",
+              "game_name": "Gold Party",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "gold-party-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    40
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    2
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:102000176",
+              "game_id": "102000176",
+              "game_name": "Hot Chilli Bells",
+              "vendor_name": "BGaming",
+              "game_slug": "hot-chilli-bells-by-bgaming",
+              "where": [
+                {
+                  "section": "Mexican Games",
+                  "positions": [
+                    19
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    25
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010074",
+              "game_id": "3010074",
+              "game_name": "Jeweled Guardian 1000",
+              "vendor_name": "Rectangle",
+              "game_slug": "jeweled-guardian-1000-by-rectangle",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    16
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802194",
+              "game_id": "100802194",
+              "game_name": "Joker Coins",
+              "vendor_name": "Tada",
+              "game_slug": "joker-coins-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    28
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    6
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006589",
+              "game_id": "1006589",
+              "game_name": "Joker's Jewels Hold & Spin",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "jokers-jewels-hold-spin-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    40
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    26
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602494",
+              "game_id": "100602494",
+              "game_name": "Joker’s Jewels Cash",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "jokers-jewels-cash-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    13
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602407",
+              "game_id": "100602407",
+              "game_name": "Joker’s Jewels Hot",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "jokers-jewels-hot-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    6
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    15
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602471",
+              "game_id": "100602471",
+              "game_name": "Joker’s Jewels Wild",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "jokers-jewels-wild-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    7
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    16
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:5021",
+              "game_id": "5021",
+              "game_name": "Mines 2",
+              "vendor_name": "Originals",
+              "game_slug": "mines-2-1",
+              "where": [
+                {
+                  "section": "Top 10 Games",
+                  "positions": [
+                    7
+                  ]
+                },
+                {
+                  "section": "Exclusives",
+                  "positions": [
+                    14
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802161",
+              "game_id": "100802161",
+              "game_name": "Money Coming Expanded Bets",
+              "vendor_name": "Tada",
+              "game_slug": "money-coming-expanded-bets-by-tada",
+              "where": [
+                {
+                  "section": "Popular Slots",
+                  "positions": [
+                    38
+                  ]
+                },
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    8
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010075",
+              "game_id": "3010075",
+              "game_name": "Mystic Tiger 1000",
+              "vendor_name": "Rectangle",
+              "game_slug": "mystic-tiger-1000-by-rectangle",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    7
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    17
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100600020",
+              "game_id": "100600020",
+              "game_name": "Power of Merlin Megaways",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "power-of-merlin-megaways-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    16
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    37
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602252",
+              "game_id": "100602252",
+              "game_name": "Sugar Rush",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sugar-rush-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    3
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    22
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1006574",
+              "game_id": "1006574",
+              "game_name": "Sugar Rush Super Scatter",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sugar-rush-super-scatter-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    5
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    24
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:103602047",
+              "game_id": "103602047",
+              "game_name": "Sugar Teddy x1000",
+              "vendor_name": "PlaySon",
+              "game_slug": "sugar-teddy-x1000-by-playson",
+              "where": [
+                {
+                  "section": "Explosive Slots",
+                  "positions": [
+                    25
+                  ]
+                },
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    8
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602162",
+              "game_id": "100602162",
+              "game_name": "Super Joker",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "super-joker-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    8
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    17
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "slug:super-joker-by-cp-games",
+              "game_id": "",
+              "game_name": "Super Joker",
+              "vendor_name": "CP Games",
+              "game_slug": "super-joker-by-cp-games",
+              "where": [
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    9
+                  ]
+                },
+                {
+                  "section": "777 Slots",
+                  "positions": [
+                    18
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:3010064",
+              "game_id": "3010064",
+              "game_name": "Super Lucky Caramelo",
+              "vendor_name": "Rectangle",
+              "game_slug": "super-lucky-caramelo-by-rectangle",
+              "where": [
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    1
+                  ]
+                },
+                {
+                  "section": "Rectangle",
+                  "positions": [
+                    21
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100602004",
+              "game_id": "100602004",
+              "game_name": "Sweet Bonanza",
+              "vendor_name": "Pragmatic Play",
+              "game_slug": "sweet-bonanza-by-pragmatic-play",
+              "where": [
+                {
+                  "section": "Candy Games",
+                  "positions": [
+                    2
+                  ]
+                },
+                {
+                  "section": "Pragmatic Play",
+                  "positions": [
+                    21
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:100802111",
+              "game_id": "100802111",
+              "game_name": "West Hunter Bingo",
+              "vendor_name": "Tada",
+              "game_slug": "west-hunter-bingo-by-tada",
+              "where": [
+                {
+                  "section": "Wild West",
+                  "positions": [
+                    15
+                  ]
+                },
+                {
+                  "section": "Bingo",
+                  "positions": [
+                    19
+                  ]
+                }
+              ],
+              "uncertain": false
+            },
+            {
+              "key": "id:1008247",
+              "game_id": "1008247",
+              "game_name": "X7-Hot",
+              "vendor_name": "Tada",
+              "game_slug": "x7-hot-by-tada",
+              "where": [
+                {
+                  "section": "TADA Game",
+                  "positions": [
+                    26
+                  ]
+                },
+                {
+                  "section": "All Games",
+                  "positions": [
+                    6
+                  ]
+                }
+              ],
+              "uncertain": false
+            }
+          ]
+        },
+        "rows": [
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Candy Games / TADA Game / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008278",
+            "game_slug": "lucky-caramelo-by-tada",
+            "game_name": "Lucky Caramelo",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "4 / 18 / 12 / 22 / 12 / 15",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #4；Popular Slots #18；Candy Games #12；TADA Game #22；Rectangle #12；All Games #15"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Explosive Slots / Mexican Games / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008248",
+            "game_slug": "lucky-jaguar-500-by-tada",
+            "game_name": "Lucky Jaguar 500",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "5 / 15 / 12 / 11 / 12 / 12",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #5；Popular Slots #15；Explosive Slots #12；Mexican Games #11；TADA Game #12；All Games #12"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Explosive Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008299",
+            "game_slug": "fortune-garuda-1000-by-tada",
+            "game_name": "Fortune Garuda 1000",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "1 / 13 / 11 / 10 / 10",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #1；Popular Slots #13；Explosive Slots #11；TADA Game #10；All Games #10"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Explosive Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008266",
+            "game_slug": "fortune-garuda-500-by-tada",
+            "game_name": "Fortune Garuda 500",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "6 / 16 / 13 / 13 / 13",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #6；Popular Slots #16；Explosive Slots #13；TADA Game #13；All Games #13"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Pragmatic Play / 777 Slots / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602012",
+            "game_slug": "jokers-jewels-by-pragmatic-play",
+            "game_name": "Joker's Jewels",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "10 / 21 / 12 / 11 / 18",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #10；Popular Slots #21；Pragmatic Play #12；777 Slots #11；All Games #18"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / Candy Games / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010033",
+            "game_slug": "lucky-caramelo-by-rectangle",
+            "game_name": "Lucky Caramelo",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "3 / 17 / 11 / 11 / 14",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #3；Popular Slots #17；Candy Games #11；Rectangle #11；All Games #14"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Explosive Slots / Candy Games / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010051",
+            "game_slug": "lucky-caramelo-1000-by-rectangle",
+            "game_name": "Lucky Caramelo 1000",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "32 / 2 / 14 / 15 / 39",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #32；Explosive Slots #2；Candy Games #14；Rectangle #15；All Games #39"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008226",
+            "game_slug": "fortune-coins-2-by-tada",
+            "game_name": "Fortune Coins 2",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "9 / 20 / 15 / 17",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #9；Popular Slots #20；TADA Game #15；All Games #17"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802070",
+            "game_slug": "fortune-gems-2-by-tada",
+            "game_name": "Fortune Gems 2",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "2 / 14 / 11 / 11",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #2；Popular Slots #14；TADA Game #11；All Games #11"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802155",
+            "game_slug": "fortune-gems-3-by-tada",
+            "game_name": "Fortune Gems 3",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "8 / 19 / 14 / 16",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #8；Popular Slots #19；TADA Game #14；All Games #16"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Explosive Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802209",
+            "game_slug": "fortune-gems-500-by-tada",
+            "game_name": "Fortune Gems 500",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "22 / 14 / 16 / 19",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #22；Explosive Slots #14；TADA Game #16；All Games #19"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Explosive Slots / Pragmatic Play / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100600013",
+            "game_slug": "gates-of-olympus-1000-by-pragmatic-play",
+            "game_name": "Gates of Olympus 1000",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "23 / 15 / 13 / 29",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #23；Explosive Slots #15；Pragmatic Play #13；All Games #29"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Mexican Games / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802147",
+            "game_slug": "lucky-jaguar-by-tada",
+            "game_name": "Lucky Jaguar",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "26 / 4 / 20 / 32",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #26；Mexican Games #4；TADA Game #20；All Games #32"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Mexican Games / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802202",
+            "game_slug": "lucky-jaguar-2-by-tada",
+            "game_name": "Lucky Jaguar 2",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "34 / 5 / 21 / 38",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #34；Mexican Games #5；TADA Game #21；All Games #38"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Featured Games / Candy Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010001",
+            "game_slug": "swaggy-caramelo-by-rectangle",
+            "game_name": "Swaggy Caramelo",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "36 / 2 / 15 / 5",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #36；Featured Games #2；Candy Games #15；Rectangle #5"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Candy Games / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010040",
+            "game_slug": "swaggy-caramelo-super-prize-by-rectangle",
+            "game_name": "Swaggy Caramelo Super Prize",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "33 / 13 / 2 / 37",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #33；Candy Games #13；Rectangle #2；All Games #37"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008224",
+            "game_slug": "100-blazing-clover-by-tada",
+            "game_name": "100 Blazing Clover",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "11 / 19 / 27",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #11；TADA Game #19；All Games #27"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802207",
+            "game_slug": "3-coin-wild-horse-by-tada",
+            "game_name": "3 Coin Wild Horse",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "25 / 2 / 31",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #25；TADA Game #2；All Games #31"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008315",
+            "game_slug": "3-gold-seeker-by-tada",
+            "game_name": "3 Gold Seeker",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "41 / 25 / 5",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #41；TADA Game #25；All Games #5"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010063",
+            "game_slug": "aries-reactor-of-fortune-by-rectangle",
+            "game_name": "Aries Reactor of Fortune",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "35 / 3 / 40",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #35；Rectangle #3；All Games #40"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Mexican Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602456",
+            "game_slug": "aztec-gems-megaways-by-pragmatic-play",
+            "game_name": "Aztec Gems Megaways?",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "5 / 13 / 18",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #5；Mexican Games #13；Pragmatic Play #18"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010043",
+            "game_slug": "firecrackers-fortune-by-rectangle",
+            "game_name": "Firecrackers Fortune",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "10 / 14 / 28",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #10；Rectangle #14；All Games #28"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010057",
+            "game_slug": "firecrackers-fortune-100-by-rectangle",
+            "game_name": "Firecrackers Fortune 100",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "31 / 1 / 35",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #31；Rectangle #1；All Games #35"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802200",
+            "game_slug": "fortune-coins-by-tada",
+            "game_name": "Fortune Coins",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "30 / 5 / 34",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #30；TADA Game #5；All Games #34"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802007",
+            "game_slug": "fortune-gems-by-tada",
+            "game_name": "Fortune Gems",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "24 / 1 / 30",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #24；TADA Game #1；All Games #30"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Pragmatic Play / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602491",
+            "game_slug": "gates-of-olympus-super-scatter-by-pragmatic-play",
+            "game_name": "Gates of Olympus Super Scatter",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "12 / 1 / 33",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #12；Pragmatic Play #1；All Games #33"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802210",
+            "game_slug": "jackpot-joker-fever-by-tada",
+            "game_name": "Jackpot Joker FEVER",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "1 / 17 / 20",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #1；TADA Game #17；All Games #20"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008268",
+            "game_slug": "joker-coins-unlimited-fortune-by-tada",
+            "game_name": "Joker Coins Unlimited Fortune",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "37 / 6 / 12",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #37；TADA Game #6；777 Slots #12"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802058",
+            "game_slug": "money-coming-by-tada",
+            "game_name": "Money Coming",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "8 / 18 / 23",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #8；TADA Game #18；All Games #23"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Mexican Games / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100402131",
+            "game_slug": "pinata-wins-by-pg-soft",
+            "game_name": "Pinata Wins",
+            "vendor_name": "PG Soft",
+            "prev_position": "",
+            "position": "4 / 12 / 22",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #4；Mexican Games #12；All Games #22"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Rectangle / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010073",
+            "game_slug": "prism-riches-by-rectangle",
+            "game_name": "Prism Riches",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "5 / 13 / 21",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #5；Rectangle #13；All Games #21"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602349",
+            "game_slug": "sugar-rush-1000-by-pragmatic-play",
+            "game_name": "Sugar Rush 1000",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "3 / 16 / 16",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #3；Candy Games #16；Pragmatic Play #16"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602102",
+            "game_slug": "sweet-bonanza-1000-by-pragmatic-play",
+            "game_name": "Sweet Bonanza 1000",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "8 / 17 / 19",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #8；Candy Games #17；Pragmatic Play #19"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006622",
+            "game_slug": "sweet-bonanza-2500-by-pragmatic-play",
+            "game_name": "Sweet Bonanza 2500",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "10 / 18 / 28",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #10；Candy Games #18；Pragmatic Play #28"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802204",
+            "game_slug": "tigre-da-sorte-by-tada",
+            "game_name": "Tigre Da Sorte",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "27 / 3 / 36",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #27；TADA Game #3；All Games #36"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802196",
+            "game_slug": "10-sparkling-crown-by-tada",
+            "game_name": "10 Sparkling Crown",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "29 / 7",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #29；TADA Game #7"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008295",
+            "game_slug": "3-charge-bison-by-tada",
+            "game_name": "3 Charge Bison",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "23 / 2",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #23；All Games #2"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008262",
+            "game_slug": "3-charge-buffalo-by-tada",
+            "game_name": "3 Charge Buffalo",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "27 / 7",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #27；All Games #7"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008298",
+            "game_slug": "3-coin-golden-peacock-by-tada",
+            "game_name": "3 Coin Golden Peacock",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "39 / 4",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #39；TADA Game #4"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602020",
+            "game_slug": "5-lions-megaways-by-pragmatic-play",
+            "game_name": "5 Lions Megaways",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "4 / 17",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #4；Pragmatic Play #17"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602405",
+            "game_slug": "6-jokers-by-pragmatic-play",
+            "game_name": "6 Jokers",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "35 / 23",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #35；777 Slots #23"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006010",
+            "game_slug": "777-rush-by-pragmatic-play",
+            "game_name": "777 Rush",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "23 / 9",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #23；777 Slots #9"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006627",
+            "game_slug": "777-wheel-blitz-by-pragmatic-play",
+            "game_name": "777 Wheel Blitz",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "5 / 14",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #5；777 Slots #14"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Crash Games / Exclusives",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1027",
+            "game_slug": "aviator-1",
+            "game_name": "Aviator",
+            "vendor_name": "Originals",
+            "prev_position": "",
+            "position": "1 / 15",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Crash Games #1；Exclusives #15"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Crash Games / Exclusives",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "109709004",
+            "game_slug": "aviator-by-spribe",
+            "game_name": "Aviator",
+            "vendor_name": "Spribe",
+            "prev_position": "",
+            "position": "2 / 16",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Crash Games #2；Exclusives #16"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Mexican Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1024160",
+            "game_slug": "aztec-fortune-megaways-by-funky-games",
+            "game_name": "Aztec Fortune Megaways",
+            "vendor_name": "Funky Games",
+            "prev_position": "",
+            "position": "26 / 32",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #26；Mexican Games #32"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602010",
+            "game_slug": "aztec-gems-by-pragmatic-play",
+            "game_name": "Aztec Gems",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "6 / 14",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #6；Pragmatic Play #14"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602037",
+            "game_slug": "aztec-gems-deluxe-by-pragmatic-play",
+            "game_name": "Aztec Gems Deluxe",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "15 / 25",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #15；Pragmatic Play #25"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Mexican Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "102000067",
+            "game_slug": "aztec-magic-megaways-by-bgaming",
+            "game_name": "Aztec Magic Megaways",
+            "vendor_name": "BGaming",
+            "prev_position": "",
+            "position": "33 / 39",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #33；Mexican Games #39"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010032",
+            "game_slug": "aztecs-mystery-by-rectangle",
+            "game_name": "Aztec's Mystery",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "9 / 18",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #9；Rectangle #18"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602157",
+            "game_slug": "big-bass-bonanza-1000-by-pragmatic-play",
+            "game_name": "Big Bass Bonanza 1000",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "18 / 41",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #18；Pragmatic Play #41"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Bingo",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "104202013",
+            "game_slug": "bingo-senor-taco-by-caleta",
+            "game_name": "Bingo Senor Taco",
+            "vendor_name": "Caleta",
+            "prev_position": "",
+            "position": "40 / 8",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #40；Bingo #8"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602099",
+            "game_slug": "chilli-heat-by-pragmatic-play",
+            "game_name": "Chilli Heat",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "8 / 20",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #8；Pragmatic Play #20"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008275",
+            "game_slug": "clover-coins-4x4-unlimited-fortune-by-tada",
+            "game_name": "Clover Coins 4x4 Unlimited Fortune",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "24 / 4",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #24；All Games #4"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802043",
+            "game_slug": "crazy777-by-tada",
+            "game_name": "Crazy777",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "33 / 2",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #33；777 Slots #2"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008225",
+            "game_slug": "crazy777-2-by-tada",
+            "game_name": "Crazy777 2",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "37 / 3",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #37；777 Slots #3"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010017",
+            "game_slug": "fiesta-blue-by-rectangle",
+            "game_name": "Fiesta Blue",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "20 / 22",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #20；Rectangle #22"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010021",
+            "game_slug": "fiesta-green-by-rectangle",
+            "game_name": "Fiesta Green",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "29 / 35",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #29；Rectangle #35"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010025",
+            "game_slug": "fiesta-magenta-by-rectangle",
+            "game_name": "Fiesta Magenta",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "30 / 36",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #30；Rectangle #36"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010026",
+            "game_slug": "fiesta-red-by-rectangle",
+            "game_name": "Fiesta Red",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "33 / 42",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #33；Rectangle #42"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008280",
+            "game_slug": "fortune-coins-unlimited-fortune-by-tada",
+            "game_name": "Fortune Coins Unlimited Fortune",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "29 / 8",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #29；All Games #8"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100402125",
+            "game_slug": "fortune-dragon-by-pg-soft",
+            "game_name": "Fortune Dragon",
+            "vendor_name": "PG Soft",
+            "prev_position": "",
+            "position": "9 / 26",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #9；All Games #26"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100402059",
+            "game_slug": "fortune-ox-by-pg-soft",
+            "game_name": "Fortune Ox",
+            "vendor_name": "PG Soft",
+            "prev_position": "",
+            "position": "6 / 24",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #6；All Games #24"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100402089",
+            "game_slug": "fortune-rabbit-by-pg-soft",
+            "game_name": "Fortune Rabbit",
+            "vendor_name": "PG Soft",
+            "prev_position": "",
+            "position": "7 / 25",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #7；All Games #25"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100402010",
+            "game_slug": "fortune-tiger-by-pg-soft",
+            "game_name": "Fortune Tiger",
+            "vendor_name": "PG Soft",
+            "prev_position": "",
+            "position": "28 / 1",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #28；All Games #1"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006672",
+            "game_slug": "gates-of-olympus-2500-by-pragmatic-play",
+            "game_name": "Gates of Olympus 2500",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "1 / 15",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #1；Pragmatic Play #15"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008316",
+            "game_slug": "gold-mine-express-by-tada",
+            "game_name": "Gold Mine Express",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "30 / 9",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #30；All Games #9"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602067",
+            "game_slug": "gold-party-by-pragmatic-play",
+            "game_name": "Gold Party",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "40 / 2",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #40；Pragmatic Play #2"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Mexican Games / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "102000176",
+            "game_slug": "hot-chilli-bells-by-bgaming",
+            "game_name": "Hot Chilli Bells",
+            "vendor_name": "BGaming",
+            "prev_position": "",
+            "position": "19 / 25",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Mexican Games #19；777 Slots #25"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010074",
+            "game_slug": "jeweled-guardian-1000-by-rectangle",
+            "game_name": "Jeweled Guardian 1000",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "6 / 16",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #6；Rectangle #16"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802194",
+            "game_slug": "joker-coins-by-tada",
+            "game_name": "Joker Coins",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "28 / 6",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #28；777 Slots #6"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006589",
+            "game_slug": "jokers-jewels-hold-spin-by-pragmatic-play",
+            "game_name": "Joker's Jewels Hold & Spin",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "40 / 26",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #40；777 Slots #26"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602494",
+            "game_slug": "jokers-jewels-cash-by-pragmatic-play",
+            "game_name": "Joker’s Jewels Cash",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "3 / 13",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #3；777 Slots #13"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602407",
+            "game_slug": "jokers-jewels-hot-by-pragmatic-play",
+            "game_name": "Joker’s Jewels Hot",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "6 / 15",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #6；777 Slots #15"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602471",
+            "game_slug": "jokers-jewels-wild-by-pragmatic-play",
+            "game_name": "Joker’s Jewels Wild",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "7 / 16",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #7；777 Slots #16"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Top 10 Games / Exclusives",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "5021",
+            "game_slug": "mines-2-1",
+            "game_name": "Mines 2",
+            "vendor_name": "Originals",
+            "prev_position": "",
+            "position": "7 / 14",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Top 10 Games #7；Exclusives #14"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Popular Slots / TADA Game",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802161",
+            "game_slug": "money-coming-expanded-bets-by-tada",
+            "game_name": "Money Coming Expanded Bets",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "38 / 8",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Popular Slots #38；TADA Game #8"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010075",
+            "game_slug": "mystic-tiger-1000-by-rectangle",
+            "game_name": "Mystic Tiger 1000",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "7 / 17",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #7；Rectangle #17"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100600020",
+            "game_slug": "power-of-merlin-megaways-by-pragmatic-play",
+            "game_name": "Power of Merlin Megaways",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "16 / 37",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #16；Pragmatic Play #37"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602252",
+            "game_slug": "sugar-rush-by-pragmatic-play",
+            "game_name": "Sugar Rush",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "3 / 22",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Candy Games #3；Pragmatic Play #22"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1006574",
+            "game_slug": "sugar-rush-super-scatter-by-pragmatic-play",
+            "game_name": "Sugar Rush Super Scatter",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "5 / 24",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Candy Games #5；Pragmatic Play #24"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Explosive Slots / Candy Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "103602047",
+            "game_slug": "sugar-teddy-x1000-by-playson",
+            "game_name": "Sugar Teddy x1000",
+            "vendor_name": "PlaySon",
+            "prev_position": "",
+            "position": "25 / 8",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Explosive Slots #25；Candy Games #8"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602162",
+            "game_slug": "super-joker-by-pragmatic-play",
+            "game_name": "Super Joker",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "8 / 17",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #8；777 Slots #17"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Pragmatic Play / 777 Slots",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "",
+            "game_slug": "super-joker-by-cp-games",
+            "game_name": "Super Joker",
+            "vendor_name": "CP Games",
+            "prev_position": "",
+            "position": "9 / 18",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Pragmatic Play #9；777 Slots #18"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Candy Games / Rectangle",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "3010064",
+            "game_slug": "super-lucky-caramelo-by-rectangle",
+            "game_name": "Super Lucky Caramelo",
+            "vendor_name": "Rectangle",
+            "prev_position": "",
+            "position": "1 / 21",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Candy Games #1；Rectangle #21"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Candy Games / Pragmatic Play",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100602004",
+            "game_slug": "sweet-bonanza-by-pragmatic-play",
+            "game_name": "Sweet Bonanza",
+            "vendor_name": "Pragmatic Play",
+            "prev_position": "",
+            "position": "2 / 21",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Candy Games #2；Pragmatic Play #21"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "Wild West / Bingo",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "100802111",
+            "game_slug": "west-hunter-bingo-by-tada",
+            "game_name": "West Hunter Bingo",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "15 / 19",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：Wild West #15；Bingo #19"
+          },
+          {
+            "date": "2026-12-09",
+            "prev_date": "",
+            "section": "TADA Game / All Games",
+            "section_es": "",
+            "change_type": "跨区块重复",
+            "game_id": "1008247",
+            "game_slug": "x7-hot-by-tada",
+            "game_name": "X7-Hot",
+            "vendor_name": "Tada",
+            "prev_position": "",
+            "position": "26 / 6",
+            "delta": "",
+            "prev_first_screen": "",
+            "first_screen": "",
+            "match_by": "",
+            "note": "出现在：TADA Game #26；All Games #6"
+          }
+        ]
+      }
+    },
+    "idmap": {
+      "games": 460,
+      "updated_at": "2026-12-09 11:10"
+    }
+  }
 };

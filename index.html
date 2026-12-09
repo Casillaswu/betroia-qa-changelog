@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>前台变动日志 2026年11月</title>
+<title>前台变动日志 2026年12月</title>
 <style>
   :root {
     --bg: #f1eee8;
@@ -232,6 +232,35 @@
     .pair, .base-layout, .top10-cols { grid-template-columns: 1fr; }
     .wrap { padding: 16px 12px 60px; }
   }
+/* HP-CSS-BEGIN */
+  .tabs { flex-wrap: wrap; border-radius: 18px; }
+  .hp-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 14px; box-shadow: var(--shadow); }
+  .hp-card.wait { background: #f6f2ea; box-shadow: none; }
+  .hp-card h3 { margin: 0 0 10px; font-size: 15px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .hp-es { color: var(--muted); font-weight: 400; font-size: 13px; }
+  .hp-sub { color: var(--muted); font-size: 12px; font-weight: 400; }
+  .hp-miss { color: var(--sample); font-size: 12px; }
+  .hp-scroll { overflow-x: auto; }
+  .hp-table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  .hp-table th, .hp-table td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  .hp-table thead th { font-size: 12px; color: var(--muted); font-weight: 600; white-space: nowrap; }
+  .hp-matrix td, .hp-hist td { text-align: center; min-width: 38px; }
+  .hp-matrix td.diag { background: var(--chip); font-weight: 700; }
+  .hp-hist td.up { background: #dcefe3; color: var(--after); font-weight: 600; }
+  .hp-hist td.down { background: #f6dcdc; color: var(--before); font-weight: 600; }
+  .hp-hist th:first-child { position: sticky; left: 0; background: var(--paper); }
+  .hp-chg { display: inline-block; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+  .hp-chg.up { background: #dcefe3; color: var(--after); }
+  .hp-chg.down { background: #f6dcdc; color: var(--before); }
+  .hp-chg.add { background: var(--accent-soft); color: var(--accent); }
+  .hp-chg.rem { background: #eee; color: #555; text-decoration: line-through; }
+  .hp-chg.flag { background: var(--sample-bg); color: var(--sample); }
+  .toolbar input { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; min-width: 220px; }
+  .hp-order { columns: 3; margin: 6px 0 0 22px; padding: 0; font-size: 13px; }
+  .hp-order li { margin: 2px 0; break-inside: avoid; }
+  .hp-order li.off { color: var(--muted); }
+  .hp-prov { columns: 4; }
+/* HP-CSS-END */
 </style>
 </head>
 <body>
@@ -245,6 +274,10 @@
       <button type="button" class="on" data-tab="changes" id="tabChanges">变化记录</button>
       <button type="button" data-tab="baseline" id="tabBaseline">基准截图</button>
       <button type="button" data-tab="top10" id="tabTop10">首页 TOP 10</button>
+      <button type="button" data-tab="hp_snap" id="tabHpSnap">每日快照</button>
+      <button type="button" data-tab="hp_changes" id="tabHpChanges">配置异动</button>
+      <button type="button" data-tab="hp_dup" id="tabHpDup">跨区块重复</button>
+      <button type="button" data-tab="hp_hist" id="tabHpHist">历史</button>
     </nav>
   </header>
 
@@ -258,6 +291,10 @@
   <section id="viewChanges"></section>
   <section id="viewBaseline" hidden></section>
   <section id="viewTop10" hidden></section>
+  <section id="viewHpSnap" hidden></section>
+  <section id="viewHpChanges" hidden></section>
+  <section id="viewHpDup" hidden></section>
+  <section id="viewHpHist" hidden></section>
 
   <footer class="foot">
     <span>时间均为埃里温（UTC+4）。双击本文件即可打开，不需要联网。候选变化要人看过才算确认。</span>
@@ -276,7 +313,7 @@
   const TYPES = DATA.types || ["游戏新增","游戏删减","游戏换位","banner 新增","banner 下架","banner 换顺序","文案","活动名","活动新增","活动下架","布局","其他"];
   const params = new URLSearchParams(location.search);
   const state = {
-    tab: (["changes", "baseline", "top10"].indexOf(params.get("tab")) >= 0) ? params.get("tab") : "changes",
+    tab: (["changes", "baseline", "top10", "hp_snap", "hp_changes", "hp_dup", "hp_hist"].indexOf(params.get("tab")) >= 0) ? params.get("tab") : "changes",
     demo: params.get("demo") === "1",
     date: params.get("date") || "",
     lang: params.get("lang") || "",
@@ -756,13 +793,370 @@
     $("viewBaseline").hidden = state.tab !== "baseline";
     $("viewTop10").hidden = state.tab !== "top10";
     $("stats").style.display = state.tab === "changes" ? "" : "none";
+    hpRenderTabs();
   }
+
+/* HP-TABS-BEGIN（首页配置监测四个页签；由 tools/hp_tabs.js 写入，勿手改） */
+const HP = DATA.homepage || null;
+const HP_TABS = ["hp_snap", "hp_changes", "hp_dup", "hp_hist"];
+const HP_VIEW = { hp_snap: "viewHpSnap", hp_changes: "viewHpChanges", hp_dup: "viewHpDup", hp_hist: "viewHpHist" };
+const HP_BTN = { hp_snap: "tabHpSnap", hp_changes: "tabHpChanges", hp_dup: "tabHpDup", hp_hist: "tabHpHist" };
+state.hpDate = params.get("hpdate") || "";
+state.hpSection = params.get("hpsec") || "";
+state.hpGame = params.get("hpgame") || "";
+state.hpMode = params.get("hpmode") === "section" ? "section" : "game";
+document.title = "前台变动日志 " + monthTitle;
+
+function hpNoData() {
+  return '<div class="empty"><p class="big">待采集</p><p>这份页面的数据文件里还没有首页配置监测数据。</p></div>';
+}
+function hpNorm(s) {
+  return String(s == null ? "" : s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^0-9a-z]+/g, "");
+}
+function hpDates() { return HP ? Object.keys(HP.snapshots).sort() : []; }
+function hpChangeDates() { return HP ? Object.keys(HP.changes).sort() : []; }
+function hpPick(list) {
+  if (state.hpDate && list.indexOf(state.hpDate) >= 0) return state.hpDate;
+  return list.length ? list[list.length - 1] : "";
+}
+function hpSections() {
+  const known = {};
+  const list = [];
+  (HP.sections || []).forEach(function (s) { known[s.name_en] = true; list.push(s); });
+  hpDates().forEach(function (d) {
+    Object.keys(HP.snapshots[d].sections).forEach(function (n) {
+      if (!known[n]) { known[n] = true; list.push({ key: n, name_en: n, name_es: n, tracked: true, kind: "game", auto_added: d }); }
+    });
+  });
+  const ho = function (x) { return x.home_order ? Number(x.home_order) : 900; };
+  return list.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return ho(a[0]) - ho(b[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
+}
+function hpRow(arr) {
+  const o = {};
+  HP.row_fields.forEach(function (f, i) { o[f] = arr[i]; });
+  return o;
+}
+function hpLastCapture(name) {
+  const ds = hpDates();
+  for (let i = ds.length - 1; i >= 0; i--) {
+    if (HP.snapshots[ds[i]].sections[name]) return ds[i];
+  }
+  return "";
+}
+function hpSecTitle(s) {
+  return escapeHtml(s.name_en) + (s.name_es && s.name_es !== s.name_en ? ' <span class="hp-es">' + escapeHtml(s.name_es) + "</span>" : "");
+}
+function hpSelect(id, label, options, value) {
+  return '<label>' + label + '<select id="' + id + '">' + options.map(function (o) {
+    return '<option value="' + escapeHtml(o[0]) + '"' + (o[0] === value ? " selected" : "") + ">" + escapeHtml(o[1]) + "</option>";
+  }).join("") + "</select></label>";
+}
+
+function hpToolbar() {
+  const tb = $("toolbar");
+  if (!HP) { tb.innerHTML = ""; return; }
+  let html = "";
+  if (state.tab === "hp_snap" || state.tab === "hp_dup") {
+    const ds = state.tab === "hp_dup" ? hpChangeDates() : hpDates();
+    html += hpSelect("hpDate", "日期", ds.slice().reverse().map(function (d) { return [d, d]; }), hpPick(ds));
+  } else if (state.tab === "hp_changes") {
+    const ds = hpChangeDates();
+    html += hpSelect("hpDate", "日期", ds.slice().reverse().map(function (d) { return [d, d]; }), hpPick(ds));
+  } else {
+    html += hpSelect("hpMode", "看什么", [["game", "某个游戏"], ["section", "某个区块"]], state.hpMode);
+    if (state.hpMode === "game") {
+      const names = {};
+      hpDates().forEach(function (d) {
+        Object.keys(HP.snapshots[d].sections).forEach(function (n) {
+          HP.snapshots[d].sections[n].rows.forEach(function (r) { names[hpRow(r).game_name] = 1; });
+        });
+      });
+      html += '<label>游戏名 / ID / slug<input id="hpGame" list="hpGameList" value="' + escapeHtml(state.hpGame) + '" placeholder="例如 Aviator" /></label>';
+      html += '<datalist id="hpGameList">' + Object.keys(names).sort().map(function (n) { return '<option value="' + escapeHtml(n) + '">'; }).join("") + "</datalist>";
+    } else {
+      const secs = hpSections().filter(function (s) { return s.tracked !== false; });
+      html += hpSelect("hpSection", "区块", secs.map(function (s) { return [s.name_en, s.name_en + (s.name_es !== s.name_en ? " / " + s.name_es : "")]; }),
+        state.hpSection || (secs[0] && secs[0].name_en) || "");
+    }
+  }
+  tb.innerHTML = html;
+  const bind = function (id, key) {
+    const el = $(id);
+    if (el) el.onchange = function (e) { state[key] = e.target.value; render(); };
+  };
+  bind("hpDate", "hpDate"); bind("hpMode", "hpMode"); bind("hpSection", "hpSection"); bind("hpGame", "hpGame");
+}
+
+function hpIdCell(r) {
+  let s = r.game_id ? escapeHtml(r.game_id) : '<span class="hp-miss">无 ID</span>';
+  if (r.game_slug) s += '<div class="hp-sub">' + escapeHtml(r.game_slug) + "</div>";
+  return s;
+}
+function hpStatusChip(r) {
+  const st = r.id_status || "";
+  if (!st) return "";
+  if (st === "id_given" || st === "slug" || st === "name+vendor" || st === "name_unique" || st === "name+vendor+区块清单" || st === "slug名+name+vendor" || st === "slug名+name+vendor+区块清单") return "";
+  return ' <span class="chip bad">' + escapeHtml(st) + "</span>";
+}
+function hpSnapCard(s, date) {
+  const snap = HP.snapshots[date];
+  const d = snap && snap.sections[s.name_en];
+  if (!d) {
+    const last = hpLastCapture(s.name_en);
+    return '<div class="hp-card wait"><h3>' + hpSecTitle(s) + ' <span class="chip wait">待采集</span></h3><p class="hp-sub">' +
+      (last ? "最近一次采集在 " + escapeHtml(last) + "。" : "还没有采集过。") + (s.note ? escapeHtml(s.note) : "") + "</p></div>";
+  }
+  const rows = d.rows.map(hpRow);
+  const withId = rows.filter(function (r) { return r.game_id; }).length;
+  let h = '<div class="hp-card"><h3>' + hpSecTitle(s) +
+    ' <span class="chip">' + rows.length + " 条</span>" +
+    ' <span class="chip">有 ID ' + withId + "/" + rows.length + "</span>" +
+    (d.backfilled ? ' <span class="chip bad">回填（历史截图，未逐张核）</span>' : "") +
+    (s.auto_added ? ' <span class="chip type">新区块</span>' : "") +
+    ' <span class="hp-sub">采集 ' + escapeHtml(d.captured_at || "") + " · 来源 " + escapeHtml(d.source || "") + "</span></h3>";
+  h += '<div class="hp-scroll"><table class="hp-table"><thead><tr><th>#</th><th>游戏</th><th>厂商</th><th>ID / slug</th><th>首屏</th>' + (rows.some(function (r) { return r.prize; }) ? "<th>奖池</th>" : "") + '<th>备注</th></tr></thead><tbody>';
+  const hasPrize = rows.some(function (r) { return r.prize; });
+  rows.forEach(function (r) {
+    const asRead = r.name_as_read && r.name_as_read !== r.game_name ? '<div class="hp-sub">卡面：' + escapeHtml(r.name_as_read) + "</div>" : "";
+    h += "<tr><td>" + escapeHtml(r.position) + "</td><td><b>" + escapeHtml(r.game_name) + "</b>" + asRead + "</td><td>" + escapeHtml(r.vendor_name) + "</td><td>" + hpIdCell(r) + "</td><td>" +
+      (r.first_screen === "1" ? '<span class="chip type">首屏</span>' : "") + "</td>" + (hasPrize ? "<td>" + escapeHtml(r.prize || "") + "</td>" : "") + "<td>" + escapeHtml(r.note) + hpStatusChip(r) + "</td></tr>";
+  });
+  return h + "</tbody></table></div></div>";
+}
+function hpSnapView() {
+  const box = $("viewHpSnap");
+  if (!HP) { box.innerHTML = hpNoData(); return; }
+  const dates = hpDates();
+  if (!dates.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>还没有任何首页配置快照。</p></div>'; return; }
+  const date = hpPick(dates);
+  const secs = hpSections();
+  const tracked = secs.filter(function (s) { return s.tracked !== false; });
+  const got = tracked.filter(function (s) { return HP.snapshots[date].sections[s.name_en] || (s.kind === "provider" && HP.snapshots[date].providers); }).length;
+  let h = '<div class="top10-head"><h2>每日快照 · ' + escapeHtml(date) + "</h2><p class=\"fixed-note\">首页全部游戏配置区块，已采集 " + got + " / " + tracked.length +
+    " 个；没采集到的显示「待采集」。ID 来自 11-11 清单对照表（等后台导出到了再覆盖），标了「未核」的是按名称配的。</p></div>";
+  h += hpOrderCard(date);
+  h += tracked.filter(function (s) { return s.kind !== "provider"; }).map(function (s) { return hpSnapCard(s, date); }).join("");
+  if (tracked.some(function (s) { return s.kind === "provider"; })) h += hpProvidersCard(date);
+  const ex = secs.filter(function (s) { return s.tracked === false; });
+  if (ex.length) {
+    h += '<div class="hp-card wait"><h3>先不纳入的区块</h3><p class="hp-sub">' + ex.map(function (s) { return escapeHtml(s.name_es) + "（" + escapeHtml(s.note || "") + "）"; }).join("；") + "</p></div>";
+  }
+  box.innerHTML = h;
+}
+
+function hpChip(r) {
+  const t = r.change_type;
+  const d = Number(r.delta);
+  if (t === "上移") return '<span class="hp-chg up">↑' + Math.abs(d) + "</span>";
+  if (t === "下移") return '<span class="hp-chg down">↓' + Math.abs(d) + "</span>";
+  if (t === "新增") return '<span class="hp-chg add">新增</span>';
+  if (t === "移除") return '<span class="hp-chg rem">移除</span>';
+  if (t === "新区块") return '<span class="hp-chg add">新区块</span>';
+  if (t === "厂商上移") return '<span class="hp-chg up">厂商↑' + Math.abs(d) + "</span>";
+  if (t === "厂商下移") return '<span class="hp-chg down">厂商↓' + Math.abs(d) + "</span>";
+  return '<span class="hp-chg flag">' + escapeHtml(t) + "</span>";
+}
+function hpOrderCard(date) {
+  const snap = HP.snapshots[date] || {};
+  const so = snap.section_order;
+  if (!so || !so.order) return "";
+  const byKey = {};
+  (HP.sections || []).forEach(function (s) { byKey[s.key] = s; });
+  let h = '<div class="hp-card"><h3>首页区块顺序 <span class="chip">' + so.order.length + ' 个</span> <span class="hp-sub">' + escapeHtml(so.source || "") + "</span></h3><ol class=\"hp-order\">";
+  so.order.forEach(function (k) {
+    const s = byKey[k] || { name_en: k, name_es: k };
+    const got = snap.sections && snap.sections[s.name_en];
+    h += "<li" + (s.tracked === false ? ' class="off"' : "") + ">" + escapeHtml(s.name_es || k) +
+      (s.name_en && s.name_en !== s.name_es ? ' <span class="hp-es">' + escapeHtml(s.name_en) + "</span>" : "") +
+      (s.tracked === false ? ' <span class="chip wait">排除</span>' : got ? ' <span class="chip">已采集</span>' : (s.kind === "provider" ? "" : ' <span class="chip wait">待采集</span>')) +
+      (s.section_url ? ' <span class="hp-sub">' + escapeHtml(s.section_url) + "</span>" : "") + "</li>";
+  });
+  return h + "</ol></div>";
+}
+function hpProvidersCard(date) {
+  const snap = HP.snapshots[date] || {};
+  const pv = snap.providers;
+  if (!pv || !pv.rows) return '<div class="hp-card wait"><h3>Proveedores 厂商顺序 <span class="chip wait">待采集</span></h3></div>';
+  let h = '<div class="hp-card"><h3>Proveedores 厂商顺序 <span class="chip">' + pv.rows.length + ' 个</span> <span class="hp-sub">采集 ' + escapeHtml(pv.captured_at || "") +
+    " · 单独存，不混进游戏比对</span></h3><ol class=\"hp-order hp-prov\">";
+  pv.rows.forEach(function (r) {
+    h += "<li>" + escapeHtml(r.provider_name) + (r.provider_as_read && r.provider_as_read !== r.provider_name ? ' <span class="hp-es">(' + escapeHtml(r.provider_as_read) + ")</span>" : "") + "</li>";
+  });
+  return h + "</ol></div>";
+}
+function hpChangesView() {
+  const box = $("viewHpChanges");
+  if (!HP) { box.innerHTML = hpNoData(); return; }
+  const dates = hpChangeDates();
+  if (!dates.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>还没有可比的快照。</p></div>'; return; }
+  const date = hpPick(dates);
+  const entry = HP.changes[date];
+  const rows = entry.rows.filter(function (r) { return r.change_type !== "跨区块重复"; });
+  const counts = {};
+  rows.forEach(function (r) { counts[r.change_type] = (counts[r.change_type] || 0) + 1; });
+  const dupN = entry.rows.length - rows.length;
+  let h = '<div class="top10-head"><h2>配置异动 · ' + escapeHtml(date) + " 对比旧快照</h2><p class=\"fixed-note\">" +
+    (rows.length ? Object.keys(counts).map(function (k) { return escapeHtml(k) + " " + counts[k]; }).join(" · ") : "已采集的区块没有异动") +
+    (dupN ? "；跨区块重复 " + dupN + " 个，见「跨区块重复」页签" : "") +
+    "。某个位置新增或移除会把后面的游戏一起顺推，看到成片的 ↑↓ 先确认是不是这个原因。</p></div>";
+  [["section_order", "（首页区块顺序）", "首页区块顺序"], ["providers", "Providers", "Proveedores 厂商顺序"]].forEach(function (sp) {
+    const info = entry.index[sp[0]];
+    if (!info) return;
+    const mine = entry.rows.filter(function (r) { return r.section === sp[1]; });
+    h += '<div class="hp-card"><h3>' + sp[2] + ' <span class="hp-sub">' + escapeHtml(info.status || "") + (info.prev_date ? " · 对比 " + escapeHtml(info.prev_date) : "") + "</span></h3>";
+    if (mine.length) {
+      h += '<div class="hp-scroll"><table class="hp-table"><thead><tr><th>变化</th><th>名称</th><th>顺位</th><th>备注</th></tr></thead><tbody>';
+      mine.forEach(function (r) {
+        const pos = (r.prev_position !== "" ? "#" + escapeHtml(r.prev_position) : "—") + " → " + (r.position !== "" ? "#" + escapeHtml(r.position) : "—");
+        h += "<tr><td>" + hpChip(r) + "</td><td><b>" + escapeHtml(r.game_name) + "</b></td><td>" + pos + "</td><td>" + escapeHtml(r.note || "") + "</td></tr>";
+      });
+      h += "</tbody></table></div>";
+    }
+    h += "</div>";
+  });
+  hpSections().filter(function (s) { return s.tracked !== false && s.kind !== "provider"; }).forEach(function (s) {
+    const info = entry.index.sections[s.name_en];
+    if (!info) {
+      h += '<div class="hp-card wait"><h3>' + hpSecTitle(s) + ' <span class="chip wait">待采集</span></h3><p class="hp-sub">' + escapeHtml(date) + " 没有这个区块的快照。</p></div>";
+      return;
+    }
+    const mine = rows.filter(function (r) { return r.section === s.name_en; });
+    h += '<div class="hp-card"><h3>' + hpSecTitle(s) + ' <span class="hp-sub">' + escapeHtml(info.status || "") +
+      (info.prev_date ? " · 对比 " + escapeHtml(info.prev_date) : "") + "</span></h3>";
+    if (mine.length) {
+      h += '<div class="hp-scroll"><table class="hp-table"><thead><tr><th>变化</th><th>游戏</th><th>厂商</th><th>顺位</th><th>备注</th></tr></thead><tbody>';
+      mine.forEach(function (r) {
+        const pos = (r.prev_position !== "" ? "#" + escapeHtml(r.prev_position) : "—") + " → " + (r.position !== "" ? "#" + escapeHtml(r.position) : "—");
+        h += "<tr><td>" + hpChip(r) + "</td><td><b>" + escapeHtml(r.game_name) + "</b>" + (r.game_id ? '<div class="hp-sub">' + escapeHtml(r.game_id) + "</div>" : "") + "</td><td>" +
+          escapeHtml(r.vendor_name) + "</td><td>" + pos + "</td><td>" + escapeHtml((r.match_by ? "按" + r.match_by + "配对；" : "") + (r.note || "")) + "</td></tr>";
+      });
+      h += "</tbody></table></div>";
+    }
+    h += "</div>";
+  });
+  box.innerHTML = h;
+}
+
+function hpDupView() {
+  const box = $("viewHpDup");
+  if (!HP) { box.innerHTML = hpNoData(); return; }
+  const dates = hpChangeDates();
+  if (!dates.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>还没有快照。</p></div>'; return; }
+  const date = hpPick(dates);
+  const m = HP.changes[date].matrix;
+  if (!m || !m.sections.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>' + escapeHtml(date) + " 没有可统计的区块。</p></div>"; return; }
+  const maxOff = Math.max(1, ...m.sections.map(function (a) { return Math.max.apply(null, m.sections.filter(function (b) { return b !== a; }).map(function (b) { return m.counts[a][b]; }).concat([0])); }));
+  let h = '<div class="top10-head"><h2>跨区块重复 · ' + escapeHtml(date) + '</h2><p class="fixed-note">格子里是两个区块共有的游戏数，对角线是该区块的条数；颜色越深重复越多。只统计这一天已采集的区块，没采集的见下方。</p></div>';
+  h += '<div class="hp-card"><div class="hp-scroll"><table class="hp-table hp-matrix"><thead><tr><th></th>' + m.sections.map(function (b) { return "<th>" + escapeHtml(b) + "</th>"; }).join("") + "</tr></thead><tbody>";
+  m.sections.forEach(function (a) {
+    h += "<tr><th>" + escapeHtml(a) + "</th>" + m.sections.map(function (b) {
+      const n = m.counts[a][b];
+      if (a === b) return '<td class="diag">' + n + "</td>";
+      const al = n ? Math.min(0.15 + 0.7 * n / maxOff, 0.85) : 0;
+      return '<td style="background:rgba(29,74,71,' + al.toFixed(2) + ");color:" + (al > 0.5 ? "#fff" : "inherit") + '">' + (n || "") + "</td>";
+    }).join("") + "</tr>";
+  });
+  h += "</tbody></table></div></div>";
+  const missing = hpSections().filter(function (s) { return s.tracked !== false && m.sections.indexOf(s.name_en) < 0 && ["tournament", "provider"].indexOf(s.kind) < 0; });
+  if (missing.length) h += '<div class="hp-card wait"><h3>待采集</h3><p class="hp-sub">' + missing.map(function (s) { return escapeHtml(s.name_en); }).join("、") + "</p></div>";
+  h += '<div class="hp-card"><h3>重复的游戏 <span class="chip">' + m.games.length + "</span></h3>";
+  if (m.games.length) {
+    h += '<div class="hp-scroll"><table class="hp-table"><thead><tr><th>游戏</th><th>厂商</th><th>出现在</th></tr></thead><tbody>';
+    m.games.forEach(function (g) {
+      h += "<tr><td><b>" + escapeHtml(g.game_name) + "</b>" + (g.game_id ? '<div class="hp-sub">' + escapeHtml(g.game_id) + "</div>" : "") + "</td><td>" + escapeHtml(g.vendor_name) + "</td><td>" +
+        g.where.map(function (w) { return escapeHtml(w.section) + " #" + w.positions.join(","); }).join("；") + (g.uncertain ? ' <span class="chip bad">只按名称归并（未核）</span>' : "") + "</td></tr>";
+    });
+    h += "</tbody></table></div>";
+  } else h += '<p class="hp-sub">已采集的区块之间没有重复的游戏。</p>';
+  box.innerHTML = h + "</div>";
+}
+
+function hpGameKey(r) { return r.game_id || r.game_slug || (hpNorm(r.game_name) + "|" + hpNorm(r.vendor_name)); }
+function hpHistView() {
+  const box = $("viewHpHist");
+  if (!HP) { box.innerHTML = hpNoData(); return; }
+  const dates = hpDates();
+  if (!dates.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>还没有快照。</p></div>'; return; }
+  if (state.hpMode === "game") {
+    const q = hpNorm(state.hpGame);
+    if (!q) { box.innerHTML = '<div class="empty"><p class="big">输入游戏名</p><p>按游戏名、ID 或 slug 搜，显示它在各区块每一天的顺位。</p></div>'; return; }
+    const hits = [];
+    dates.forEach(function (d) {
+      Object.keys(HP.snapshots[d].sections).forEach(function (n) {
+        HP.snapshots[d].sections[n].rows.forEach(function (arr) {
+          const r = hpRow(arr);
+          if (hpNorm(r.game_name).indexOf(q) >= 0 || hpNorm(r.name_as_read).indexOf(q) >= 0 || hpNorm(r.game_id) === q || hpNorm(r.game_slug).indexOf(q) >= 0) hits.push({ d: d, n: n, r: r, bf: HP.snapshots[d].sections[n].backfilled });
+        });
+      });
+    });
+    if (!hits.length) { box.innerHTML = '<div class="empty"><p class="big">没有记录</p><p>快照里没找到「' + escapeHtml(state.hpGame) + "」。</p></div>"; return; }
+    let h = '<div class="top10-head"><h2>顺位历史 · ' + escapeHtml(state.hpGame) + '</h2><p class="fixed-note">共 ' + hits.length + " 条记录。同名不同厂商的游戏会一起列出，看厂商列区分。</p></div>";
+    h += '<div class="hp-card"><div class="hp-scroll"><table class="hp-table"><thead><tr><th>日期</th><th>区块</th><th>顺位</th><th>游戏</th><th>厂商</th><th>首屏</th></tr></thead><tbody>';
+    hits.sort(function (a, b) { return a.n < b.n ? -1 : a.n > b.n ? 1 : a.d < b.d ? -1 : 1; });
+    hits.forEach(function (x) {
+      h += "<tr><td>" + escapeHtml(x.d) + (x.bf ? ' <span class="chip bad">回填</span>' : "") + "</td><td>" + escapeHtml(x.n) + "</td><td>#" + escapeHtml(x.r.position) + "</td><td><b>" + escapeHtml(x.r.game_name) + "</b>" +
+        (x.r.game_id ? '<div class="hp-sub">' + escapeHtml(x.r.game_id) + "</div>" : "") + "</td><td>" + escapeHtml(x.r.vendor_name) + "</td><td>" + (x.r.first_screen === "1" ? "首屏" : "") + "</td></tr>";
+    });
+    box.innerHTML = h + "</tbody></table></div></div>";
+    return;
+  }
+  const secs = hpSections().filter(function (s) { return s.tracked !== false; });
+  const name = state.hpSection || (secs[0] && secs[0].name_en) || "";
+  const ds = dates.filter(function (d) { return HP.snapshots[d].sections[name]; }).slice(-30);
+  if (!ds.length) { box.innerHTML = '<div class="empty"><p class="big">待采集</p><p>' + escapeHtml(name) + " 还没有快照。</p></div>"; return; }
+  const games = {};
+  const order = [];
+  ds.forEach(function (d) {
+    HP.snapshots[d].sections[name].rows.forEach(function (arr) {
+      const r = hpRow(arr);
+      const k = hpGameKey(r);
+      if (!games[k]) { games[k] = { r: r, pos: {} }; order.push(k); }
+      games[k].pos[d] = Number(r.position);
+    });
+  });
+  const last = ds[ds.length - 1];
+  order.sort(function (a, b) {
+    const pa = games[a].pos[last] || 9999, pb = games[b].pos[last] || 9999;
+    return pa !== pb ? pa - pb : (games[a].r.game_name < games[b].r.game_name ? -1 : 1);
+  });
+  let h = '<div class="top10-head"><h2>顺位历史 · ' + escapeHtml(name) + '</h2><p class="fixed-note">横轴是有快照的日期（最多最近 30 天），格子是当天顺位；绿色表示比前一次上移，红色表示下移，空白表示当天不在这个区块。</p></div>';
+  h += '<div class="hp-card"><div class="hp-scroll"><table class="hp-table hp-hist"><thead><tr><th>游戏</th>' + ds.map(function (d) { return "<th>" + escapeHtml(d.slice(5)) + "</th>"; }).join("") + "</tr></thead><tbody>";
+  order.forEach(function (k) {
+    const g = games[k];
+    let prev = null;
+    h += "<tr><th>" + escapeHtml(g.r.game_name) + (g.r.vendor_name ? '<div class="hp-sub">' + escapeHtml(g.r.vendor_name) + "</div>" : "") + "</th>" + ds.map(function (d) {
+      const p = g.pos[d];
+      let cls = "";
+      if (p && prev && p < prev) cls = "up"; else if (p && prev && p > prev) cls = "down";
+      if (p) prev = p;
+      return '<td class="' + cls + '">' + (p ? p : "") + "</td>";
+    }).join("") + "</tr>";
+  });
+  box.innerHTML = h + "</tbody></table></div></div>";
+}
+
+function hpRenderTabs() {
+  HP_TABS.forEach(function (t) {
+    $(HP_BTN[t]).classList.toggle("on", state.tab === t);
+    $(HP_VIEW[t]).hidden = state.tab !== t;
+  });
+}
+function hpRender() {
+  hpToolbar();
+  if (state.tab === "hp_snap") hpSnapView();
+  else if (state.tab === "hp_changes") hpChangesView();
+  else if (state.tab === "hp_dup") hpDupView();
+  else hpHistView();
+}
+HP_TABS.forEach(function (t) { $(HP_BTN[t]).onclick = function () { state.tab = t; render(); }; });
+/* HP-TABS-END */
 
   function render() {
     if (!state.date) state.date = defaultDate();
     $("demoBanner").style.display = state.demo ? "block" : "none";
     $("demoToggle").textContent = state.demo ? "关闭示例" : "查看示例";
     renderTabs();
+    if (HP_TABS.indexOf(state.tab) >= 0) { hpRender(); return; }
     renderToolbar();
     monthStats();
     if (state.tab === "changes") renderChanges();
