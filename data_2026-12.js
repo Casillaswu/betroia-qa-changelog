@@ -1,11 +1,11 @@
 window.DATA = {
   "month": "2026-12",
-  "generated_at": "2026-12-15 18:27",
+  "generated_at": "2026-12-19 18:34",
   "timezone": "Asia/Yerevan",
   "timezone_label": "埃里温",
   "site": "betroia.com",
   "viewport": "375×812",
-  "today": "2026-12-15",
+  "today": "2026-12-19",
   "dates": [
     "2026-11-14",
     "2026-11-15",
@@ -29,7 +29,8 @@ window.DATA = {
     "2026-12-08",
     "2026-12-09",
     "2026-12-12",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-19"
   ],
   "demo_dates": [],
   "demo": {
@@ -220,6 +221,11 @@ window.DATA = {
       "id": "ks_check",
       "title": "KS 上下架核对",
       "url": "https://betroia.com/searcher"
+    },
+    {
+      "id": "login_incognito",
+      "title": "登录页（无痕，未登录）",
+      "url": "https://betroia.com/login"
     }
   ],
   "baselines": {
@@ -48948,6 +48954,580 @@ window.DATA = {
           }
         ]
       }
+    },
+    "2026-12-19": {
+      "_demo": false,
+      "es": {
+        "date": "2026-12-19",
+        "lang": "es",
+        "viewport": "375x812",
+        "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+        "notes": "2026-12-19 周六（date +%u=6），每周六一轮的西语全站巡检。17:58 打开 https://betroia.com/ 未跳 ip-restricted、无 Cloudflare，西语，felix 已登录。比对对象 12-15。",
+        "pages": [
+          {
+            "id": "home",
+            "title": "首页",
+            "url": "https://betroia.com/",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "首页整页",
+                "screenshot": "home__00_full.jpg",
+                "width": 750,
+                "height": 13618,
+                "bytes": 10336759,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "区块顺序：Banner、搜索、分类条、Continuar Jugando、中奖条、Top 10 juegos、Slots Populares、Juegos Nuevos、Torneo（TADA JACKPOT、PP – Torneo del Carnaval Navideño）、Slots Explosivas、Exclusivos、Juegos Crash、Casino en Vivo Popular、Juegos Mexicanos、Juegos de dulces、Deportes top、Proveedores、TADA Game、Rectangle、Pragmatic Play、Slots 777、Juegos populares、Descubre más、Apostado Recientemente / Altas Apuestas、¿Necesitas ayuda para elegir un juego?、Únete a la Comunidad、页脚。无 Juegos destacados。页脚有 18+、Gordon Moody、许可 DGJS/SCEVF/P-06/2005-TER 与求助热线。Banner 可见 Regalos diarios de Navidad（16–27 DIC）、PP Carnaval Navideño。"
+                ],
+                "src": "baseline/2026-12-19/es/home__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/home__00_full.jpg"
+              },
+              {
+                "id": "02_slots_populares",
+                "name": "Slots Populares 第 1–3 列",
+                "screenshot": "home__slots_populares.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1535560,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "按列：1 Fortune Gems 3、2 Prism Riches、3 Ice Fishing、4 Mega Wheel、5 Fortune Ox、6 Swaggy Caramelo、7 Golden Jaguar、8 Fortune Dragon、9 Sugar Megarush"
+                ],
+                "src": "baseline/2026-12-19/es/home__slots_populares.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/home__slots_populares.jpg"
+              },
+              {
+                "id": "02_slots_populares_b",
+                "name": "Slots Populares 第 4–6 列",
+                "screenshot": "home__slots_populares_b.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1523961,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "10 Money Coming、11 Fortune Rabbit、12 Joker's Jewels Cash、13 Joker's Jewels、14 Aztec Gems、15 Fortune Garuda 88、16 Super Joker、17 Lucky Caramelo、18 Fortune Gems 2"
+                ],
+                "src": "baseline/2026-12-19/es/home__slots_populares_b.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/home__slots_populares_b.jpg"
+              }
+            ]
+          },
+          {
+            "id": "menu",
+            "title": "菜单",
+            "url": "https://betroia.com/",
+            "blocks": [
+              {
+                "id": "01_drawer",
+                "name": "左侧菜单",
+                "screenshot": "menu__01_drawer.jpg",
+                "width": 832,
+                "height": 14208,
+                "bytes": 10075446,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [],
+                "src": "baseline/2026-12-19/es/menu__01_drawer.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/menu__01_drawer.jpg"
+              }
+            ]
+          },
+          {
+            "id": "deposit",
+            "title": "充值弹窗",
+            "url": "https://betroia.com/",
+            "blocks": [
+              {
+                "id": "01_popup",
+                "name": "充值弹窗",
+                "screenshot": "deposit__01_popup.jpg",
+                "width": 750,
+                "height": 13618,
+                "bytes": 9648769,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "只拍不填"
+                ],
+                "src": "baseline/2026-12-19/es/deposit__01_popup.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/deposit__01_popup.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promotions",
+            "title": "活动列表",
+            "url": "https://betroia.com/promotion",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "活动列表 Todo",
+                "screenshot": "promotions__00_full.jpg",
+                "width": 750,
+                "height": 8796,
+                "bytes": 7926200,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Todo 17 张：Enciende el Árbol de Navidad；TADA JACKPOT；PP Carnaval Navideño；BONO DE PRIMER DEPÓSITO；REGISTRO DIARIO PARA NUEVOS USUARIOS；REEMBOLSO DIARIO PARA NUEVOS USUARIOS；RUEDA DE LA SUERTE；GACHAPÓN LOCO；REEMBOLSO DIARIO POR PÉRDIDAS；CASHBACK SEMANAL VIP；BONO POR ASCENSO DE NIVEL；REEMBOLSO DE APUESTAS DIARIO；BONO MENSUAL VIP；AUMENTO DIARIO DE CUOTAS；AUMENTO DE CUOTAS EN APUESTAS COMBINADAS；REEMBOLSO SEMANAL DE APUESTAS DEPORTIVAS VIP；COFRE DEL TESORO POR REFERIDOS。页签：General 6、Evento VIP 6、Deportes 3、Torneos 2（TADA JACKPOT、PP Carnaval Navideño）。账号状态：felix 已登录。"
+                ],
+                "src": "baseline/2026-12-19/es/promotions__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/promotions__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6afab3852e50f4d8b9ef7fd6",
+            "title": "PP Carnaval Navideño 详情",
+            "url": "https://betroia.com/promotion/6afab3852e50f4d8b9ef7fd6",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "详情首屏",
+                "screenshot": "promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg",
+                "width": 750,
+                "height": 1626,
+                "bytes": 1450077,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "MXN 80,000 bolsa total；400 posiciones ganadoras · 2 torneos semanales；17–30 dic 2026，UTC−6。详情在内层容器滚动，整页截图只拍到首屏。"
+                ],
+                "src": "baseline/2026-12-19/es/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "sport",
+            "title": "体育",
+            "url": "https://betroia.com/sport",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "体育首屏",
+                "screenshot": "sport__01_top.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 571245,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [],
+                "src": "baseline/2026-12-19/es/sport__01_top.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/sport__01_top.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_slots",
+            "title": "Slots 大厅",
+            "url": "https://betroia.com/?nav=slot",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "slots__00_full.jpg",
+                "width": 750,
+                "height": 7294,
+                "bytes": 6211749,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 5085 juegos"
+                ],
+                "src": "baseline/2026-12-19/es/slots__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/slots__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_category",
+            "title": "Live Casino 分类页",
+            "url": "https://betroia.com/?nav=live",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "casino_live_cat__00_full.jpg",
+                "width": 750,
+                "height": 5686,
+                "bytes": 5756789,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 348 juegos"
+                ],
+                "src": "baseline/2026-12-19/es/casino_live_cat__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/casino_live_cat__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_lobby",
+            "title": "/casino_live",
+            "url": "https://betroia.com/casino_live",
+            "blocks": [
+              {
+                "id": "404_evidence",
+                "name": "404",
+                "screenshot": "casino_live_lobby__404_evidence.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 285506,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "仍是 404（地址本身不对，与 12-15 相同）"
+                ],
+                "src": "baseline/2026-12-19/es/casino_live_lobby__404_evidence.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/casino_live_lobby__404_evidence.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_casual",
+            "title": "Casual 大厅",
+            "url": "https://betroia.com/?nav=special",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "casual__00_full.jpg",
+                "width": 750,
+                "height": 5686,
+                "bytes": 6032197,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 42 los 536 juegos"
+                ],
+                "src": "baseline/2026-12-19/es/casual__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/casual__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_game_show",
+            "title": "Game show 大厅",
+            "url": "https://betroia.com/?nav=show",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "game_show__00_full.jpg",
+                "width": 750,
+                "height": 4312,
+                "bytes": 4002816,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 28 los 28 juegos"
+                ],
+                "src": "baseline/2026-12-19/es/game_show__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/game_show__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_original",
+            "title": "Original 大厅",
+            "url": "https://betroia.com/?nav=original",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "original__00_full.jpg",
+                "width": 750,
+                "height": 4338,
+                "bytes": 2116273,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Mostrar 14 los 14 juegos"
+                ],
+                "src": "baseline/2026-12-19/es/original__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/original__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "vip",
+            "title": "VIP",
+            "url": "https://betroia.com/vip",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "vip__00_full.jpg",
+                "width": 750,
+                "height": 3844,
+                "bytes": 1701393,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [],
+                "src": "baseline/2026-12-19/es/vip__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/vip__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "providers",
+            "title": "厂商列表",
+            "url": "https://betroia.com/?nav=provider-list",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "providers__00_full.jpg",
+                "width": 750,
+                "height": 6298,
+                "bytes": 1441555,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [],
+                "src": "baseline/2026-12-19/es/providers__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/providers__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "login_incognito",
+            "title": "登录页（无痕，未登录）",
+            "url": "https://betroia.com/login",
+            "blocks": [
+              {
+                "id": "01_top",
+                "name": "登录页",
+                "screenshot": "login_popup_incognito.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 624496,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "顶部广告图仍是 CHECK-IN DE 7 DÍAS · 5 GIROS GRATIS；未输入"
+                ],
+                "src": "baseline/2026-12-19/es/login_popup_incognito.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/es/login_popup_incognito.jpg"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "date": "2026-12-19",
+        "lang": "en",
+        "viewport": "375x812",
+        "captured_at": "2026-12-19 18:16–18:29 +0400（埃里温）",
+        "notes": "只补拍西语有变动的对应英文页",
+        "pages": [
+          {
+            "id": "home",
+            "title": "首页",
+            "url": "https://betroia.com/en/",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "首页整页",
+                "screenshot": "home__00_full.jpg",
+                "width": 750,
+                "height": 13754,
+                "bytes": 10511860,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "区块顺序与西语一致（New Games 第 3、无 Featured games、Discover More）"
+                ],
+                "src": "baseline/2026-12-19/en/home__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/home__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promotions",
+            "title": "活动列表",
+            "url": "https://betroia.com/en/promotion",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "活动列表 All",
+                "screenshot": "promotions__00_full.jpg",
+                "width": 750,
+                "height": 8796,
+                "bytes": 8900568,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "All 17：Light Up the Christmas Tree；TADA JACKPOT；PP Christmas Carnival；FIRST DEPOSIT BONUS；…；REFERRAL TREASURE CHEST。General 6、VIP Event 6、Sports 3、Tournaments 2"
+                ],
+                "src": "baseline/2026-12-19/en/promotions__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/promotions__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "promo_6afab3852e50f4d8b9ef7fd6",
+            "title": "PP Christmas Carnival 详情",
+            "url": "https://betroia.com/en/promotion/6afab3852e50f4d8b9ef7fd6",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "详情首屏",
+                "screenshot": "promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg",
+                "width": 750,
+                "height": 1624,
+                "bytes": 1454000,
+                "scale": 2,
+                "capture": "viewport",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "MXN 80,000；17–30 Dec 2026；2 weekly tournaments 30,000 / 50,000；400 winning positions"
+                ],
+                "src": "baseline/2026-12-19/en/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_casual",
+            "title": "Casual 大厅",
+            "url": "https://betroia.com/en/?nav=special",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "casual__00_full.jpg",
+                "width": 750,
+                "height": 7466,
+                "bytes": 6596535,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Showing 42 of 536 games"
+                ],
+                "src": "baseline/2026-12-19/en/casual__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/casual__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "live_category",
+            "title": "Live Casino 分类页",
+            "url": "https://betroia.com/en/?nav=live",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "casino_live_cat__00_full.jpg",
+                "width": 750,
+                "height": 7466,
+                "bytes": 6273151,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Showing 42 of 348 games"
+                ],
+                "src": "baseline/2026-12-19/en/casino_live_cat__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/casino_live_cat__00_full.jpg"
+              }
+            ]
+          },
+          {
+            "id": "lobby_slots",
+            "title": "Slots 大厅",
+            "url": "https://betroia.com/en/?nav=slot",
+            "blocks": [
+              {
+                "id": "00_full",
+                "name": "整页",
+                "screenshot": "slots__00_full.jpg",
+                "width": 750,
+                "height": 7466,
+                "bytes": 6721728,
+                "scale": 2,
+                "capture": "full",
+                "usable": true,
+                "captured_at": "2026-12-19 17:58–18:29 +0400（埃里温）",
+                "notes": "",
+                "items": [
+                  "Showing 42 of 5085 games"
+                ],
+                "src": "baseline/2026-12-19/en/slots__00_full.jpg",
+                "thumb": "baseline/2026-12-19/thumbs/en/slots__00_full.jpg"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "changes": [
@@ -49712,6 +50292,223 @@ window.DATA = {
       "after": "baseline/2026-12-15/es/slots__00_full.jpg",
       "langs": [
         "es"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/es/home__slots_populares_b.jpg"
+      ],
+      "id": "2026-12-19-001",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "home",
+      "page_title": "首页",
+      "area": "Slots Populares（热门老虎机）",
+      "type": "游戏替换",
+      "content": "后台 12-17 删除 [104502056] 777 Coins，新增 [1006681] Sugar Megarush 排第 9，后面顺延，总数仍 60 个（出处：Casillas 12-17 原话及后台截图）。H5 首页实测（3 行横滑格按列读）前 18 名与后台顺序完全一致：1 Fortune Gems 3、2 Prism Riches、3 Ice Fishing、4 Mega Wheel、5 Fortune Ox、6 Swaggy Caramelo、7 Golden Jaguar、8 Fortune Dragon、9 Sugar Megarush、10 Money Coming。",
+      "before": "baseline/2026-12-15/es/home__00_full.jpg",
+      "after": "baseline/2026-12-19/es/home__slots_populares.jpg",
+      "langs": [
+        "es"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/en/home__00_full.jpg"
+      ],
+      "id": "2026-12-19-002",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "home",
+      "page_title": "首页",
+      "area": "区块顺序",
+      "type": "改版",
+      "content": "首页区块改版（出处：Casillas 12-17 原话，墨西哥时间 12-17 07:30 改）：删除 Juegos destacados（推荐游戏）；Juegos Nuevos 上移到 Slots Populares 之后；Slots Explosivas、Exclusivos 上移；Juegos Crash、Casino en Vivo Popular 移到 Exclusivos 之后；Todos 改名 Descubre más（英文 Discover More）。西英前台都已是新顺序。",
+      "before": "baseline/2026-12-15/es/home__00_full.jpg",
+      "after": "baseline/2026-12-19/es/home__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/es/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg",
+        "baseline/2026-12-19/en/promotions__00_full.jpg",
+        "baseline/2026-12-19/en/promo_6afab3852e50f4d8b9ef7fd6__00_full.jpg"
+      ],
+      "id": "2026-12-19-003",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "promotions",
+      "page_title": "活动列表",
+      "area": "活动卡片",
+      "type": "活动新增",
+      "content": "新增 PP Carnaval Navideño（英文 PP Christmas Carnival），Todo 第 3 张、Torneos 页签；详情 /promotion/6afab3852e50f4d8b9ef7fd6：奖池 MXN 80,000，两期周赛 30,000 / 50,000，共 400 个获奖名次，MX 12-17 00:00 – 12-30 23:59。上线时间据 Lerry 活动变更日志（Casillas 12-17 09:24 通知）：墨西哥 12-16 23:13。首页 Torneo 区块也多了 PP – Torneo del Carnaval Navideño。列表顺序同时调整：COFRE DEL TESORO POR REFERIDOS 从第 1 张移到最后。",
+      "before": "baseline/2026-12-15/es/promotions__00_full.jpg",
+      "after": "baseline/2026-12-19/es/promotions__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/en/promotions__00_full.jpg",
+        "baseline/2026-12-15/navidad_1915"
+      ],
+      "id": "2026-12-19-004",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "promotions",
+      "page_title": "活动列表",
+      "area": "活动卡片",
+      "type": "活动新增",
+      "content": "新增 Enciende el Árbol de Navidad（英文 Light Up the Christmas Tree，2026 圣诞点灯），Todo 第 1 张、General 页签，Termina en 27/12/2026。上线时间据活动更新通知（Lerry 变更日志）：墨西哥 12-15 08:42。12-15 19:15 补核时已在列表里，当时未写进日志，本轮补记。",
+      "before": "baseline/2026-12-15/es/promotions__00_full.jpg",
+      "after": "baseline/2026-12-19/es/promotions__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/es/login_popup_incognito.jpg"
+      ],
+      "id": "2026-12-19-005",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "promotions",
+      "page_title": "活动列表",
+      "area": "活动卡片",
+      "type": "活动下线",
+      "content": "CHECK-IN DE 7 DÍAS（6ae1aebd05848c5abc30545a）从列表消失，西英都没有。据 Evan 活动更新通知：墨西哥 12-15 23:59 起暂时下线，配合 2026 圣诞点灯。注意无痕登录页顶部广告图仍印着 CHECK-IN DE 7 DÍAS · 5 GIROS GRATIS。",
+      "before": "baseline/2026-12-15/es/promotions__00_full.jpg",
+      "after": "baseline/2026-12-19/es/promotions__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/en/slots__00_full.jpg"
+      ],
+      "id": "2026-12-19-006",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "lobby_slots",
+      "page_title": "Slots 大厅",
+      "area": "游戏计数",
+      "type": "游戏新增",
+      "content": "Slots 大厅游戏总数 5032 → 5085，多 53 款。西语「Mostrar 42 los 5085 juegos」，英文「Showing 42 of 5085 games」。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-12-15/es/slots__00_full.jpg",
+      "after": "baseline/2026-12-19/es/slots__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/en/casual__00_full.jpg"
+      ],
+      "id": "2026-12-19-007",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "lobby_casual",
+      "page_title": "Casual 大厅",
+      "area": "游戏计数",
+      "type": "游戏新增",
+      "content": "Casual 大厅（/?nav=special）游戏总数 502 → 536，多 34 款。西语「Mostrar 42 los 536 juegos」，英文「Showing 42 of 536 games」。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-12-15/es/casual__00_full.jpg",
+      "after": "baseline/2026-12-19/es/casual__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "timezone": "Asia/Yerevan",
+      "confirmed": true,
+      "sample": false,
+      "date": "2026-12-19",
+      "lang": [
+        "es",
+        "en"
+      ],
+      "diff": null,
+      "extra_images": [
+        "baseline/2026-12-19/en/casino_live_cat__00_full.jpg"
+      ],
+      "id": "2026-12-19-008",
+      "datetime": "上次拍到 12-15 17:52–18:22，本次 12-19 17:58–18:29（埃里温）之间",
+      "page": "live_category",
+      "page_title": "Live Casino 分类页",
+      "area": "游戏计数",
+      "type": "游戏删减",
+      "content": "Live Casino 分类页（/?nav=live）游戏总数 349 → 348，少 1 款，看不出是哪一款。西语「Mostrar 42 los 348 juegos」，英文「Showing 42 of 348 games」。变更日志未记，待确认是否有意。",
+      "before": "baseline/2026-12-15/es/casino_live_cat__00_full.jpg",
+      "after": "baseline/2026-12-19/es/casino_live_cat__00_full.jpg",
+      "langs": [
+        "es",
+        "en"
       ]
     },
     {
@@ -54319,7 +55116,7 @@ window.DATA = {
   },
   "top10_note": "后台「首页组件配置_new」最后更新 11-11 01:32:30 墨西哥时间（埃里温 11/11 11:32），之后没人动过；顺序变了说明可能是动态排序。",
   "homepage": {
-    "generated_at": "2026-12-15 18:27",
+    "generated_at": "2026-12-19 18:34",
     "row_fields": [
       "position",
       "game_id",
